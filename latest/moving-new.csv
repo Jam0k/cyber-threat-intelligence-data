@@ -4,35 +4,28 @@ rank,name,type,mentions_7d,change,url
 3,Usb2shell,Vulnerability,9,new,https://threatcluster.io/entities/vulnerability/Usb2shell
 4,Gothic Panda,APT group,6,new,https://threatcluster.io/entities/apt-group/Gothic%20Panda
 5,TGR-STA-1128,APT group,5,new,https://threatcluster.io/entities/apt-group/TGR-STA-1128
-6,Eagerbee,Malware,5,new,https://threatcluster.io/entities/malware/Eagerbee
-7,All-Russian Scientific Research Institute Of Experimental Physics,Company,5,new,https://threatcluster.io/entities/company/All-Russian%20Scientific%20Research%20Institute%20Of%20Experimental%20Physics
-8,WeaveLotus,APT group,4,new,https://threatcluster.io/entities/apt-group/WeaveLotus
-9,PLC2Shell,Vulnerability,4,new,https://threatcluster.io/entities/vulnerability/PLC2Shell
-10,WasmLoader,Malware,3,new,https://threatcluster.io/entities/malware/WasmLoader
-11,ShadowRelay,Malware,3,new,https://threatcluster.io/entities/malware/ShadowRelay
-12,PhantomNet,Malware,3,new,https://threatcluster.io/entities/malware/PhantomNet
-13,ReLeak,Vulnerability,3,new,https://threatcluster.io/entities/vulnerability/ReLeak
-14,Robbery,Attack type,3,new,https://threatcluster.io/entities/attack-type/Robbery
-15,cAPTure-to-Kill,APT group,2,new,https://threatcluster.io/entities/apt-group/cAPTure-to-Kill
-16,Obstinate Mogwai,APT group,2,new,https://threatcluster.io/entities/apt-group/Obstinate%20Mogwai
-17,CoughingDown,APT group,2,new,https://threatcluster.io/entities/apt-group/CoughingDown
-18,UPS Team,APT group,2,new,https://threatcluster.io/entities/apt-group/UPS%20Team
-19,takahashi,Ransomware group,2,new,https://threatcluster.io/entities/ransomware-group/takahashi
-20,Beretta,Malware,2,new,https://threatcluster.io/entities/malware/Beretta
-21,Typhoon Loader,Malware,2,new,https://threatcluster.io/entities/malware/Typhoon%20Loader
-22,Downtown,Malware,2,new,https://threatcluster.io/entities/malware/Downtown
-23,Donnect,Malware,2,new,https://threatcluster.io/entities/malware/Donnect
-24,CornFlake,Malware,2,new,https://threatcluster.io/entities/malware/CornFlake
-25,SMS Of Death,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/SMS%20Of%20Death
-26,EvilValet,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/EvilValet
-27,Pxecute,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/Pxecute
-28,Brotli HTTP2Shell,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/Brotli%20HTTP2Shell
-29,Rules File Backdoor,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/Rules%20File%20Backdoor
-30,Midnight Commander,Tool,2,new,https://threatcluster.io/entities/tool/Midnight%20Commander
-31,SharpRMS,Tool,2,new,https://threatcluster.io/entities/tool/SharpRMS
-32,ROADrecon,Tool,2,new,https://threatcluster.io/entities/tool/ROADrecon
-33,Roadlib,Tool,2,new,https://threatcluster.io/entities/tool/Roadlib
-34,Russian Federal Nuclear Centre,Company,2,new,https://threatcluster.io/entities/company/Russian%20Federal%20Nuclear%20Centre
-35,ArchiveBox,Company,2,new,https://threatcluster.io/entities/company/ArchiveBox
-36,ISIS,Company,2,new,https://threatcluster.io/entities/company/ISIS
-37,Tourism,Industry,2,new,https://threatcluster.io/entities/industry/Tourism
+6,PLC2Shell,Vulnerability,5,new,https://threatcluster.io/entities/vulnerability/PLC2Shell
+7,CJDoor,Malware,4,new,https://threatcluster.io/entities/malware/CJDoor
+8,ReLeak,Vulnerability,4,new,https://threatcluster.io/entities/vulnerability/ReLeak
+9,CoughingDown,APT group,3,new,https://threatcluster.io/entities/apt-group/CoughingDown
+10,UNC7228,APT group,2,new,https://threatcluster.io/entities/apt-group/UNC7228
+11,cAPTure-to-Kill,APT group,2,new,https://threatcluster.io/entities/apt-group/cAPTure-to-Kill
+12,Obstinate Mogwai,APT group,2,new,https://threatcluster.io/entities/apt-group/Obstinate%20Mogwai
+13,UPS Team,APT group,2,new,https://threatcluster.io/entities/apt-group/UPS%20Team
+14,QingLong,Ransomware group,2,new,https://threatcluster.io/entities/ransomware-group/QingLong
+15,SnowSoul,Ransomware group,2,new,https://threatcluster.io/entities/ransomware-group/SnowSoul
+16,takahashi,Ransomware group,2,new,https://threatcluster.io/entities/ransomware-group/takahashi
+17,IRAHook,Malware,2,new,https://threatcluster.io/entities/malware/IRAHook
+18,SMS Of Death,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/SMS%20Of%20Death
+19,EvilValet,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/EvilValet
+20,Pxecute,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/Pxecute
+21,Brotli HTTP2Shell,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/Brotli%20HTTP2Shell
+22,Rules File Backdoor,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/Rules%20File%20Backdoor
+23,PyIceberg,Tool,2,new,https://threatcluster.io/entities/tool/PyIceberg
+24,Odoo-lint,Tool,2,new,https://threatcluster.io/entities/tool/Odoo-lint
+25,Odoo-graph,Tool,2,new,https://threatcluster.io/entities/tool/Odoo-graph
+26,Odoo Agent Kit,Tool,2,new,https://threatcluster.io/entities/tool/Odoo%20Agent%20Kit
+27,Golden Nugget,Company,2,new,https://threatcluster.io/entities/company/Golden%20Nugget
+28,Accredify Global,Company,2,new,https://threatcluster.io/entities/company/Accredify%20Global
+29,Tourism,Industry,2,new,https://threatcluster.io/entities/industry/Tourism
+30,Maritime Attack,Attack type,2,new,https://threatcluster.io/entities/attack-type/Maritime%20Attack

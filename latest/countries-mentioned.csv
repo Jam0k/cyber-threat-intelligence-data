@@ -1,51 +1,51 @@
 rank,country,code,articles_30d,stories_30d
-1,Russia,RU,3043,1187
-2,Ukraine,UA,2356,931
-3,United States,US,2211,1216
-4,China,CN,2013,921
-5,Iran,IR,1671,710
-6,France,FR,898,449
-7,Germany,DE,835,475
-8,North Korea,KP,833,285
-9,Israel,IL,806,429
-10,United Kingdom,GB,798,455
-11,South Korea,KR,689,325
-12,Canada,CA,680,324
-13,Australia,AU,604,307
-14,Japan,JP,563,322
-15,India,IN,513,328
-16,Poland,PL,471,235
-17,Italy,IT,461,223
-18,Singapore,SG,374,205
-19,Estonia,EE,325,156
-20,Netherlands,NL,324,187
-21,Ireland,IE,292,165
-22,Turkey,TR,291,206
-23,Saudi Arabia,SA,270,175
-24,Sweden,SE,269,139
-25,Taiwan,TW,263,156
-26,Spain,ES,257,151
-27,Finland,FI,253,125
-28,Belgium,BE,246,124
+1,Russia,RU,3132,1202
+2,Ukraine,UA,2402,946
+3,United States,US,2240,1229
+4,China,CN,2036,929
+5,Iran,IR,1680,706
+6,France,FR,887,456
+7,Germany,DE,845,484
+8,North Korea,KP,834,285
+9,United Kingdom,GB,813,470
+10,Israel,IL,811,432
+11,South Korea,KR,706,330
+12,Canada,CA,683,322
+13,Australia,AU,631,304
+14,Japan,JP,560,321
+15,India,IN,531,335
+16,Poland,PL,479,243
+17,Italy,IT,460,225
+18,Singapore,SG,384,208
+19,Estonia,EE,319,162
+20,Netherlands,NL,306,183
+21,Turkey,TR,286,202
+22,Ireland,IE,279,165
+23,Taiwan,TW,269,156
+24,Saudi Arabia,SA,268,173
+25,Spain,ES,261,155
+26,Sweden,SE,246,141
+27,Finland,FI,240,123
+28,Belgium,BE,214,120
 29,Philippines,PH,199,124
-30,United Arab Emirates,AE,198,119
-31,Brazil,BR,197,133
-32,Norway,NO,194,119
-33,Pakistan,PK,188,111
-34,Mexico,MX,186,103
-35,Libya,LY,171,59
-36,Malaysia,MY,168,103
-37,Indonesia,ID,166,111
-38,Yemen,YE,164,101
-39,Thailand,TH,160,100
-40,Denmark,DK,158,97
-41,Switzerland,CH,155,87
-42,Vietnam,VN,144,92
-43,Romania,RO,142,76
-44,Lithuania,LT,138,95
-45,South Africa,ZA,137,103
-46,Iraq,IQ,135,90
-47,Qatar,QA,132,92
-48,Kuwait,KW,128,63
-49,Luxembourg,LU,125,67
-50,Nigeria,NG,121,75
+30,Brazil,BR,196,132
+31,Pakistan,PK,196,114
+32,United Arab Emirates,AE,196,118
+33,Norway,NO,193,118
+34,Mexico,MX,187,103
+35,Indonesia,ID,173,113
+36,Libya,LY,172,60
+37,Malaysia,MY,171,104
+38,Yemen,YE,165,102
+39,Switzerland,CH,165,92
+40,Thailand,TH,158,101
+41,Denmark,DK,151,93
+42,Vietnam,VN,143,93
+43,Lithuania,LT,142,97
+44,Romania,RO,138,77
+45,New Zealand,NZ,136,72
+46,South Africa,ZA,135,102
+47,Iraq,IQ,135,92
+48,Qatar,QA,130,89
+49,Kuwait,KW,125,60
+50,Latvia,LV,124,79

@@ -1,10 +1,10 @@
 rank,name,type,mentions_7d,change,url
-1,Data Breach,Attack type,1194,,https://threatcluster.io/entities/attack-type/Data%20Breach
-2,Russia,Country,811,,https://threatcluster.io/entities/country/Russia
-3,China,Country,593,,https://threatcluster.io/entities/country/China
-4,Ukraine,Country,582,,https://threatcluster.io/entities/country/Ukraine
-5,Government,Industry,552,,https://threatcluster.io/entities/industry/Government
-6,United States,Country,547,,https://threatcluster.io/entities/country/United%20States
-7,Iran,Country,433,,https://threatcluster.io/entities/country/Iran
-8,Malware,Attack type,379,,https://threatcluster.io/entities/attack-type/Malware
-9,Phishing,Attack type,343,,https://threatcluster.io/entities/attack-type/Phishing
+1,Data Breach,Attack type,1189,,https://threatcluster.io/entities/attack-type/Data%20Breach
+2,Russia,Country,894,,https://threatcluster.io/entities/country/Russia
+3,China,Country,627,,https://threatcluster.io/entities/country/China
+4,Ukraine,Country,627,,https://threatcluster.io/entities/country/Ukraine
+5,United States,Country,582,,https://threatcluster.io/entities/country/United%20States
+6,Government,Industry,485,,https://threatcluster.io/entities/industry/Government
+7,Iran,Country,452,,https://threatcluster.io/entities/country/Iran
+8,Malware,Attack type,396,,https://threatcluster.io/entities/attack-type/Malware
+9,Phishing,Attack type,375,,https://threatcluster.io/entities/attack-type/Phishing
