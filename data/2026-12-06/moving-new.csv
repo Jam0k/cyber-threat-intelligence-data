@@ -1,0 +1,32 @@
+rank,name,type,mentions_7d,change,url
+1,vBulletin2Shell,Vulnerability,19,new,https://threatcluster.io/entities/vulnerability/vBulletin2Shell
+2,Django4shell,Vulnerability,17,new,https://threatcluster.io/entities/vulnerability/Django4shell
+3,Usb2shell,Vulnerability,9,new,https://threatcluster.io/entities/vulnerability/Usb2shell
+4,PLC2Shell,Vulnerability,7,new,https://threatcluster.io/entities/vulnerability/PLC2Shell
+5,Gothic Panda,APT group,6,new,https://threatcluster.io/entities/apt-group/Gothic%20Panda
+6,TGR-STA-1128,APT group,5,new,https://threatcluster.io/entities/apt-group/TGR-STA-1128
+7,CJDoor,Malware,4,new,https://threatcluster.io/entities/malware/CJDoor
+8,ReLeak,Vulnerability,4,new,https://threatcluster.io/entities/vulnerability/ReLeak
+9,CoughingDown,APT group,3,new,https://threatcluster.io/entities/apt-group/CoughingDown
+10,UNC7228,APT group,2,new,https://threatcluster.io/entities/apt-group/UNC7228
+11,cAPTure-to-Kill,APT group,2,new,https://threatcluster.io/entities/apt-group/cAPTure-to-Kill
+12,Obstinate Mogwai,APT group,2,new,https://threatcluster.io/entities/apt-group/Obstinate%20Mogwai
+13,UPS Team,APT group,2,new,https://threatcluster.io/entities/apt-group/UPS%20Team
+14,QingLong,Ransomware group,2,new,https://threatcluster.io/entities/ransomware-group/QingLong
+15,SnowSoul,Ransomware group,2,new,https://threatcluster.io/entities/ransomware-group/SnowSoul
+16,takahashi,Ransomware group,2,new,https://threatcluster.io/entities/ransomware-group/takahashi
+17,IRAHook,Malware,2,new,https://threatcluster.io/entities/malware/IRAHook
+18,SMS Of Death,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/SMS%20Of%20Death
+19,EvilValet,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/EvilValet
+20,Pxecute,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/Pxecute
+21,Brotli HTTP2Shell,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/Brotli%20HTTP2Shell
+22,Rules File Backdoor,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/Rules%20File%20Backdoor
+23,QCSuper,Tool,2,new,https://threatcluster.io/entities/tool/QCSuper
+24,Razorpay,Company,2,new,https://threatcluster.io/entities/company/Razorpay
+25,Tinybuild,Company,2,new,https://threatcluster.io/entities/company/Tinybuild
+26,Pioneer Works,Company,2,new,https://threatcluster.io/entities/company/Pioneer%20Works
+27,Acinq,Company,2,new,https://threatcluster.io/entities/company/Acinq
+28,Tripla,Company,2,new,https://threatcluster.io/entities/company/Tripla
+29,Tourism,Industry,2,new,https://threatcluster.io/entities/industry/Tourism
+30,Armed Attack,Attack type,2,new,https://threatcluster.io/entities/attack-type/Armed%20Attack
+31,Maritime Attack,Attack type,2,new,https://threatcluster.io/entities/attack-type/Maritime%20Attack

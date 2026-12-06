@@ -1,51 +1,51 @@
 rank,name,type,mentions_7d,change,url
-1,Global Affairs Canada,Company,31,+999%,https://threatcluster.io/entities/company/Global%20Affairs%20Canada
-2,Hexstrike,Tool,32,+999%,https://threatcluster.io/entities/tool/Hexstrike
-3,Incransom,Ransomware group,12,+999%,https://threatcluster.io/entities/ransomware-group/Incransom
-4,Docker Inc,Company,12,+999%,https://threatcluster.io/entities/company/Docker%20Inc
-5,Sensor Tower,Tool,11,+999%,https://threatcluster.io/entities/tool/Sensor%20Tower
-6,Blockstream,Company,11,+999%,https://threatcluster.io/entities/company/Blockstream
-7,Stryker,Company,11,+999%,https://threatcluster.io/entities/company/Stryker
-8,LevelBlue,Company,11,+999%,https://threatcluster.io/entities/company/LevelBlue
-9,Coles,Company,11,+999%,https://threatcluster.io/entities/company/Coles
-10,Spyware,Attack type,21,+950%,https://threatcluster.io/entities/attack-type/Spyware
+1,Hexstrike,Tool,35,+999%,https://threatcluster.io/entities/tool/Hexstrike
+2,Doordash,Company,63,+999%,https://threatcluster.io/entities/company/Doordash
+3,Global Affairs Canada,Company,30,+999%,https://threatcluster.io/entities/company/Global%20Affairs%20Canada
+4,Incransom,Ransomware group,12,+999%,https://threatcluster.io/entities/ransomware-group/Incransom
+5,Docker Inc,Company,12,+999%,https://threatcluster.io/entities/company/Docker%20Inc
+6,Sensor Tower,Tool,11,+999%,https://threatcluster.io/entities/tool/Sensor%20Tower
+7,Coles,Company,11,+999%,https://threatcluster.io/entities/company/Coles
+8,Stryker,Company,11,+999%,https://threatcluster.io/entities/company/Stryker
+9,LevelBlue,Company,11,+999%,https://threatcluster.io/entities/company/LevelBlue
+10,Tesco,Company,10,+900%,https://threatcluster.io/entities/company/Tesco
 11,Nokia,Company,10,+900%,https://threatcluster.io/entities/company/Nokia
-12,Doordash,Company,59,+883%,https://threatcluster.io/entities/company/Doordash
-13,Android Debug Bridge,Tool,9,+800%,https://threatcluster.io/entities/tool/Android%20Debug%20Bridge
-14,Attack,Attack type,9,+800%,https://threatcluster.io/entities/attack-type/Attack
-15,Bybit,Company,16,+700%,https://threatcluster.io/entities/company/Bybit
-16,PCloud,Tool,8,+700%,https://threatcluster.io/entities/tool/PCloud
-17,Tesco,Company,8,+700%,https://threatcluster.io/entities/company/Tesco
-18,Capita,Company,8,+700%,https://threatcluster.io/entities/company/Capita
-19,Citizen Lab,Company,15,+650%,https://threatcluster.io/entities/company/Citizen%20Lab
-20,Perplexity,Company,22,+633%,https://threatcluster.io/entities/company/Perplexity
-21,Synnovis,Ransomware group,7,+600%,https://threatcluster.io/entities/ransomware-group/Synnovis
-22,LunexStealer,Malware,7,+600%,https://threatcluster.io/entities/malware/LunexStealer
-23,The Wall Street Journal,Company,7,+600%,https://threatcluster.io/entities/company/The%20Wall%20Street%20Journal
-24,Paraguay,Country,7,+600%,https://threatcluster.io/entities/country/Paraguay
-25,Mozambique,Country,7,+600%,https://threatcluster.io/entities/country/Mozambique
-26,British Library,Company,24,+500%,https://threatcluster.io/entities/company/British%20Library
-27,Thames Water,Company,6,+500%,https://threatcluster.io/entities/company/Thames%20Water
-28,University Of Washington,Company,6,+500%,https://threatcluster.io/entities/company/University%20Of%20Washington
-29,X-energy,Company,6,+500%,https://threatcluster.io/entities/company/X-energy
-30,Northrop Grumman,Company,6,+500%,https://threatcluster.io/entities/company/Northrop%20Grumman
-31,Reform UK,Company,6,+500%,https://threatcluster.io/entities/company/Reform%20UK
-32,Namibia,Country,6,+500%,https://threatcluster.io/entities/country/Namibia
-33,Uzbekistan,Country,6,+500%,https://threatcluster.io/entities/country/Uzbekistan
-34,Bosnia And Herzegovina,Country,6,+500%,https://threatcluster.io/entities/country/Bosnia%20And%20Herzegovina
-35,Remote Access Trojan,Attack type,6,+500%,https://threatcluster.io/entities/attack-type/Remote%20Access%20Trojan
-36,React2Shell,Malware,17,+467%,https://threatcluster.io/entities/malware/React2Shell
-37,OpenCode,Tool,16,+433%,https://threatcluster.io/entities/tool/OpenCode
+12,eSentire,Company,10,+900%,https://threatcluster.io/entities/company/eSentire
+13,Europe,Country,10,+900%,https://threatcluster.io/entities/country/Europe
+14,eMudhra,Company,9,+800%,https://threatcluster.io/entities/company/eMudhra
+15,Attack,Attack type,9,+800%,https://threatcluster.io/entities/attack-type/Attack
+16,Perplexity,Company,24,+700%,https://threatcluster.io/entities/company/Perplexity
+17,Kraken,Ransomware group,8,+700%,https://threatcluster.io/entities/ransomware-group/Kraken
+18,Manchester United,Company,8,+700%,https://threatcluster.io/entities/company/Manchester%20United
+19,Capita,Company,8,+700%,https://threatcluster.io/entities/company/Capita
+20,Paraguay,Country,8,+700%,https://threatcluster.io/entities/country/Paraguay
+21,Blockaid,Malware,15,+650%,https://threatcluster.io/entities/malware/Blockaid
+22,Citizen Lab,Company,15,+650%,https://threatcluster.io/entities/company/Citizen%20Lab
+23,Spyware,Attack type,22,+633%,https://threatcluster.io/entities/attack-type/Spyware
+24,ESET,Company,14,+600%,https://threatcluster.io/entities/company/ESET
+25,Akira,Ransomware group,7,+600%,https://threatcluster.io/entities/ransomware-group/Akira
+26,Synnovis,Ransomware group,7,+600%,https://threatcluster.io/entities/ransomware-group/Synnovis
+27,LunexStealer,Malware,7,+600%,https://threatcluster.io/entities/malware/LunexStealer
+28,RatHat,Malware,7,+600%,https://threatcluster.io/entities/malware/RatHat
+29,The Wall Street Journal,Company,7,+600%,https://threatcluster.io/entities/company/The%20Wall%20Street%20Journal
+30,Mozambique,Country,7,+600%,https://threatcluster.io/entities/country/Mozambique
+31,Uzbekistan,Country,7,+600%,https://threatcluster.io/entities/country/Uzbekistan
+32,British Library,Company,24,+500%,https://threatcluster.io/entities/company/British%20Library
+33,X-energy,Company,6,+500%,https://threatcluster.io/entities/company/X-energy
+34,Bangladesh Bank,Company,6,+500%,https://threatcluster.io/entities/company/Bangladesh%20Bank
+35,Thames Water,Company,6,+500%,https://threatcluster.io/entities/company/Thames%20Water
+36,Bosnia And Herzegovina,Country,6,+500%,https://threatcluster.io/entities/country/Bosnia%20And%20Herzegovina
+37,React2Shell,Malware,17,+467%,https://threatcluster.io/entities/malware/React2Shell
 38,Acronis,Tool,10,+400%,https://threatcluster.io/entities/tool/Acronis
-39,Bahamas,Country,5,+400%,https://threatcluster.io/entities/country/Bahamas
-40,Texas,Country,5,+400%,https://threatcluster.io/entities/country/Texas
-41,Azerbaijan,Country,27,+350%,https://threatcluster.io/entities/country/Azerbaijan
-42,Gemini CLI,Tool,13,+333%,https://threatcluster.io/entities/tool/Gemini%20CLI
-43,Sri Lanka,Country,12,+300%,https://threatcluster.io/entities/country/Sri%20Lanka
-44,whitearmor,Ransomware group,8,+300%,https://threatcluster.io/entities/ransomware-group/whitearmor
-45,Kraken,Ransomware group,8,+300%,https://threatcluster.io/entities/ransomware-group/Kraken
-46,TraderTraitor,Malware,8,+300%,https://threatcluster.io/entities/malware/TraderTraitor
-47,Rhysida,Ransomware group,18,+260%,https://threatcluster.io/entities/ransomware-group/Rhysida
-48,Akira,Ransomware group,7,+250%,https://threatcluster.io/entities/ransomware-group/Akira
-49,RatHat,Malware,7,+250%,https://threatcluster.io/entities/malware/RatHat
-50,DarkSword Toolkit,Tool,7,+250%,https://threatcluster.io/entities/tool/DarkSword%20Toolkit
+39,Cryptocurrency Theft,Attack type,10,+400%,https://threatcluster.io/entities/attack-type/Cryptocurrency%20Theft
+40,Bahamas,Country,5,+400%,https://threatcluster.io/entities/country/Bahamas
+41,Texas,Country,5,+400%,https://threatcluster.io/entities/country/Texas
+42,Montenegro,Country,5,+400%,https://threatcluster.io/entities/country/Montenegro
+43,Watering Hole Attack,Attack type,5,+400%,https://threatcluster.io/entities/attack-type/Watering%20Hole%20Attack
+44,Hostage Taking,Attack type,9,+350%,https://threatcluster.io/entities/attack-type/Hostage%20Taking
+45,Oman,Country,35,+338%,https://threatcluster.io/entities/country/Oman
+46,whitearmor,Ransomware group,8,+300%,https://threatcluster.io/entities/ransomware-group/whitearmor
+47,Azerbaijan,Country,26,+271%,https://threatcluster.io/entities/country/Azerbaijan
+48,Pegasus,Malware,21,+250%,https://threatcluster.io/entities/malware/Pegasus
+49,Cuba,Country,21,+250%,https://threatcluster.io/entities/country/Cuba
+50,Albania,Country,14,+250%,https://threatcluster.io/entities/country/Albania

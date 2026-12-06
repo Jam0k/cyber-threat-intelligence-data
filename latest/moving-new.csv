@@ -2,9 +2,9 @@ rank,name,type,mentions_7d,change,url
 1,vBulletin2Shell,Vulnerability,19,new,https://threatcluster.io/entities/vulnerability/vBulletin2Shell
 2,Django4shell,Vulnerability,17,new,https://threatcluster.io/entities/vulnerability/Django4shell
 3,Usb2shell,Vulnerability,9,new,https://threatcluster.io/entities/vulnerability/Usb2shell
-4,Gothic Panda,APT group,6,new,https://threatcluster.io/entities/apt-group/Gothic%20Panda
-5,TGR-STA-1128,APT group,5,new,https://threatcluster.io/entities/apt-group/TGR-STA-1128
-6,PLC2Shell,Vulnerability,5,new,https://threatcluster.io/entities/vulnerability/PLC2Shell
+4,PLC2Shell,Vulnerability,7,new,https://threatcluster.io/entities/vulnerability/PLC2Shell
+5,Gothic Panda,APT group,6,new,https://threatcluster.io/entities/apt-group/Gothic%20Panda
+6,TGR-STA-1128,APT group,5,new,https://threatcluster.io/entities/apt-group/TGR-STA-1128
 7,CJDoor,Malware,4,new,https://threatcluster.io/entities/malware/CJDoor
 8,ReLeak,Vulnerability,4,new,https://threatcluster.io/entities/vulnerability/ReLeak
 9,CoughingDown,APT group,3,new,https://threatcluster.io/entities/apt-group/CoughingDown
@@ -21,11 +21,12 @@ rank,name,type,mentions_7d,change,url
 20,Pxecute,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/Pxecute
 21,Brotli HTTP2Shell,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/Brotli%20HTTP2Shell
 22,Rules File Backdoor,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/Rules%20File%20Backdoor
-23,PyIceberg,Tool,2,new,https://threatcluster.io/entities/tool/PyIceberg
-24,Odoo-lint,Tool,2,new,https://threatcluster.io/entities/tool/Odoo-lint
-25,Odoo-graph,Tool,2,new,https://threatcluster.io/entities/tool/Odoo-graph
-26,Odoo Agent Kit,Tool,2,new,https://threatcluster.io/entities/tool/Odoo%20Agent%20Kit
-27,Golden Nugget,Company,2,new,https://threatcluster.io/entities/company/Golden%20Nugget
-28,Accredify Global,Company,2,new,https://threatcluster.io/entities/company/Accredify%20Global
+23,QCSuper,Tool,2,new,https://threatcluster.io/entities/tool/QCSuper
+24,Razorpay,Company,2,new,https://threatcluster.io/entities/company/Razorpay
+25,Tinybuild,Company,2,new,https://threatcluster.io/entities/company/Tinybuild
+26,Pioneer Works,Company,2,new,https://threatcluster.io/entities/company/Pioneer%20Works
+27,Acinq,Company,2,new,https://threatcluster.io/entities/company/Acinq
+28,Tripla,Company,2,new,https://threatcluster.io/entities/company/Tripla
 29,Tourism,Industry,2,new,https://threatcluster.io/entities/industry/Tourism
-30,Maritime Attack,Attack type,2,new,https://threatcluster.io/entities/attack-type/Maritime%20Attack
+30,Armed Attack,Attack type,2,new,https://threatcluster.io/entities/attack-type/Armed%20Attack
+31,Maritime Attack,Attack type,2,new,https://threatcluster.io/entities/attack-type/Maritime%20Attack
