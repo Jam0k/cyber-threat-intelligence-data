@@ -1,0 +1,29 @@
+rank,name,type,mentions_7d,change,url
+1,vBulletin2Shell,Vulnerability,19,new,https://threatcluster.io/entities/vulnerability/vBulletin2Shell
+2,Django4shell,Vulnerability,17,new,https://threatcluster.io/entities/vulnerability/Django4shell
+3,Usb2shell,Vulnerability,9,new,https://threatcluster.io/entities/vulnerability/Usb2shell
+4,PLC2Shell,Vulnerability,7,new,https://threatcluster.io/entities/vulnerability/PLC2Shell
+5,Gothic Panda,APT group,6,new,https://threatcluster.io/entities/apt-group/Gothic%20Panda
+6,TGR-STA-1128,APT group,5,new,https://threatcluster.io/entities/apt-group/TGR-STA-1128
+7,CJDoor,Malware,4,new,https://threatcluster.io/entities/malware/CJDoor
+8,ReLeak,Vulnerability,4,new,https://threatcluster.io/entities/vulnerability/ReLeak
+9,UNC7228,APT group,3,new,https://threatcluster.io/entities/apt-group/UNC7228
+10,CoughingDown,APT group,3,new,https://threatcluster.io/entities/apt-group/CoughingDown
+11,iChange,Company,3,new,https://threatcluster.io/entities/company/iChange
+12,Intraco,Company,3,new,https://threatcluster.io/entities/company/Intraco
+13,cAPTure-to-Kill,APT group,2,new,https://threatcluster.io/entities/apt-group/cAPTure-to-Kill
+14,Obstinate Mogwai,APT group,2,new,https://threatcluster.io/entities/apt-group/Obstinate%20Mogwai
+15,UPS Team,APT group,2,new,https://threatcluster.io/entities/apt-group/UPS%20Team
+16,QingLong,Ransomware group,2,new,https://threatcluster.io/entities/ransomware-group/QingLong
+17,SnowSoul,Ransomware group,2,new,https://threatcluster.io/entities/ransomware-group/SnowSoul
+18,takahashi,Ransomware group,2,new,https://threatcluster.io/entities/ransomware-group/takahashi
+19,IRAHook,Malware,2,new,https://threatcluster.io/entities/malware/IRAHook
+20,SMS Of Death,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/SMS%20Of%20Death
+21,EvilValet,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/EvilValet
+22,Pxecute,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/Pxecute
+23,Brotli HTTP2Shell,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/Brotli%20HTTP2Shell
+24,Kimi WebBridge,Tool,2,new,https://threatcluster.io/entities/tool/Kimi%20WebBridge
+25,Principal Financial Group,Company,2,new,https://threatcluster.io/entities/company/Principal%20Financial%20Group
+26,Tourism,Industry,2,new,https://threatcluster.io/entities/industry/Tourism
+27,Shooting,Attack type,2,new,https://threatcluster.io/entities/attack-type/Shooting
+28,Armed Attack,Attack type,2,new,https://threatcluster.io/entities/attack-type/Armed%20Attack

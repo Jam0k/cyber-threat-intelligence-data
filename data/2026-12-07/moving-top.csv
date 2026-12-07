@@ -1,0 +1,10 @@
+rank,name,type,mentions_7d,change,url
+1,Data Breach,Attack type,1111,,https://threatcluster.io/entities/attack-type/Data%20Breach
+2,Russia,Country,898,,https://threatcluster.io/entities/country/Russia
+3,China,Country,643,,https://threatcluster.io/entities/country/China
+4,Ukraine,Country,623,,https://threatcluster.io/entities/country/Ukraine
+5,United States,Country,535,,https://threatcluster.io/entities/country/United%20States
+6,Government,Industry,495,,https://threatcluster.io/entities/industry/Government
+7,Iran,Country,452,,https://threatcluster.io/entities/country/Iran
+8,Malware,Attack type,384,,https://threatcluster.io/entities/attack-type/Malware
+9,Phishing,Attack type,346,,https://threatcluster.io/entities/attack-type/Phishing
