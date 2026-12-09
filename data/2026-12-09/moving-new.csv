@@ -1,0 +1,25 @@
+rank,name,type,mentions_7d,change,url
+1,Django4shell,Vulnerability,20,new,https://threatcluster.io/entities/vulnerability/Django4shell
+2,vBulletin2Shell,Vulnerability,19,new,https://threatcluster.io/entities/vulnerability/vBulletin2Shell
+3,PLC2Shell,Vulnerability,8,new,https://threatcluster.io/entities/vulnerability/PLC2Shell
+4,redwire,Ransomware group,5,new,https://threatcluster.io/entities/ransomware-group/redwire
+5,QuartzLine,Malware,5,new,https://threatcluster.io/entities/malware/QuartzLine
+6,ReLeak,Vulnerability,4,new,https://threatcluster.io/entities/vulnerability/ReLeak
+7,UNC7228,APT group,3,new,https://threatcluster.io/entities/apt-group/UNC7228
+8,CoughingDown,APT group,3,new,https://threatcluster.io/entities/apt-group/CoughingDown
+9,SnowSoul,Ransomware group,3,new,https://threatcluster.io/entities/ransomware-group/SnowSoul
+10,LawfulRAT,Malware,3,new,https://threatcluster.io/entities/malware/LawfulRAT
+11,P7zip,Tool,3,new,https://threatcluster.io/entities/tool/P7zip
+12,cAPTure-to-Kill,APT group,2,new,https://threatcluster.io/entities/apt-group/cAPTure-to-Kill
+13,Obstinate Mogwai,APT group,2,new,https://threatcluster.io/entities/apt-group/Obstinate%20Mogwai
+14,QingLong,Ransomware group,2,new,https://threatcluster.io/entities/ransomware-group/QingLong
+15,RedHive Stealer,Malware,2,new,https://threatcluster.io/entities/malware/RedHive%20Stealer
+16,IRAHook,Malware,2,new,https://threatcluster.io/entities/malware/IRAHook
+17,SMS Of Death,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/SMS%20Of%20Death
+18,EvilValet,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/EvilValet
+19,AndroidQF,Tool,2,new,https://threatcluster.io/entities/tool/AndroidQF
+20,Zero Breach Toolkit,Tool,2,new,https://threatcluster.io/entities/tool/Zero%20Breach%20Toolkit
+21,MVT,Tool,2,new,https://threatcluster.io/entities/tool/MVT
+22,UAV Engines,Company,2,new,https://threatcluster.io/entities/company/UAV%20Engines
+23,Tourism,Industry,2,new,https://threatcluster.io/entities/industry/Tourism
+24,Business Email Compromise (bec),Attack type,2,new,https://threatcluster.io/entities/attack-type/Business%20Email%20Compromise%20(bec)

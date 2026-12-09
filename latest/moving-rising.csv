@@ -1,51 +1,51 @@
 rank,name,type,mentions_7d,change,url
-1,Perplexity,Company,27,+999%,https://threatcluster.io/entities/company/Perplexity
-2,Hexstrike,Tool,40,+999%,https://threatcluster.io/entities/tool/Hexstrike
-3,Doordash,Company,65,+999%,https://threatcluster.io/entities/company/Doordash
-4,Global Affairs Canada,Company,31,+999%,https://threatcluster.io/entities/company/Global%20Affairs%20Canada
-5,Coles,Company,13,+999%,https://threatcluster.io/entities/company/Coles
-6,Docker Inc,Company,12,+999%,https://threatcluster.io/entities/company/Docker%20Inc
-7,Stryker,Company,11,+999%,https://threatcluster.io/entities/company/Stryker
-8,LevelBlue,Company,11,+999%,https://threatcluster.io/entities/company/LevelBlue
-9,SuSE,Company,11,+999%,https://threatcluster.io/entities/company/SuSE
-10,NoisyTCP,Vulnerability,10,+900%,https://threatcluster.io/entities/vulnerability/NoisyTCP
-11,eSentire,Company,10,+900%,https://threatcluster.io/entities/company/eSentire
-12,Toyota,Company,9,+800%,https://threatcluster.io/entities/company/Toyota
-13,Manchester United,Company,9,+800%,https://threatcluster.io/entities/company/Manchester%20United
-14,React2Shell,Malware,17,+750%,https://threatcluster.io/entities/malware/React2Shell
-15,Foxconn,Company,17,+750%,https://threatcluster.io/entities/company/Foxconn
-16,Northrop Grumman,Company,8,+700%,https://threatcluster.io/entities/company/Northrop%20Grumman
-17,Uzbekistan,Country,8,+700%,https://threatcluster.io/entities/country/Uzbekistan
-18,Montenegro,Country,8,+700%,https://threatcluster.io/entities/country/Montenegro
-19,Paraguay,Country,8,+700%,https://threatcluster.io/entities/country/Paraguay
-20,Citizen Lab,Company,15,+650%,https://threatcluster.io/entities/company/Citizen%20Lab
-21,ESET,Company,14,+600%,https://threatcluster.io/entities/company/ESET
-22,Synnovis,Ransomware group,7,+600%,https://threatcluster.io/entities/ransomware-group/Synnovis
-23,Akira,Ransomware group,7,+600%,https://threatcluster.io/entities/ransomware-group/Akira
-24,LunexStealer,Malware,7,+600%,https://threatcluster.io/entities/malware/LunexStealer
-25,RatHat,Malware,7,+600%,https://threatcluster.io/entities/malware/RatHat
-26,Al Jazeera,Company,7,+600%,https://threatcluster.io/entities/company/Al%20Jazeera
-27,Rolls-Royce,Company,7,+600%,https://threatcluster.io/entities/company/Rolls-Royce
-28,Committee To Protect Journalists,Company,6,+500%,https://threatcluster.io/entities/company/Committee%20To%20Protect%20Journalists
-29,Quantinuum,Company,6,+500%,https://threatcluster.io/entities/company/Quantinuum
-30,Reform UK,Company,6,+500%,https://threatcluster.io/entities/company/Reform%20UK
-31,Spyware,Attack type,21,+425%,https://threatcluster.io/entities/attack-type/Spyware
-32,Acronis,Tool,10,+400%,https://threatcluster.io/entities/tool/Acronis
-33,Watering Hole Attack,Attack type,5,+400%,https://threatcluster.io/entities/attack-type/Watering%20Hole%20Attack
-34,Azerbaijan,Country,27,+350%,https://threatcluster.io/entities/country/Azerbaijan
-35,Hostage Taking,Attack type,9,+350%,https://threatcluster.io/entities/attack-type/Hostage%20Taking
-36,Mining,Industry,18,+260%,https://threatcluster.io/entities/industry/Mining
-37,Pegasus,Malware,21,+250%,https://threatcluster.io/entities/malware/Pegasus
-38,Sri Lanka,Country,14,+250%,https://threatcluster.io/entities/country/Sri%20Lanka
-39,Wagner Group,APT group,7,+250%,https://threatcluster.io/entities/apt-group/Wagner%20Group
-40,Snyk,Tool,7,+250%,https://threatcluster.io/entities/tool/Snyk
-41,CyberStrikeAI,Tool,60,+233%,https://threatcluster.io/entities/tool/CyberStrikeAI
-42,Construction,Industry,10,+233%,https://threatcluster.io/entities/industry/Construction
-43,INC,Ransomware group,13,+225%,https://threatcluster.io/entities/ransomware-group/INC
-44,Oman,Country,34,+209%,https://threatcluster.io/entities/country/Oman
-45,Cuba,Country,24,+200%,https://threatcluster.io/entities/country/Cuba
-46,Cross-site Scripting,Attack type,15,+200%,https://threatcluster.io/entities/attack-type/Cross-site%20Scripting
-47,Europe,Country,9,+200%,https://threatcluster.io/entities/country/Europe
-48,React Native,Tool,6,+200%,https://threatcluster.io/entities/tool/React%20Native
-49,Mozambique,Country,6,+200%,https://threatcluster.io/entities/country/Mozambique
-50,Qatar,Country,56,+180%,https://threatcluster.io/entities/country/Qatar
+1,NHN Cloud,Company,26,+999%,https://threatcluster.io/entities/company/NHN%20Cloud
+2,HashiCorp,Company,22,+999%,https://threatcluster.io/entities/company/HashiCorp
+3,Manchester City,Company,16,+999%,https://threatcluster.io/entities/company/Manchester%20City
+4,Emperador,Ransomware group,14,+999%,https://threatcluster.io/entities/ransomware-group/Emperador
+5,Premier League,Company,11,+999%,https://threatcluster.io/entities/company/Premier%20League
+6,Doordash,Company,73,+943%,https://threatcluster.io/entities/company/Doordash
+7,Stryker,Company,10,+900%,https://threatcluster.io/entities/company/Stryker
+8,Nokia,Company,10,+900%,https://threatcluster.io/entities/company/Nokia
+9,INC,Ransomware group,19,+850%,https://threatcluster.io/entities/ransomware-group/INC
+10,Montenegro,Country,9,+800%,https://threatcluster.io/entities/country/Montenegro
+11,Manchester United,Company,8,+700%,https://threatcluster.io/entities/company/Manchester%20United
+12,The Wall Street Journal,Company,14,+600%,https://threatcluster.io/entities/company/The%20Wall%20Street%20Journal
+13,Rolls-Royce,Company,7,+600%,https://threatcluster.io/entities/company/Rolls-Royce
+14,Central African Republic,Country,7,+600%,https://threatcluster.io/entities/country/Central%20African%20Republic
+15,Mining,Industry,19,+533%,https://threatcluster.io/entities/industry/Mining
+16,Perplexity,Company,24,+500%,https://threatcluster.io/entities/company/Perplexity
+17,Ofcom,Company,12,+500%,https://threatcluster.io/entities/company/Ofcom
+18,Synnovis,Ransomware group,6,+500%,https://threatcluster.io/entities/ransomware-group/Synnovis
+19,Hounded,Malware,6,+500%,https://threatcluster.io/entities/malware/Hounded
+20,Log4Shell,Vulnerability,6,+500%,https://threatcluster.io/entities/vulnerability/Log4Shell
+21,Mimikatz,Tool,6,+500%,https://threatcluster.io/entities/tool/Mimikatz
+22,L3Harris,Company,6,+500%,https://threatcluster.io/entities/company/L3Harris
+23,General Motors,Company,6,+500%,https://threatcluster.io/entities/company/General%20Motors
+24,Harrods,Company,6,+500%,https://threatcluster.io/entities/company/Harrods
+25,Riverlane,Company,6,+500%,https://threatcluster.io/entities/company/Riverlane
+26,Hybrid Attack,Attack type,6,+500%,https://threatcluster.io/entities/attack-type/Hybrid%20Attack
+27,British Library,Company,22,+450%,https://threatcluster.io/entities/company/British%20Library
+28,Spotify,Company,20,+400%,https://threatcluster.io/entities/company/Spotify
+29,Log4j,Vulnerability,5,+400%,https://threatcluster.io/entities/vulnerability/Log4j
+30,Notion,Tool,5,+400%,https://threatcluster.io/entities/tool/Notion
+31,Pydantic AI,Tool,5,+400%,https://threatcluster.io/entities/tool/Pydantic%20AI
+32,Tshark,Tool,5,+400%,https://threatcluster.io/entities/tool/Tshark
+33,Globe And Mail,Company,5,+400%,https://threatcluster.io/entities/company/Globe%20And%20Mail
+34,MLflow,Company,5,+400%,https://threatcluster.io/entities/company/MLflow
+35,Romance Scam,Attack type,5,+400%,https://threatcluster.io/entities/attack-type/Romance%20Scam
+36,Guatemala,Country,9,+350%,https://threatcluster.io/entities/country/Guatemala
+37,ScreenConnect,Tool,8,+300%,https://threatcluster.io/entities/tool/ScreenConnect
+38,APT29,APT group,7,+250%,https://threatcluster.io/entities/apt-group/APT29
+39,Entertainment,Industry,16,+220%,https://threatcluster.io/entities/industry/Entertainment
+40,Cobalt Strike,Malware,18,+200%,https://threatcluster.io/entities/malware/Cobalt%20Strike
+41,Wagner Group,APT group,6,+200%,https://threatcluster.io/entities/apt-group/Wagner%20Group
+42,Bolivia,Country,6,+200%,https://threatcluster.io/entities/country/Bolivia
+43,Cross-site Scripting,Attack type,23,+188%,https://threatcluster.io/entities/attack-type/Cross-site%20Scripting
+44,Qatar,Country,63,+186%,https://threatcluster.io/entities/country/Qatar
+45,Togo,Country,14,+180%,https://threatcluster.io/entities/country/Togo
+46,Lockbit,Ransomware group,8,+167%,https://threatcluster.io/entities/ransomware-group/Lockbit
+47,Mass Shooting,Attack type,8,+167%,https://threatcluster.io/entities/attack-type/Mass%20Shooting
+48,Attack,Attack type,8,+167%,https://threatcluster.io/entities/attack-type/Attack
+49,Sabotage,Attack type,39,+160%,https://threatcluster.io/entities/attack-type/Sabotage
+50,Cuba,Country,26,+160%,https://threatcluster.io/entities/country/Cuba

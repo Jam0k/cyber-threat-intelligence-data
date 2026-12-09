@@ -1,0 +1,51 @@
+rank,country,code,articles_30d,stories_30d
+1,Russia,RU,3261,1196
+2,Ukraine,UA,2501,953
+3,United States,US,2261,1257
+4,China,CN,2178,959
+5,Iran,IR,1772,725
+6,United Kingdom,GB,899,503
+7,France,FR,883,450
+8,Israel,IL,878,465
+9,Germany,DE,863,480
+10,North Korea,KP,770,274
+11,South Korea,KR,767,337
+12,Australia,AU,711,316
+13,Canada,CA,698,324
+14,India,IN,595,363
+15,Japan,JP,553,321
+16,Poland,PL,478,237
+17,Singapore,SG,405,222
+18,Italy,IT,391,216
+19,Estonia,EE,299,155
+20,Saudi Arabia,SA,291,184
+21,Netherlands,NL,281,173
+22,Turkey,TR,276,192
+23,Taiwan,TW,271,157
+24,Pakistan,PK,252,127
+25,Spain,ES,242,143
+26,Ireland,IE,242,149
+27,Finland,FI,217,116
+28,Philippines,PH,216,131
+29,Sweden,SE,215,132
+30,United Arab Emirates,AE,204,125
+31,Norway,NO,192,115
+32,Mexico,MX,190,104
+33,Libya,LY,189,66
+34,Belgium,BE,187,110
+35,Brazil,BR,187,127
+36,Yemen,YE,186,112
+37,Indonesia,ID,183,116
+38,Switzerland,CH,182,97
+39,Malaysia,MY,179,115
+40,Qatar,QA,161,99
+41,Thailand,TH,161,102
+42,Vietnam,VN,158,103
+43,South Africa,ZA,158,102
+44,Denmark,DK,150,92
+45,Kuwait,KW,137,64
+46,New Zealand,NZ,136,68
+47,Romania,RO,134,73
+48,Lithuania,LT,134,93
+49,Iraq,IQ,131,91
+50,Nigeria,NG,127,77
