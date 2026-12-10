@@ -1,10 +1,10 @@
 rank,name,type,mentions_7d,change,url
-1,Data Breach,Attack type,1076,,https://threatcluster.io/entities/attack-type/Data%20Breach
-2,Russia,Country,928,,https://threatcluster.io/entities/country/Russia
-3,Ukraine,Country,685,,https://threatcluster.io/entities/country/Ukraine
-4,China,Country,652,,https://threatcluster.io/entities/country/China
-5,United States,Country,545,,https://threatcluster.io/entities/country/United%20States
-6,Iran,Country,429,,https://threatcluster.io/entities/country/Iran
-7,Government,Industry,377,,https://threatcluster.io/entities/industry/Government
-8,Malware,Attack type,321,,https://threatcluster.io/entities/attack-type/Malware
-9,Linux,Platform,306,,https://threatcluster.io/entities/platform/Linux
+1,Data Breach,Attack type,1124,,https://threatcluster.io/entities/attack-type/Data%20Breach
+2,Russia,Country,938,,https://threatcluster.io/entities/country/Russia
+3,Ukraine,Country,714,,https://threatcluster.io/entities/country/Ukraine
+4,China,Country,622,,https://threatcluster.io/entities/country/China
+5,United States,Country,584,,https://threatcluster.io/entities/country/United%20States
+6,Iran,Country,479,,https://threatcluster.io/entities/country/Iran
+7,Microsoft,Company,415,,https://threatcluster.io/entities/company/Microsoft
+8,Government,Industry,371,,https://threatcluster.io/entities/industry/Government
+9,Windows,Platform,363,,https://threatcluster.io/entities/platform/Windows

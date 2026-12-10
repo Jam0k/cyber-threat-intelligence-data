@@ -1,0 +1,51 @@
+rank,name,type,mentions_7d,change,url
+1,HashiCorp,Company,28,+999%,https://threatcluster.io/entities/company/HashiCorp
+2,NHN Cloud,Company,26,+999%,https://threatcluster.io/entities/company/NHN%20Cloud
+3,Emperador,Ransomware group,20,+999%,https://threatcluster.io/entities/ransomware-group/Emperador
+4,Manchester City,Company,16,+999%,https://threatcluster.io/entities/company/Manchester%20City
+5,Coles,Company,16,+999%,https://threatcluster.io/entities/company/Coles
+6,NAB,Company,15,+999%,https://threatcluster.io/entities/company/NAB
+7,Akamai,Company,25,+999%,https://threatcluster.io/entities/company/Akamai
+8,WatchTowr,Company,24,+999%,https://threatcluster.io/entities/company/WatchTowr
+9,Fortra,Company,12,+999%,https://threatcluster.io/entities/company/Fortra
+10,Doordash,Company,81,+999%,https://threatcluster.io/entities/company/Doordash
+11,Premier League,Company,11,+999%,https://threatcluster.io/entities/company/Premier%20League
+12,Nokia,Company,11,+999%,https://threatcluster.io/entities/company/Nokia
+13,Stryker,Company,10,+900%,https://threatcluster.io/entities/company/Stryker
+14,Monash IVF,Company,36,+800%,https://threatcluster.io/entities/company/Monash%20IVF
+15,Montenegro,Country,9,+800%,https://threatcluster.io/entities/country/Montenegro
+16,Ivanti,Company,25,+733%,https://threatcluster.io/entities/company/Ivanti
+17,Manchester United,Company,8,+700%,https://threatcluster.io/entities/company/Manchester%20United
+18,UPS,Company,8,+700%,https://threatcluster.io/entities/company/UPS
+19,FedEx,Company,8,+700%,https://threatcluster.io/entities/company/FedEx
+20,Kyiv Post,Company,8,+700%,https://threatcluster.io/entities/company/Kyiv%20Post
+21,Harrods,Company,7,+600%,https://threatcluster.io/entities/company/Harrods
+22,Amadeus,Company,7,+600%,https://threatcluster.io/entities/company/Amadeus
+23,Money Laundering,Attack type,7,+600%,https://threatcluster.io/entities/attack-type/Money%20Laundering
+24,Mining,Industry,19,+533%,https://threatcluster.io/entities/industry/Mining
+25,Synnovis,Ransomware group,6,+500%,https://threatcluster.io/entities/ransomware-group/Synnovis
+26,XMRig,Malware,6,+500%,https://threatcluster.io/entities/malware/XMRig
+27,Hybrid Attack,Attack type,6,+500%,https://threatcluster.io/entities/attack-type/Hybrid%20Attack
+28,Cobalt Strike,Malware,29,+480%,https://threatcluster.io/entities/malware/Cobalt%20Strike
+29,Code Injection,Attack type,39,+457%,https://threatcluster.io/entities/attack-type/Code%20Injection
+30,vBulletin2Shell,Vulnerability,16,+433%,https://threatcluster.io/entities/vulnerability/vBulletin2Shell
+31,Tshark,Tool,5,+400%,https://threatcluster.io/entities/tool/Tshark
+32,Aikido,Tool,5,+400%,https://threatcluster.io/entities/tool/Aikido
+33,Uvx,Tool,5,+400%,https://threatcluster.io/entities/tool/Uvx
+34,Pydantic AI,Tool,5,+400%,https://threatcluster.io/entities/tool/Pydantic%20AI
+35,Tajikistan,Country,5,+400%,https://threatcluster.io/entities/country/Tajikistan
+36,Romance Scam,Attack type,5,+400%,https://threatcluster.io/entities/attack-type/Romance%20Scam
+37,Robbery,Attack type,5,+400%,https://threatcluster.io/entities/attack-type/Robbery
+38,Mass Shooting,Attack type,9,+350%,https://threatcluster.io/entities/attack-type/Mass%20Shooting
+39,New Zealand,Country,63,+294%,https://threatcluster.io/entities/country/New%20Zealand
+40,Serbia,Country,25,+257%,https://threatcluster.io/entities/country/Serbia
+41,Kidnapping,Attack type,7,+250%,https://threatcluster.io/entities/attack-type/Kidnapping
+42,Unauthorized Access,Attack type,7,+250%,https://threatcluster.io/entities/attack-type/Unauthorized%20Access
+43,Qatar,Country,68,+240%,https://threatcluster.io/entities/country/Qatar
+44,Zambia,Country,10,+233%,https://threatcluster.io/entities/country/Zambia
+45,Extortion,Attack type,10,+233%,https://threatcluster.io/entities/attack-type/Extortion
+46,Cuba,Country,27,+200%,https://threatcluster.io/entities/country/Cuba
+47,Entertainment,Industry,15,+200%,https://threatcluster.io/entities/industry/Entertainment
+48,Web Shell,Attack type,15,+200%,https://threatcluster.io/entities/attack-type/Web%20Shell
+49,APT29,APT group,6,+200%,https://threatcluster.io/entities/apt-group/APT29
+50,Log4Shell,Vulnerability,6,+200%,https://threatcluster.io/entities/vulnerability/Log4Shell

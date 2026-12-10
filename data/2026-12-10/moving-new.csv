@@ -1,0 +1,25 @@
+rank,name,type,mentions_7d,change,url
+1,NemesIIS,Vulnerability,116,new,https://threatcluster.io/entities/vulnerability/NemesIIS
+2,Iis2bleed,Vulnerability,32,new,https://threatcluster.io/entities/vulnerability/Iis2bleed
+3,Turntag,Malware,13,new,https://threatcluster.io/entities/malware/Turntag
+4,PLC2Shell,Vulnerability,10,new,https://threatcluster.io/entities/vulnerability/PLC2Shell
+5,SystemKiller,Malware,5,new,https://threatcluster.io/entities/malware/SystemKiller
+6,TDGate,Malware,4,new,https://threatcluster.io/entities/malware/TDGate
+7,LawfulRAT,Malware,4,new,https://threatcluster.io/entities/malware/LawfulRAT
+8,ReLeak,Vulnerability,4,new,https://threatcluster.io/entities/vulnerability/ReLeak
+9,UNC7228,APT group,3,new,https://threatcluster.io/entities/apt-group/UNC7228
+10,CoughingDown,APT group,3,new,https://threatcluster.io/entities/apt-group/CoughingDown
+11,2027 dataleaks,Ransomware group,3,new,https://threatcluster.io/entities/ransomware-group/2027%20dataleaks
+12,SnowSoul,Ransomware group,3,new,https://threatcluster.io/entities/ransomware-group/SnowSoul
+13,NukeRAT,Malware,3,new,https://threatcluster.io/entities/malware/NukeRAT
+14,Struvite,APT group,2,new,https://threatcluster.io/entities/apt-group/Struvite
+15,cAPTure-to-Kill,APT group,2,new,https://threatcluster.io/entities/apt-group/cAPTure-to-Kill
+16,Obstinate Mogwai,APT group,2,new,https://threatcluster.io/entities/apt-group/Obstinate%20Mogwai
+17,QingLong,Ransomware group,2,new,https://threatcluster.io/entities/ransomware-group/QingLong
+18,StormStealer,Malware,2,new,https://threatcluster.io/entities/malware/StormStealer
+19,RedHive Stealer,Malware,2,new,https://threatcluster.io/entities/malware/RedHive%20Stealer
+20,SMS Of Death,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/SMS%20Of%20Death
+21,SOOP,Company,2,new,https://threatcluster.io/entities/company/SOOP
+22,BYU,Company,2,new,https://threatcluster.io/entities/company/BYU
+23,Tourism,Industry,2,new,https://threatcluster.io/entities/industry/Tourism
+24,Chemical Attack,Attack type,2,new,https://threatcluster.io/entities/attack-type/Chemical%20Attack
