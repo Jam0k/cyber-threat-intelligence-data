@@ -1,87 +1,88 @@
 rank,country,code,victims_30d,url
-1,United States,US,662,https://threatcluster.io/dark-web/country/us
-2,United Kingdom,GB,149,https://threatcluster.io/dark-web/country/gb
-3,Canada,CA,74,https://threatcluster.io/dark-web/country/ca
-4,Germany,DE,69,https://threatcluster.io/dark-web/country/de
-5,France,FR,46,https://threatcluster.io/dark-web/country/fr
-6,Italy,IT,34,https://threatcluster.io/dark-web/country/it
-7,India,IN,31,https://threatcluster.io/dark-web/country/in
-8,Australia,AU,26,https://threatcluster.io/dark-web/country/au
-9,Brazil,BR,24,https://threatcluster.io/dark-web/country/br
-10,Mexico,MX,22,https://threatcluster.io/dark-web/country/mx
-11,Spain,ES,19,https://threatcluster.io/dark-web/country/es
-12,Switzerland,CH,19,https://threatcluster.io/dark-web/country/ch
+1,United States,US,684,https://threatcluster.io/dark-web/country/us
+2,United Kingdom,GB,150,https://threatcluster.io/dark-web/country/gb
+3,Canada,CA,76,https://threatcluster.io/dark-web/country/ca
+4,Germany,DE,74,https://threatcluster.io/dark-web/country/de
+5,France,FR,47,https://threatcluster.io/dark-web/country/fr
+6,Italy,IT,37,https://threatcluster.io/dark-web/country/it
+7,Switzerland,CH,30,https://threatcluster.io/dark-web/country/ch
+8,India,IN,30,https://threatcluster.io/dark-web/country/in
+9,Brazil,BR,26,https://threatcluster.io/dark-web/country/br
+10,Australia,AU,25,https://threatcluster.io/dark-web/country/au
+11,Mexico,MX,22,https://threatcluster.io/dark-web/country/mx
+12,Spain,ES,18,https://threatcluster.io/dark-web/country/es
 13,Japan,JP,18,https://threatcluster.io/dark-web/country/jp
-14,Philippines,PH,14,https://threatcluster.io/dark-web/country/ph
-15,Malaysia,MY,12,https://threatcluster.io/dark-web/country/my
-16,Indonesia,ID,12,https://threatcluster.io/dark-web/country/id
-17,Argentina,AR,12,https://threatcluster.io/dark-web/country/ar
-18,United Arab Emirates,AE,10,https://threatcluster.io/dark-web/country/ae
-19,Taiwan,TW,10,https://threatcluster.io/dark-web/country/tw
-20,Colombia,CO,10,https://threatcluster.io/dark-web/country/co
-21,Netherlands,NL,8,https://threatcluster.io/dark-web/country/nl
-22,Thailand,TH,8,https://threatcluster.io/dark-web/country/th
-23,Turkey,TR,8,https://threatcluster.io/dark-web/country/tr
-24,Saudi Arabia,SA,8,https://threatcluster.io/dark-web/country/sa
-25,Singapore,SG,7,https://threatcluster.io/dark-web/country/sg
-26,Ireland,IE,7,https://threatcluster.io/dark-web/country/ie
-27,China,CN,7,https://threatcluster.io/dark-web/country/cn
-28,Vietnam,VN,7,https://threatcluster.io/dark-web/country/vn
-29,Belgium,BE,6,https://threatcluster.io/dark-web/country/be
+14,United Arab Emirates,AE,14,https://threatcluster.io/dark-web/country/ae
+15,Philippines,PH,14,https://threatcluster.io/dark-web/country/ph
+16,Malaysia,MY,13,https://threatcluster.io/dark-web/country/my
+17,Indonesia,ID,12,https://threatcluster.io/dark-web/country/id
+18,Argentina,AR,12,https://threatcluster.io/dark-web/country/ar
+19,Colombia,CO,10,https://threatcluster.io/dark-web/country/co
+20,Taiwan,TW,10,https://threatcluster.io/dark-web/country/tw
+21,Singapore,SG,9,https://threatcluster.io/dark-web/country/sg
+22,Saudi Arabia,SA,9,https://threatcluster.io/dark-web/country/sa
+23,Turkey,TR,9,https://threatcluster.io/dark-web/country/tr
+24,Netherlands,NL,8,https://threatcluster.io/dark-web/country/nl
+25,Thailand,TH,8,https://threatcluster.io/dark-web/country/th
+26,China,CN,8,https://threatcluster.io/dark-web/country/cn
+27,Ireland,IE,8,https://threatcluster.io/dark-web/country/ie
+28,Vietnam,VN,8,https://threatcluster.io/dark-web/country/vn
+29,South Korea,KR,6,https://threatcluster.io/dark-web/country/kr
 30,Hong Kong,HK,6,https://threatcluster.io/dark-web/country/hk
-31,Israel,IL,5,https://threatcluster.io/dark-web/country/il
-32,Sweden,SE,5,https://threatcluster.io/dark-web/country/se
-33,Iran,IR,5,https://threatcluster.io/dark-web/country/ir
-34,South Africa,ZA,5,https://threatcluster.io/dark-web/country/za
-35,Czech Republic,CZ,5,https://threatcluster.io/dark-web/country/cz
-36,South Korea,KR,5,https://threatcluster.io/dark-web/country/kr
-37,Denmark,DK,5,https://threatcluster.io/dark-web/country/dk
-38,Romania,RO,5,https://threatcluster.io/dark-web/country/ro
-39,Peru,PE,4,https://threatcluster.io/dark-web/country/pe
-40,Norway,NO,4,https://threatcluster.io/dark-web/country/no
-41,Chile,CL,4,https://threatcluster.io/dark-web/country/cl
-42,Pakistan,PK,4,https://threatcluster.io/dark-web/country/pk
-43,United States,United States,4,https://threatcluster.io/dark-web/country/united states
+31,Belgium,BE,6,https://threatcluster.io/dark-web/country/be
+32,Denmark,DK,5,https://threatcluster.io/dark-web/country/dk
+33,Sweden,SE,5,https://threatcluster.io/dark-web/country/se
+34,Iran,IR,5,https://threatcluster.io/dark-web/country/ir
+35,Romania,RO,5,https://threatcluster.io/dark-web/country/ro
+36,Czech Republic,CZ,5,https://threatcluster.io/dark-web/country/cz
+37,Israel,IL,5,https://threatcluster.io/dark-web/country/il
+38,South Africa,ZA,5,https://threatcluster.io/dark-web/country/za
+39,Norway,NO,4,https://threatcluster.io/dark-web/country/no
+40,Chile,CL,4,https://threatcluster.io/dark-web/country/cl
+41,Peru,PE,4,https://threatcluster.io/dark-web/country/pe
+42,Poland,PL,4,https://threatcluster.io/dark-web/country/pl
+43,Pakistan,PK,4,https://threatcluster.io/dark-web/country/pk
 44,Macedonia,MK,4,https://threatcluster.io/dark-web/country/mk
-45,Finland,FI,3,https://threatcluster.io/dark-web/country/fi
-46,Palestine,PS,3,https://threatcluster.io/dark-web/country/ps
-47,Portugal,PT,3,https://threatcluster.io/dark-web/country/pt
-48,Kuwait,KW,3,https://threatcluster.io/dark-web/country/kw
-49,Poland,PL,3,https://threatcluster.io/dark-web/country/pl
+45,Austria,AT,4,https://threatcluster.io/dark-web/country/at
+46,United States,United States,4,https://threatcluster.io/dark-web/country/united states
+47,Kuwait,KW,3,https://threatcluster.io/dark-web/country/kw
+48,Portugal,PT,3,https://threatcluster.io/dark-web/country/pt
+49,Greece,GR,3,https://threatcluster.io/dark-web/country/gr
 50,Dominican Rep.,DO,3,https://threatcluster.io/dark-web/country/do
-51,Greece,GR,3,https://threatcluster.io/dark-web/country/gr
-52,Austria,AT,3,https://threatcluster.io/dark-web/country/at
-53,Qatar,QA,2,https://threatcluster.io/dark-web/country/qa
-54,Russia,RU,2,https://threatcluster.io/dark-web/country/ru
-55,Ecuador,EC,2,https://threatcluster.io/dark-web/country/ec
-56,Kenya,KE,2,https://threatcluster.io/dark-web/country/ke
-57,Ethiopia,ET,2,https://threatcluster.io/dark-web/country/et
+51,Finland,FI,3,https://threatcluster.io/dark-web/country/fi
+52,Palestine,PS,3,https://threatcluster.io/dark-web/country/ps
+53,Kenya,KE,3,https://threatcluster.io/dark-web/country/ke
+54,Egypt,EG,2,https://threatcluster.io/dark-web/country/eg
+55,Qatar,QA,2,https://threatcluster.io/dark-web/country/qa
+56,Botswana,BW,2,https://threatcluster.io/dark-web/country/bw
+57,Cyprus,CY,2,https://threatcluster.io/dark-web/country/cy
 58,Croatia,HR,2,https://threatcluster.io/dark-web/country/hr
-59,Egypt,EG,2,https://threatcluster.io/dark-web/country/eg
+59,Russia,RU,2,https://threatcluster.io/dark-web/country/ru
 60,New Zealand,NZ,2,https://threatcluster.io/dark-web/country/nz
-61,Benin,BJ,2,https://threatcluster.io/dark-web/country/bj
-62,Cyprus,CY,2,https://threatcluster.io/dark-web/country/cy
-63,Botswana,BW,2,https://threatcluster.io/dark-web/country/bw
-64,Venezuela,VE,1,https://threatcluster.io/dark-web/country/ve
-65,India,India,1,https://threatcluster.io/dark-web/country/india
+61,Ethiopia,ET,2,https://threatcluster.io/dark-web/country/et
+62,Benin,BJ,2,https://threatcluster.io/dark-web/country/bj
+63,Ecuador,EC,2,https://threatcluster.io/dark-web/country/ec
+64,Ghana,GH,1,https://threatcluster.io/dark-web/country/gh
+65,Panama,PA,1,https://threatcluster.io/dark-web/country/pa
 66,AI,AI,1,https://threatcluster.io/dark-web/country/ai
-67,Morocco,MA,1,https://threatcluster.io/dark-web/country/ma
-68,IO,IO,1,https://threatcluster.io/dark-web/country/io
-69,Greenland,GL,1,https://threatcluster.io/dark-web/country/gl
-70,Jamaica,JM,1,https://threatcluster.io/dark-web/country/jm
-71,Mozambique,MZ,1,https://threatcluster.io/dark-web/country/mz
-72,Panama,PA,1,https://threatcluster.io/dark-web/country/pa
-73,Ghana,GH,1,https://threatcluster.io/dark-web/country/gh
-74,MU,MU,1,https://threatcluster.io/dark-web/country/mu
-75,Bangladesh,BD,1,https://threatcluster.io/dark-web/country/bd
-76,GP,GP,1,https://threatcluster.io/dark-web/country/gp
-77,Hungary,HU,1,https://threatcluster.io/dark-web/country/hu
-78,Nigeria,NG,1,https://threatcluster.io/dark-web/country/ng
-79,Canada,Canada,1,https://threatcluster.io/dark-web/country/canada
-80,Tanzania,TZ,1,https://threatcluster.io/dark-web/country/tz
-81,Nepal,NP,1,https://threatcluster.io/dark-web/country/np
-82,Bahamas,BS,1,https://threatcluster.io/dark-web/country/bs
-83,Switzerland,Switzerland,1,https://threatcluster.io/dark-web/country/switzerland
-84,Bulgaria,BG,1,https://threatcluster.io/dark-web/country/bg
-85,Gabon,GA,1,https://threatcluster.io/dark-web/country/ga
-86,MF,MF,1,https://threatcluster.io/dark-web/country/mf
+67,Jamaica,JM,1,https://threatcluster.io/dark-web/country/jm
+68,Dem. Rep. Congo,CD,1,https://threatcluster.io/dark-web/country/cd
+69,Morocco,MA,1,https://threatcluster.io/dark-web/country/ma
+70,MU,MU,1,https://threatcluster.io/dark-web/country/mu
+71,Bahamas,BS,1,https://threatcluster.io/dark-web/country/bs
+72,India,India,1,https://threatcluster.io/dark-web/country/india
+73,GP,GP,1,https://threatcluster.io/dark-web/country/gp
+74,Gabon,GA,1,https://threatcluster.io/dark-web/country/ga
+75,MF,MF,1,https://threatcluster.io/dark-web/country/mf
+76,Honduras,HN,1,https://threatcluster.io/dark-web/country/hn
+77,Switzerland,Switzerland,1,https://threatcluster.io/dark-web/country/switzerland
+78,Mozambique,MZ,1,https://threatcluster.io/dark-web/country/mz
+79,Bangladesh,BD,1,https://threatcluster.io/dark-web/country/bd
+80,Venezuela,VE,1,https://threatcluster.io/dark-web/country/ve
+81,Canada,Canada,1,https://threatcluster.io/dark-web/country/canada
+82,Tanzania,TZ,1,https://threatcluster.io/dark-web/country/tz
+83,Nigeria,NG,1,https://threatcluster.io/dark-web/country/ng
+84,IO,IO,1,https://threatcluster.io/dark-web/country/io
+85,Greenland,GL,1,https://threatcluster.io/dark-web/country/gl
+86,Bulgaria,BG,1,https://threatcluster.io/dark-web/country/bg
+87,Hungary,HU,1,https://threatcluster.io/dark-web/country/hu
