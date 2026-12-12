@@ -1,0 +1,10 @@
+rank,name,type,mentions_7d,change,url
+1,Data Breach,Attack type,1156,,https://threatcluster.io/entities/attack-type/Data%20Breach
+2,Microsoft,Company,552,,https://threatcluster.io/entities/company/Microsoft
+3,Windows,Platform,420,,https://threatcluster.io/entities/platform/Windows
+4,Government,Industry,414,,https://threatcluster.io/entities/industry/Government
+5,Malware,Attack type,389,,https://threatcluster.io/entities/attack-type/Malware
+6,Russia,Country,374,,https://threatcluster.io/entities/country/Russia
+7,Remote Code Execution,Attack type,343,,https://threatcluster.io/entities/attack-type/Remote%20Code%20Execution
+8,China,Country,334,,https://threatcluster.io/entities/country/China
+9,Financial,Industry,311,,https://threatcluster.io/entities/industry/Financial

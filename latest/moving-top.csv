@@ -1,10 +1,10 @@
 rank,name,type,mentions_7d,change,url
-1,Data Breach,Attack type,1135,,https://threatcluster.io/entities/attack-type/Data%20Breach
-2,Russia,Country,882,,https://threatcluster.io/entities/country/Russia
-3,Ukraine,Country,685,,https://threatcluster.io/entities/country/Ukraine
-4,United States,Country,549,,https://threatcluster.io/entities/country/United%20States
-5,China,Country,545,,https://threatcluster.io/entities/country/China
-6,Iran,Country,487,,https://threatcluster.io/entities/country/Iran
-7,Microsoft,Company,483,,https://threatcluster.io/entities/company/Microsoft
-8,Government,Industry,372,,https://threatcluster.io/entities/industry/Government
-9,Malware,Attack type,367,,https://threatcluster.io/entities/attack-type/Malware
+1,Data Breach,Attack type,1156,,https://threatcluster.io/entities/attack-type/Data%20Breach
+2,Microsoft,Company,552,,https://threatcluster.io/entities/company/Microsoft
+3,Windows,Platform,420,,https://threatcluster.io/entities/platform/Windows
+4,Government,Industry,414,,https://threatcluster.io/entities/industry/Government
+5,Malware,Attack type,389,,https://threatcluster.io/entities/attack-type/Malware
+6,Russia,Country,374,,https://threatcluster.io/entities/country/Russia
+7,Remote Code Execution,Attack type,343,,https://threatcluster.io/entities/attack-type/Remote%20Code%20Execution
+8,China,Country,334,,https://threatcluster.io/entities/country/China
+9,Financial,Industry,311,,https://threatcluster.io/entities/industry/Financial

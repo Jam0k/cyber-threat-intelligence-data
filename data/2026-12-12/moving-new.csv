@@ -1,0 +1,23 @@
+rank,name,type,mentions_7d,change,url
+1,NemesIIS,Vulnerability,292,new,https://threatcluster.io/entities/vulnerability/NemesIIS
+2,Iis2bleed,Vulnerability,75,new,https://threatcluster.io/entities/vulnerability/Iis2bleed
+3,Plume Castle,APT group,12,new,https://threatcluster.io/entities/apt-group/Plume%20Castle
+4,UNC6851,APT group,8,new,https://threatcluster.io/entities/apt-group/UNC6851
+5,Jet2,Company,7,new,https://threatcluster.io/entities/company/Jet2
+6,Lattice,Malware,6,new,https://threatcluster.io/entities/malware/Lattice
+7,WalletLink,Malware,6,new,https://threatcluster.io/entities/malware/WalletLink
+8,Storm-2562,APT group,5,new,https://threatcluster.io/entities/apt-group/Storm-2562
+9,Contracon,Ransomware group,4,new,https://threatcluster.io/entities/ransomware-group/Contracon
+10,Struvite,APT group,3,new,https://threatcluster.io/entities/apt-group/Struvite
+11,2027 dataleaks,Ransomware group,3,new,https://threatcluster.io/entities/ransomware-group/2027%20dataleaks
+12,Image-Line,Company,3,new,https://threatcluster.io/entities/company/Image-Line
+13,Boots Online Doctor,Company,3,new,https://threatcluster.io/entities/company/Boots%20Online%20Doctor
+14,Silence,APT group,2,new,https://threatcluster.io/entities/apt-group/Silence
+15,EfsPotato,Malware,2,new,https://threatcluster.io/entities/malware/EfsPotato
+16,Graphode,Malware,2,new,https://threatcluster.io/entities/malware/Graphode
+17,Pressgang,Malware,2,new,https://threatcluster.io/entities/malware/Pressgang
+18,OtterCandy,Malware,2,new,https://threatcluster.io/entities/malware/OtterCandy
+19,Use-After-Rebirth,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/Use-After-Rebirth
+20,Vimo,Company,2,new,https://threatcluster.io/entities/company/Vimo
+21,Bootkit,Attack type,2,new,https://threatcluster.io/entities/attack-type/Bootkit
+22,Use After Free,Attack type,2,new,https://threatcluster.io/entities/attack-type/Use%20After%20Free

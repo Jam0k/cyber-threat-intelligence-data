@@ -1,0 +1,51 @@
+rank,name,type,mentions_7d,change,url
+1,Fiji,Country,66,+999%,https://threatcluster.io/entities/country/Fiji
+2,HashiCorp,Company,42,+999%,https://threatcluster.io/entities/company/HashiCorp
+3,Ivanti,Company,38,+999%,https://threatcluster.io/entities/company/Ivanti
+4,Ethiopia,Country,69,+999%,https://threatcluster.io/entities/country/Ethiopia
+5,Predator,Malware,31,+999%,https://threatcluster.io/entities/malware/Predator
+6,Transnet,Company,30,+999%,https://threatcluster.io/entities/company/Transnet
+7,Code Injection,Attack type,81,+999%,https://threatcluster.io/entities/attack-type/Code%20Injection
+8,NAB,Company,26,+999%,https://threatcluster.io/entities/company/NAB
+9,Akamai,Company,26,+999%,https://threatcluster.io/entities/company/Akamai
+10,TeamViewer,Tool,44,+999%,https://threatcluster.io/entities/tool/TeamViewer
+11,Ryanair,Company,36,+999%,https://threatcluster.io/entities/company/Ryanair
+12,Fortra,Company,14,+999%,https://threatcluster.io/entities/company/Fortra
+13,Trend Micro,Company,13,+999%,https://threatcluster.io/entities/company/Trend%20Micro
+14,OWAReaper,Malware,12,+999%,https://threatcluster.io/entities/malware/OWAReaper
+15,Zambia,Country,67,+999%,https://threatcluster.io/entities/country/Zambia
+16,Unauthorized Access,Attack type,10,+900%,https://threatcluster.io/entities/attack-type/Unauthorized%20Access
+17,XMRig,Malware,19,+850%,https://threatcluster.io/entities/malware/XMRig
+18,Sri Lanka,Country,75,+838%,https://threatcluster.io/entities/country/Sri%20Lanka
+19,Previdian,Company,18,+800%,https://threatcluster.io/entities/company/Previdian
+20,Japan Airlines,Company,9,+800%,https://threatcluster.io/entities/company/Japan%20Airlines
+21,University Of Rochester Medical Center,Company,8,+700%,https://threatcluster.io/entities/company/University%20Of%20Rochester%20Medical%20Center
+22,Wizz Air,Company,8,+700%,https://threatcluster.io/entities/company/Wizz%20Air
+23,Valve,Company,8,+700%,https://threatcluster.io/entities/company/Valve
+24,Iceland,Country,8,+700%,https://threatcluster.io/entities/country/Iceland
+25,Egypt,Country,15,+650%,https://threatcluster.io/entities/country/Egypt
+26,GreyNoise,Company,27,+575%,https://threatcluster.io/entities/company/GreyNoise
+27,Citrix,Company,20,+567%,https://threatcluster.io/entities/company/Citrix
+28,Nigeria,Country,97,+547%,https://threatcluster.io/entities/country/Nigeria
+29,Citrix NetScaler,Vulnerability,12,+500%,https://threatcluster.io/entities/vulnerability/Citrix%20NetScaler
+30,Censys,Tool,12,+500%,https://threatcluster.io/entities/tool/Censys
+31,Amadeus,Company,12,+500%,https://threatcluster.io/entities/company/Amadeus
+32,BlackSuit,Ransomware group,6,+500%,https://threatcluster.io/entities/ransomware-group/BlackSuit
+33,Donut,Tool,6,+500%,https://threatcluster.io/entities/tool/Donut
+34,Cmd.exe,Tool,6,+500%,https://threatcluster.io/entities/tool/Cmd.exe
+35,HP,Company,6,+500%,https://threatcluster.io/entities/company/HP
+36,Rescana,Company,6,+500%,https://threatcluster.io/entities/company/Rescana
+37,Cryptomining,Attack type,6,+500%,https://threatcluster.io/entities/attack-type/Cryptomining
+38,Cobalt Strike,Malware,46,+475%,https://threatcluster.io/entities/malware/Cobalt%20Strike
+39,Trail Of Bits,Company,11,+450%,https://threatcluster.io/entities/company/Trail%20Of%20Bits
+40,Munich Re,Company,11,+450%,https://threatcluster.io/entities/company/Munich%20Re
+41,Web Shell,Attack type,40,+400%,https://threatcluster.io/entities/attack-type/Web%20Shell
+42,Microsoft Teams,Tool,15,+400%,https://threatcluster.io/entities/tool/Microsoft%20Teams
+43,Vapor Panda,APT group,10,+400%,https://threatcluster.io/entities/apt-group/Vapor%20Panda
+44,PureHVNC,Malware,5,+400%,https://threatcluster.io/entities/malware/PureHVNC
+45,Plink,Tool,5,+400%,https://threatcluster.io/entities/tool/Plink
+46,Hybrid Attack,Attack type,5,+400%,https://threatcluster.io/entities/attack-type/Hybrid%20Attack
+47,Ghana,Country,69,+360%,https://threatcluster.io/entities/country/Ghana
+48,Cryptojacking,Attack type,17,+325%,https://threatcluster.io/entities/attack-type/Cryptojacking
+49,Aerospace,Industry,21,+250%,https://threatcluster.io/entities/industry/Aerospace
+50,SOCRadar,Tool,14,+250%,https://threatcluster.io/entities/tool/SOCRadar
