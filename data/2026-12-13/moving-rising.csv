@@ -1,0 +1,51 @@
+rank,name,type,mentions_7d,change,url
+1,Wizz Air,Company,60,+999%,https://threatcluster.io/entities/company/Wizz%20Air
+2,Ryanair,Company,98,+999%,https://threatcluster.io/entities/company/Ryanair
+3,Predator,Malware,44,+999%,https://threatcluster.io/entities/malware/Predator
+4,HashiCorp,Company,43,+999%,https://threatcluster.io/entities/company/HashiCorp
+5,Ivanti,Company,38,+999%,https://threatcluster.io/entities/company/Ivanti
+6,Fiji,Country,65,+999%,https://threatcluster.io/entities/country/Fiji
+7,Transnet,Company,30,+999%,https://threatcluster.io/entities/company/Transnet
+8,Code Injection,Attack type,85,+999%,https://threatcluster.io/entities/attack-type/Code%20Injection
+9,NAB,Company,26,+999%,https://threatcluster.io/entities/company/NAB
+10,Akamai,Company,26,+999%,https://threatcluster.io/entities/company/Akamai
+11,Ethiopia,Country,68,+999%,https://threatcluster.io/entities/country/Ethiopia
+12,TeamViewer,Tool,44,+999%,https://threatcluster.io/entities/tool/TeamViewer
+13,Transnet Port Terminals,Company,18,+999%,https://threatcluster.io/entities/company/Transnet%20Port%20Terminals
+14,Fortra,Company,15,+999%,https://threatcluster.io/entities/company/Fortra
+15,OWAReaper,Malware,12,+999%,https://threatcluster.io/entities/malware/OWAReaper
+16,Zambia,Country,67,+999%,https://threatcluster.io/entities/country/Zambia
+17,Unauthorized Access,Attack type,11,+999%,https://threatcluster.io/entities/attack-type/Unauthorized%20Access
+18,Japan Airlines,Company,10,+900%,https://threatcluster.io/entities/company/Japan%20Airlines
+19,Liberty Mutual,Company,10,+900%,https://threatcluster.io/entities/company/Liberty%20Mutual
+20,Previdian,Company,18,+800%,https://threatcluster.io/entities/company/Previdian
+21,Iceland,Country,9,+800%,https://threatcluster.io/entities/country/Iceland
+22,Sri Lanka,Country,73,+711%,https://threatcluster.io/entities/country/Sri%20Lanka
+23,Valve,Company,8,+700%,https://threatcluster.io/entities/company/Valve
+24,Cryptomining,Attack type,8,+700%,https://threatcluster.io/entities/attack-type/Cryptomining
+25,Cobalt Strike,Malware,47,+683%,https://threatcluster.io/entities/malware/Cobalt%20Strike
+26,Citrix,Company,22,+633%,https://threatcluster.io/entities/company/Citrix
+27,Nigeria,Country,100,+614%,https://threatcluster.io/entities/country/Nigeria
+28,Microsoft Teams,Tool,21,+600%,https://threatcluster.io/entities/tool/Microsoft%20Teams
+29,Donut,Tool,7,+600%,https://threatcluster.io/entities/tool/Donut
+30,Standard Chartered,Company,13,+550%,https://threatcluster.io/entities/company/Standard%20Chartered
+31,Amadeus,Company,13,+550%,https://threatcluster.io/entities/company/Amadeus
+32,Web Shell,Attack type,45,+543%,https://threatcluster.io/entities/attack-type/Web%20Shell
+33,Citrix NetScaler,Vulnerability,12,+500%,https://threatcluster.io/entities/vulnerability/Citrix%20NetScaler
+34,Censys,Tool,12,+500%,https://threatcluster.io/entities/tool/Censys
+35,BlackSuit,Ransomware group,6,+500%,https://threatcluster.io/entities/ransomware-group/BlackSuit
+36,Cmd.exe,Tool,6,+500%,https://threatcluster.io/entities/tool/Cmd.exe
+37,IKEA,Company,6,+500%,https://threatcluster.io/entities/company/IKEA
+38,Rescana,Company,6,+500%,https://threatcluster.io/entities/company/Rescana
+39,Malwarebytes,Company,6,+500%,https://threatcluster.io/entities/company/Malwarebytes
+40,HP,Company,6,+500%,https://threatcluster.io/entities/company/HP
+41,Cryptojacking,Attack type,20,+400%,https://threatcluster.io/entities/attack-type/Cryptojacking
+42,Egypt,Country,15,+400%,https://threatcluster.io/entities/country/Egypt
+43,PureHVNC,Malware,5,+400%,https://threatcluster.io/entities/malware/PureHVNC
+44,Plink,Tool,5,+400%,https://threatcluster.io/entities/tool/Plink
+45,Pipedream,Tool,5,+400%,https://threatcluster.io/entities/tool/Pipedream
+46,Hybrid Attack,Attack type,5,+400%,https://threatcluster.io/entities/attack-type/Hybrid%20Attack
+47,Spoofing,Attack type,5,+400%,https://threatcluster.io/entities/attack-type/Spoofing
+48,Ghana,Country,69,+360%,https://threatcluster.io/entities/country/Ghana
+49,XMRig,Malware,17,+325%,https://threatcluster.io/entities/malware/XMRig
+50,Aviation,Industry,12,+300%,https://threatcluster.io/entities/industry/Aviation
