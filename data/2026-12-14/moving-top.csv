@@ -1,0 +1,10 @@
+rank,name,type,mentions_7d,change,url
+1,Data Breach,Attack type,1252,,https://threatcluster.io/entities/attack-type/Data%20Breach
+2,Microsoft,Company,597,,https://threatcluster.io/entities/company/Microsoft
+3,Government,Industry,480,,https://threatcluster.io/entities/industry/Government
+4,Windows,Platform,454,,https://threatcluster.io/entities/platform/Windows
+5,Malware,Attack type,398,,https://threatcluster.io/entities/attack-type/Malware
+6,Remote Code Execution,Attack type,363,,https://threatcluster.io/entities/attack-type/Remote%20Code%20Execution
+7,Asp.net,Platform,329,,https://threatcluster.io/entities/platform/Asp.net
+8,NemesIIS,Vulnerability,317,,https://threatcluster.io/entities/vulnerability/NemesIIS
+9,Financial,Industry,312,,https://threatcluster.io/entities/industry/Financial
