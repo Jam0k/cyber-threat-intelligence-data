@@ -1,10 +1,10 @@
 rank,name,type,mentions_7d,change,url
-1,Data Breach,Attack type,1256,,https://threatcluster.io/entities/attack-type/Data%20Breach
-2,Microsoft,Company,601,,https://threatcluster.io/entities/company/Microsoft
-3,Government,Industry,486,,https://threatcluster.io/entities/industry/Government
-4,Windows,Platform,484,,https://threatcluster.io/entities/platform/Windows
-5,Malware,Attack type,441,,https://threatcluster.io/entities/attack-type/Malware
-6,NemesIIS,Vulnerability,419,,https://threatcluster.io/entities/vulnerability/NemesIIS
-7,Asp.net,Platform,401,,https://threatcluster.io/entities/platform/Asp.net
-8,Russia,Country,392,,https://threatcluster.io/entities/country/Russia
-9,Remote Code Execution,Attack type,384,,https://threatcluster.io/entities/attack-type/Remote%20Code%20Execution
+1,Data Breach,Attack type,1275,,https://threatcluster.io/entities/attack-type/Data%20Breach
+2,Government,Industry,462,,https://threatcluster.io/entities/industry/Government
+3,Malware,Attack type,449,,https://threatcluster.io/entities/attack-type/Malware
+4,Microsoft,Company,436,,https://threatcluster.io/entities/company/Microsoft
+5,Windows,Platform,399,,https://threatcluster.io/entities/platform/Windows
+6,Russia,Country,389,,https://threatcluster.io/entities/country/Russia
+7,Phishing,Attack type,356,,https://threatcluster.io/entities/attack-type/Phishing
+8,NemesIIS,Vulnerability,335,,https://threatcluster.io/entities/vulnerability/NemesIIS
+9,Ransomware,Attack type,324,,https://threatcluster.io/entities/attack-type/Ransomware

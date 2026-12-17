@@ -1,32 +1,36 @@
 rank,name,type,mentions_7d,change,url
-1,Plume Castle,APT group,13,new,https://threatcluster.io/entities/apt-group/Plume%20Castle
-2,SoftSeal,Vulnerability,13,new,https://threatcluster.io/entities/vulnerability/SoftSeal
-3,UNC6851,APT group,8,new,https://threatcluster.io/entities/apt-group/UNC6851
-4,Hotd0g,Vulnerability,8,new,https://threatcluster.io/entities/vulnerability/Hotd0g
-5,Hostile Harbor,Tool,7,new,https://threatcluster.io/entities/tool/Hostile%20Harbor
-6,Storm-2453,APT group,6,new,https://threatcluster.io/entities/apt-group/Storm-2453
-7,Storm-2562,APT group,5,new,https://threatcluster.io/entities/apt-group/Storm-2562
-8,AI Hulud,Malware,5,new,https://threatcluster.io/entities/malware/AI%20Hulud
-9,TdAgent,Malware,5,new,https://threatcluster.io/entities/malware/TdAgent
-10,Contracon,Ransomware group,4,new,https://threatcluster.io/entities/ransomware-group/Contracon
-11,RedLogin,Tool,4,new,https://threatcluster.io/entities/tool/RedLogin
-12,StormCloud,APT group,3,new,https://threatcluster.io/entities/apt-group/StormCloud
-13,PickBucket,Vulnerability,3,new,https://threatcluster.io/entities/vulnerability/PickBucket
-14,ToughBrass,Vulnerability,3,new,https://threatcluster.io/entities/vulnerability/ToughBrass
-15,Email Spoofing,Attack type,3,new,https://threatcluster.io/entities/attack-type/Email%20Spoofing
-16,UAC-0244,APT group,2,new,https://threatcluster.io/entities/apt-group/UAC-0244
-17,Silence,APT group,2,new,https://threatcluster.io/entities/apt-group/Silence
-18,Pyshield,Malware,2,new,https://threatcluster.io/entities/malware/Pyshield
-19,InstallerFileTakeOver,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/InstallerFileTakeOver
-20,Use-After-Rebirth,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/Use-After-Rebirth
-21,HelloThief,Tool,2,new,https://threatcluster.io/entities/tool/HelloThief
-22,Isolation Forest,Tool,2,new,https://threatcluster.io/entities/tool/Isolation%20Forest
-23,SigmaPotato,Tool,2,new,https://threatcluster.io/entities/tool/SigmaPotato
-24,Mytinypawshurt,Tool,2,new,https://threatcluster.io/entities/tool/Mytinypawshurt
-25,SABA,Company,2,new,https://threatcluster.io/entities/company/SABA
-26,World Nomads,Company,2,new,https://threatcluster.io/entities/company/World%20Nomads
-27,Nib,Company,2,new,https://threatcluster.io/entities/company/Nib
-28,Sportscraft,Company,2,new,https://threatcluster.io/entities/company/Sportscraft
-29,Bristol Rovers,Company,2,new,https://threatcluster.io/entities/company/Bristol%20Rovers
-30,Peterborough United,Company,2,new,https://threatcluster.io/entities/company/Peterborough%20United
-31,Bootkit,Attack type,2,new,https://threatcluster.io/entities/attack-type/Bootkit
+1,Oracle24shell,Vulnerability,24,new,https://threatcluster.io/entities/vulnerability/Oracle24shell
+2,Plume Castle,APT group,13,new,https://threatcluster.io/entities/apt-group/Plume%20Castle
+3,RandReaper,Malware,13,new,https://threatcluster.io/entities/malware/RandReaper
+4,SoftSeal,Vulnerability,13,new,https://threatcluster.io/entities/vulnerability/SoftSeal
+5,Hotd0g,Vulnerability,12,new,https://threatcluster.io/entities/vulnerability/Hotd0g
+6,UNC6851,APT group,8,new,https://threatcluster.io/entities/apt-group/UNC6851
+7,Pendlock,Malware,7,new,https://threatcluster.io/entities/malware/Pendlock
+8,Storm-2453,APT group,6,new,https://threatcluster.io/entities/apt-group/Storm-2453
+9,Storm-2562,APT group,5,new,https://threatcluster.io/entities/apt-group/Storm-2562
+10,AI Hulud,Malware,5,new,https://threatcluster.io/entities/malware/AI%20Hulud
+11,Contracon,Ransomware group,4,new,https://threatcluster.io/entities/ransomware-group/Contracon
+12,HashWhisker,Malware,4,new,https://threatcluster.io/entities/malware/HashWhisker
+13,Dirty Wrap,Vulnerability,4,new,https://threatcluster.io/entities/vulnerability/Dirty%20Wrap
+14,StormCloud,APT group,3,new,https://threatcluster.io/entities/apt-group/StormCloud
+15,Akvan,Malware,3,new,https://threatcluster.io/entities/malware/Akvan
+16,KisMe,Malware,3,new,https://threatcluster.io/entities/malware/KisMe
+17,TMCShell,Malware,3,new,https://threatcluster.io/entities/malware/TMCShell
+18,PickBucket,Vulnerability,3,new,https://threatcluster.io/entities/vulnerability/PickBucket
+19,ToughBrass,Vulnerability,3,new,https://threatcluster.io/entities/vulnerability/ToughBrass
+20,King's Academy Binfield,Company,3,new,https://threatcluster.io/entities/company/King's%20Academy%20Binfield
+21,King's Academy Oakwood,Company,3,new,https://threatcluster.io/entities/company/King's%20Academy%20Oakwood
+22,Email Spoofing,Attack type,3,new,https://threatcluster.io/entities/attack-type/Email%20Spoofing
+23,Telemancon,APT group,2,new,https://threatcluster.io/entities/apt-group/Telemancon
+24,Herald Werewolf,APT group,2,new,https://threatcluster.io/entities/apt-group/Herald%20Werewolf
+25,UAC-0244,APT group,2,new,https://threatcluster.io/entities/apt-group/UAC-0244
+26,Silence,APT group,2,new,https://threatcluster.io/entities/apt-group/Silence
+27,Houdini,Malware,2,new,https://threatcluster.io/entities/malware/Houdini
+28,ForeverLoader,Malware,2,new,https://threatcluster.io/entities/malware/ForeverLoader
+29,InstallerFileTakeOver,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/InstallerFileTakeOver
+30,Ligolo-mp,Tool,2,new,https://threatcluster.io/entities/tool/Ligolo-mp
+31,ClickFix Builder,Tool,2,new,https://threatcluster.io/entities/tool/ClickFix%20Builder
+32,Sound Physicians,Company,2,new,https://threatcluster.io/entities/company/Sound%20Physicians
+33,Cdiscount,Company,2,new,https://threatcluster.io/entities/company/Cdiscount
+34,Corrective Services NSW,Company,2,new,https://threatcluster.io/entities/company/Corrective%20Services%20NSW
+35,Fault Injection,Attack type,2,new,https://threatcluster.io/entities/attack-type/Fault%20Injection
