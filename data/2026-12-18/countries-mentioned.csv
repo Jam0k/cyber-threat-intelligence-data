@@ -1,0 +1,51 @@
+rank,country,code,articles_30d,stories_30d
+1,Russia,RU,1568,557
+2,China,CN,1269,524
+3,United States,US,1234,633
+4,Ukraine,UA,894,360
+5,Iran,IR,831,299
+6,United Kingdom,GB,646,294
+7,Australia,AU,627,248
+8,Canada,CA,468,179
+9,France,FR,422,210
+10,Germany,DE,378,211
+11,South Korea,KR,371,150
+12,India,IN,344,182
+13,Israel,IL,340,144
+14,Japan,JP,328,181
+15,Poland,PL,304,110
+16,North Korea,KP,278,142
+17,Singapore,SG,259,139
+18,Italy,IT,192,97
+19,Pakistan,PK,159,65
+20,Nigeria,NG,151,51
+21,New Zealand,NZ,145,61
+22,Switzerland,CH,143,63
+23,Netherlands,NL,137,80
+24,Taiwan,TW,131,85
+25,Greece,GR,117,33
+26,Estonia,EE,115,59
+27,Saudi Arabia,SA,112,58
+28,Turkey,TR,104,66
+29,Spain,ES,104,60
+30,Romania,RO,101,29
+31,Thailand,TH,101,58
+32,Vietnam,VN,101,62
+33,Finland,FI,99,44
+34,Ghana,GH,97,23
+35,Sri Lanka,LK,97,28
+36,Philippines,PH,96,60
+37,Indonesia,ID,95,60
+38,Sweden,SE,95,52
+39,Malaysia,MY,94,62
+40,Brazil,BR,91,57
+41,Zambia,ZM,86,19
+42,Ethiopia,ET,84,17
+43,South Africa,ZA,83,52
+44,Belgium,BE,82,52
+45,Mexico,MX,78,42
+46,United Arab Emirates,AE,78,45
+47,Fiji,FJ,75,11
+48,Ireland,IE,74,50
+49,Qatar,QA,73,34
+50,Hong Kong,HK,72,49
