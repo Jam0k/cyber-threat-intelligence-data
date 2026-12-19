@@ -1,0 +1,34 @@
+rank,name,type,mentions_7d,change,url
+1,Oracle24shell,Vulnerability,25,new,https://threatcluster.io/entities/vulnerability/Oracle24shell
+2,Dirty Wrap,Vulnerability,19,new,https://threatcluster.io/entities/vulnerability/Dirty%20Wrap
+3,SoftSeal,Vulnerability,13,new,https://threatcluster.io/entities/vulnerability/SoftSeal
+4,Hotd0g,Vulnerability,12,new,https://threatcluster.io/entities/vulnerability/Hotd0g
+5,Badfriend,Vulnerability,8,new,https://threatcluster.io/entities/vulnerability/Badfriend
+6,TA393,APT group,7,new,https://threatcluster.io/entities/apt-group/TA393
+7,Bahamut,APT group,6,new,https://threatcluster.io/entities/apt-group/Bahamut
+8,Storm-2453,APT group,6,new,https://threatcluster.io/entities/apt-group/Storm-2453
+9,DotNetAgent,Malware,6,new,https://threatcluster.io/entities/malware/DotNetAgent
+10,StormCloud,APT group,3,new,https://threatcluster.io/entities/apt-group/StormCloud
+11,Suomirat,Malware,3,new,https://threatcluster.io/entities/malware/Suomirat
+12,PickBucket,Vulnerability,3,new,https://threatcluster.io/entities/vulnerability/PickBucket
+13,ToughBrass,Vulnerability,3,new,https://threatcluster.io/entities/vulnerability/ToughBrass
+14,ActiveTrail,Company,3,new,https://threatcluster.io/entities/company/ActiveTrail
+15,UAC-0195,APT group,2,new,https://threatcluster.io/entities/apt-group/UAC-0195
+16,Telemancon,APT group,2,new,https://threatcluster.io/entities/apt-group/Telemancon
+17,Herald Werewolf,APT group,2,new,https://threatcluster.io/entities/apt-group/Herald%20Werewolf
+18,UAC-0244,APT group,2,new,https://threatcluster.io/entities/apt-group/UAC-0244
+19,Android Void,Malware,2,new,https://threatcluster.io/entities/malware/Android%20Void
+20,Gangsta RAT,Malware,2,new,https://threatcluster.io/entities/malware/Gangsta%20RAT
+21,Joker,Malware,2,new,https://threatcluster.io/entities/malware/Joker
+22,InstallerFileTakeOver,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/InstallerFileTakeOver
+23,Tiny SHell,Tool,2,new,https://threatcluster.io/entities/tool/Tiny%20SHell
+24,Zyro AI,Tool,2,new,https://threatcluster.io/entities/tool/Zyro%20AI
+25,MoneyMax Financial Services,Company,2,new,https://threatcluster.io/entities/company/MoneyMax%20Financial%20Services
+26,Hostelworld,Company,2,new,https://threatcluster.io/entities/company/Hostelworld
+27,Arqorem,Company,2,new,https://threatcluster.io/entities/company/Arqorem
+28,Key Tronic,Company,2,new,https://threatcluster.io/entities/company/Key%20Tronic
+29,Connecticut Department Of Labor,Company,2,new,https://threatcluster.io/entities/company/Connecticut%20Department%20Of%20Labor
+30,FreshBooks,Company,2,new,https://threatcluster.io/entities/company/FreshBooks
+31,Linxo,Company,2,new,https://threatcluster.io/entities/company/Linxo
+32,Netis Systems,Company,2,new,https://threatcluster.io/entities/company/Netis%20Systems
+33,Fault Injection,Attack type,2,new,https://threatcluster.io/entities/attack-type/Fault%20Injection

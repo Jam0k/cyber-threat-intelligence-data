@@ -1,0 +1,10 @@
+rank,name,type,mentions_7d,change,url
+1,Data Breach,Attack type,1110,,https://threatcluster.io/entities/attack-type/Data%20Breach
+2,Malware,Attack type,457,,https://threatcluster.io/entities/attack-type/Malware
+3,Phishing,Attack type,402,,https://threatcluster.io/entities/attack-type/Phishing
+4,Russia,Country,401,,https://threatcluster.io/entities/country/Russia
+5,Government,Industry,336,,https://threatcluster.io/entities/industry/Government
+6,Ransomware,Attack type,305,,https://threatcluster.io/entities/attack-type/Ransomware
+7,Windows,Platform,264,,https://threatcluster.io/entities/platform/Windows
+8,Energy,Industry,258,,https://threatcluster.io/entities/industry/Energy
+9,Remote Code Execution,Attack type,238,,https://threatcluster.io/entities/attack-type/Remote%20Code%20Execution
