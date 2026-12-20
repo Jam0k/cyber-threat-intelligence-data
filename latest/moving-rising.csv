@@ -1,51 +1,51 @@
 rank,name,type,mentions_7d,change,url
-1,Premier Inn,Company,26,+999%,https://threatcluster.io/entities/company/Premier%20Inn
-2,AJ Bell,Company,48,+999%,https://threatcluster.io/entities/company/AJ%20Bell
-3,Worm,Attack type,60,+999%,https://threatcluster.io/entities/attack-type/Worm
+1,AJ Bell,Company,50,+999%,https://threatcluster.io/entities/company/AJ%20Bell
+2,Worm,Attack type,62,+999%,https://threatcluster.io/entities/attack-type/Worm
+3,TraderTraitor,Malware,20,+999%,https://threatcluster.io/entities/malware/TraderTraitor
 4,Orlen,Company,17,+999%,https://threatcluster.io/entities/company/Orlen
-5,NASA,Company,17,+999%,https://threatcluster.io/entities/company/NASA
-6,TraderTraitor,Malware,16,+999%,https://threatcluster.io/entities/malware/TraderTraitor
-7,Keenadu,Malware,14,+999%,https://threatcluster.io/entities/malware/Keenadu
-8,Broadcom,Company,26,+999%,https://threatcluster.io/entities/company/Broadcom
-9,WeChat,Company,25,+999%,https://threatcluster.io/entities/company/WeChat
-10,Construction,Industry,12,+999%,https://threatcluster.io/entities/industry/Construction
-11,Turla,APT group,11,+999%,https://threatcluster.io/entities/apt-group/Turla
+5,Broadcom,Company,28,+999%,https://threatcluster.io/entities/company/Broadcom
+6,Keenadu,Malware,14,+999%,https://threatcluster.io/entities/malware/Keenadu
+7,Aldi,Company,14,+999%,https://threatcluster.io/entities/company/Aldi
+8,AT&T,Company,14,+999%,https://threatcluster.io/entities/company/AT%26T
+9,Kmart,Company,13,+999%,https://threatcluster.io/entities/company/Kmart
+10,WeChat,Company,25,+999%,https://threatcluster.io/entities/company/WeChat
+11,Construction,Industry,12,+999%,https://threatcluster.io/entities/industry/Construction
 12,Candiru,APT group,11,+999%,https://threatcluster.io/entities/apt-group/Candiru
-13,Jet2,Company,75,+971%,https://threatcluster.io/entities/company/Jet2
-14,AT&T,Company,10,+900%,https://threatcluster.io/entities/company/AT%26T
-15,Secret Blizzard,APT group,8,+700%,https://threatcluster.io/entities/apt-group/Secret%20Blizzard
-16,Shai-hulud,Malware,8,+700%,https://threatcluster.io/entities/malware/Shai-hulud
-17,ShadowWraith,Malware,8,+700%,https://threatcluster.io/entities/malware/ShadowWraith
-18,Barracuda,Company,8,+700%,https://threatcluster.io/entities/company/Barracuda
-19,Akira,Ransomware group,57,+613%,https://threatcluster.io/entities/ransomware-group/Akira
-20,Romania,Country,56,+600%,https://threatcluster.io/entities/country/Romania
-21,Dragonfly,APT group,14,+600%,https://threatcluster.io/entities/apt-group/Dragonfly
+13,New Look,Company,32,+967%,https://threatcluster.io/entities/company/New%20Look
+14,Barracuda,Company,10,+900%,https://threatcluster.io/entities/company/Barracuda
+15,Romania,Country,59,+743%,https://threatcluster.io/entities/country/Romania
+16,Dragonfly,APT group,16,+700%,https://threatcluster.io/entities/apt-group/Dragonfly
+17,Shai-hulud,Malware,8,+700%,https://threatcluster.io/entities/malware/Shai-hulud
+18,Hylo,Company,8,+700%,https://threatcluster.io/entities/company/Hylo
+19,Nepal,Country,8,+700%,https://threatcluster.io/entities/country/Nepal
+20,Wiper Attack,Attack type,8,+700%,https://threatcluster.io/entities/attack-type/Wiper%20Attack
+21,Akira,Ransomware group,59,+638%,https://threatcluster.io/entities/ransomware-group/Akira
 22,Sandworm,APT group,7,+600%,https://threatcluster.io/entities/apt-group/Sandworm
-23,FrostyStash,Malware,7,+600%,https://threatcluster.io/entities/malware/FrostyStash
-24,Wiper Attack,Attack type,7,+600%,https://threatcluster.io/entities/attack-type/Wiper%20Attack
-25,Wizz Air,Company,59,+556%,https://threatcluster.io/entities/company/Wizz%20Air
-26,Synnovis,Ransomware group,6,+500%,https://threatcluster.io/entities/ransomware-group/Synnovis
-27,PromptSpy,Malware,6,+500%,https://threatcluster.io/entities/malware/PromptSpy
-28,Vshell,Malware,6,+500%,https://threatcluster.io/entities/malware/Vshell
-29,FrostyMorph,Tool,6,+500%,https://threatcluster.io/entities/tool/FrostyMorph
-30,Origin Energy,Company,16,+433%,https://threatcluster.io/entities/company/Origin%20Energy
-31,DarkSword,Malware,10,+400%,https://threatcluster.io/entities/malware/DarkSword
-32,David Jones,Company,10,+400%,https://threatcluster.io/entities/company/David%20Jones
-33,Storm-2453,APT group,5,+400%,https://threatcluster.io/entities/apt-group/Storm-2453
-34,H&M,Company,5,+400%,https://threatcluster.io/entities/company/H%26M
-35,Chase Bank,Company,5,+400%,https://threatcluster.io/entities/company/Chase%20Bank
-36,Xiaomi,Company,5,+400%,https://threatcluster.io/entities/company/Xiaomi
-37,Politico,Company,5,+400%,https://threatcluster.io/entities/company/Politico
-38,Side-channel attack,Attack type,5,+400%,https://threatcluster.io/entities/attack-type/Side-channel%20attack
-39,Czech Republic,Country,14,+367%,https://threatcluster.io/entities/country/Czech%20Republic
-40,Ecuador,Country,9,+350%,https://threatcluster.io/entities/country/Ecuador
-41,Angola,Country,8,+300%,https://threatcluster.io/entities/country/Angola
-42,EfsPotato,Malware,7,+250%,https://threatcluster.io/entities/malware/EfsPotato
-43,Automotive,Industry,7,+250%,https://threatcluster.io/entities/industry/Automotive
-44,Zimbabwe,Country,7,+250%,https://threatcluster.io/entities/country/Zimbabwe
-45,Flash Loan Attack,Attack type,7,+250%,https://threatcluster.io/entities/attack-type/Flash%20Loan%20Attack
-46,Spyware,Attack type,33,+230%,https://threatcluster.io/entities/attack-type/Spyware
-47,Conti,Ransomware group,13,+225%,https://threatcluster.io/entities/ransomware-group/Conti
-48,Mimikatz,Tool,6,+200%,https://threatcluster.io/entities/tool/Mimikatz
-49,Cryptocurrency,Industry,6,+200%,https://threatcluster.io/entities/industry/Cryptocurrency
-50,Nepal,Country,6,+200%,https://threatcluster.io/entities/country/Nepal
+23,Booking.com,Company,7,+600%,https://threatcluster.io/entities/company/Booking.com
+24,Synnovis,Ransomware group,6,+500%,https://threatcluster.io/entities/ransomware-group/Synnovis
+25,PromptSpy,Malware,6,+500%,https://threatcluster.io/entities/malware/PromptSpy
+26,Snake,Malware,6,+500%,https://threatcluster.io/entities/malware/Snake
+27,Origin Energy,Company,16,+433%,https://threatcluster.io/entities/company/Origin%20Energy
+28,Evilginx,Tool,5,+400%,https://threatcluster.io/entities/tool/Evilginx
+29,Politico,Company,5,+400%,https://threatcluster.io/entities/company/Politico
+30,TP-Link,Company,5,+400%,https://threatcluster.io/entities/company/TP-Link
+31,Chase Bank,Company,5,+400%,https://threatcluster.io/entities/company/Chase%20Bank
+32,KB Kookmin Bank,Company,5,+400%,https://threatcluster.io/entities/company/KB%20Kookmin%20Bank
+33,Side-channel attack,Attack type,5,+400%,https://threatcluster.io/entities/attack-type/Side-channel%20attack
+34,Injection Attacks,Attack type,5,+400%,https://threatcluster.io/entities/attack-type/Injection%20Attacks
+35,AU10TIX,Company,9,+350%,https://threatcluster.io/entities/company/AU10TIX
+36,Ecuador,Country,9,+350%,https://threatcluster.io/entities/country/Ecuador
+37,EfsPotato,Malware,7,+250%,https://threatcluster.io/entities/malware/EfsPotato
+38,Automotive,Industry,7,+250%,https://threatcluster.io/entities/industry/Automotive
+39,Zimbabwe,Country,7,+250%,https://threatcluster.io/entities/country/Zimbabwe
+40,Yemen,Country,20,+233%,https://threatcluster.io/entities/country/Yemen
+41,Conti,Ransomware group,13,+225%,https://threatcluster.io/entities/ransomware-group/Conti
+42,Czech Republic,Country,13,+225%,https://threatcluster.io/entities/country/Czech%20Republic
+43,1Password,Tool,18,+200%,https://threatcluster.io/entities/tool/1Password
+44,Poland,Country,143,+186%,https://threatcluster.io/entities/country/Poland
+45,Spyware,Attack type,31,+182%,https://threatcluster.io/entities/attack-type/Spyware
+46,Authentication Bypass,Attack type,50,+178%,https://threatcluster.io/entities/attack-type/Authentication%20Bypass
+47,VMware,Tool,24,+167%,https://threatcluster.io/entities/tool/VMware
+48,Angola,Country,8,+167%,https://threatcluster.io/entities/country/Angola
+49,Sql Injection,Attack type,57,+159%,https://threatcluster.io/entities/attack-type/Sql%20Injection
+50,PHP2Shell Vulnerabilities,Vulnerability,23,+156%,https://threatcluster.io/entities/vulnerability/PHP2Shell%20Vulnerabilities
