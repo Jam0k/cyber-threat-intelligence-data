@@ -3,23 +3,27 @@ rank,name,type,mentions_7d,change,url
 2,Dirty Wrap,Vulnerability,19,new,https://threatcluster.io/entities/vulnerability/Dirty%20Wrap
 3,Badfriend,Vulnerability,8,new,https://threatcluster.io/entities/vulnerability/Badfriend
 4,TA393,APT group,7,new,https://threatcluster.io/entities/apt-group/TA393
-5,Bahamut,APT group,6,new,https://threatcluster.io/entities/apt-group/Bahamut
-6,DotNetAgent,Malware,6,new,https://threatcluster.io/entities/malware/DotNetAgent
-7,Suomirat,Malware,5,new,https://threatcluster.io/entities/malware/Suomirat
-8,StormCloud,APT group,3,new,https://threatcluster.io/entities/apt-group/StormCloud
-9,PickBucket,Vulnerability,3,new,https://threatcluster.io/entities/vulnerability/PickBucket
-10,UAC-0195,APT group,2,new,https://threatcluster.io/entities/apt-group/UAC-0195
-11,Telemancon,APT group,2,new,https://threatcluster.io/entities/apt-group/Telemancon
-12,Herald Werewolf,APT group,2,new,https://threatcluster.io/entities/apt-group/Herald%20Werewolf
-13,UAC-0244,APT group,2,new,https://threatcluster.io/entities/apt-group/UAC-0244
-14,Syslogk,Malware,2,new,https://threatcluster.io/entities/malware/Syslogk
-15,Android Void,Malware,2,new,https://threatcluster.io/entities/malware/Android%20Void
-16,Gangsta RAT,Malware,2,new,https://threatcluster.io/entities/malware/Gangsta%20RAT
-17,Joker,Malware,2,new,https://threatcluster.io/entities/malware/Joker
-18,Contentbomb,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/Contentbomb
-19,BadPower,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/BadPower
-20,InstallerFileTakeOver,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/InstallerFileTakeOver
-21,Chakra UI,Company,2,new,https://threatcluster.io/entities/company/Chakra%20UI
-22,MUI,Company,2,new,https://threatcluster.io/entities/company/MUI
-23,Excalidraw,Company,2,new,https://threatcluster.io/entities/company/Excalidraw
-24,tRPC,Company,2,new,https://threatcluster.io/entities/company/tRPC
+5,BC Ferries,Company,7,new,https://threatcluster.io/entities/company/BC%20Ferries
+6,Bahamut,APT group,6,new,https://threatcluster.io/entities/apt-group/Bahamut
+7,DotNetAgent,Malware,6,new,https://threatcluster.io/entities/malware/DotNetAgent
+8,Suomirat,Malware,5,new,https://threatcluster.io/entities/malware/Suomirat
+9,Arkéa Capital,Company,4,new,https://threatcluster.io/entities/company/Ark%C3%A9a%20Capital
+10,B4Finance,Company,4,new,https://threatcluster.io/entities/company/B4Finance
+11,PickBucket,Vulnerability,3,new,https://threatcluster.io/entities/vulnerability/PickBucket
+12,UAC-0195,APT group,2,new,https://threatcluster.io/entities/apt-group/UAC-0195
+13,Telemancon,APT group,2,new,https://threatcluster.io/entities/apt-group/Telemancon
+14,Herald Werewolf,APT group,2,new,https://threatcluster.io/entities/apt-group/Herald%20Werewolf
+15,UAC-0244,APT group,2,new,https://threatcluster.io/entities/apt-group/UAC-0244
+16,Syslogk,Malware,2,new,https://threatcluster.io/entities/malware/Syslogk
+17,Android Void,Malware,2,new,https://threatcluster.io/entities/malware/Android%20Void
+18,Gangsta RAT,Malware,2,new,https://threatcluster.io/entities/malware/Gangsta%20RAT
+19,Joker,Malware,2,new,https://threatcluster.io/entities/malware/Joker
+20,Contentbomb,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/Contentbomb
+21,BadPower,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/BadPower
+22,InstallerFileTakeOver,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/InstallerFileTakeOver
+23,Control Room,Tool,2,new,https://threatcluster.io/entities/tool/Control%20Room
+24,Japan Transocean Air,Company,2,new,https://threatcluster.io/entities/company/Japan%20Transocean%20Air
+25,New South Wales Police,Company,2,new,https://threatcluster.io/entities/company/New%20South%20Wales%20Police
+26,Municipality Of Liddes,Company,2,new,https://threatcluster.io/entities/company/Municipality%20Of%20Liddes
+27,Velo Labs,Company,2,new,https://threatcluster.io/entities/company/Velo%20Labs
+28,DeFi Exploit,Attack type,2,new,https://threatcluster.io/entities/attack-type/DeFi%20Exploit
