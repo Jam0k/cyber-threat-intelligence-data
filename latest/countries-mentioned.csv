@@ -1,51 +1,51 @@
 rank,country,code,articles_30d,stories_30d
-1,Russia,RU,1472,521
-2,China,CN,1174,484
-3,United States,US,1125,582
-4,Ukraine,UA,816,330
-5,Iran,IR,744,264
-6,Australia,AU,653,243
-7,United Kingdom,GB,641,296
-8,Canada,CA,446,174
-9,South Korea,KR,388,150
-10,France,FR,377,189
-11,Germany,DE,358,195
-12,India,IN,332,169
-13,Israel,IL,325,134
-14,Japan,JP,305,169
-15,Poland,PL,289,105
-16,North Korea,KP,270,134
-17,Singapore,SG,244,128
-18,Italy,IT,165,89
-19,Nigeria,NG,151,51
-20,Switzerland,CH,140,60
-21,New Zealand,NZ,138,60
-22,Netherlands,NL,125,73
-23,Taiwan,TW,124,84
-24,Pakistan,PK,120,55
-25,Greece,GR,110,35
-26,Romania,RO,103,30
-27,Saudi Arabia,SA,101,54
-28,Estonia,EE,99,52
-29,Ghana,GH,96,22
-30,Vietnam,VN,96,57
-31,Spain,ES,95,55
-32,Finland,FI,94,38
+1,Russia,RU,1448,514
+2,China,CN,1174,480
+3,United States,US,1127,590
+4,Ukraine,UA,799,323
+5,Iran,IR,730,257
+6,Australia,AU,678,252
+7,United Kingdom,GB,652,296
+8,Canada,CA,464,177
+9,South Korea,KR,405,159
+10,France,FR,374,185
+11,Germany,DE,361,196
+12,Israel,IL,325,133
+13,India,IN,324,166
+14,Japan,JP,304,168
+15,Poland,PL,293,108
+16,North Korea,KP,267,130
+17,Singapore,SG,242,124
+18,Italy,IT,165,88
+19,Nigeria,NG,155,54
+20,Switzerland,CH,142,61
+21,New Zealand,NZ,139,61
+22,Netherlands,NL,130,71
+23,Taiwan,TW,127,86
+24,Greece,GR,126,34
+25,Pakistan,PK,114,55
+26,Romania,RO,104,31
+27,Estonia,EE,98,52
+28,Spain,ES,98,56
+29,Ghana,GH,97,23
+30,Saudi Arabia,SA,97,51
+31,Vietnam,VN,95,57
+32,Finland,FI,95,38
 33,Sri Lanka,LK,93,25
-34,Thailand,TH,90,49
-35,Malaysia,MY,87,59
-36,Indonesia,ID,86,54
-37,Zambia,ZM,85,18
-38,Sweden,SE,82,47
-39,Turkey,TR,81,55
-40,Ethiopia,ET,80,13
-41,Philippines,PH,79,50
-42,Belgium,BE,75,49
-43,South Africa,ZA,75,45
+34,Malaysia,MY,88,60
+35,Thailand,TH,87,48
+36,Zambia,ZM,85,18
+37,Belgium,BE,85,51
+38,Indonesia,ID,83,52
+39,Sweden,SE,81,46
+40,Turkey,TR,80,54
+41,Ethiopia,ET,80,13
+42,Philippines,PH,76,49
+43,South Africa,ZA,76,47
 44,Fiji,FJ,75,11
-45,Brazil,BR,74,48
-46,United Arab Emirates,AE,72,40
-47,Hong Kong,HK,70,49
-48,Qatar,QA,66,30
-49,Mexico,MX,59,38
-50,Norway,NO,58,29
+45,Hong Kong,HK,74,51
+46,Brazil,BR,74,50
+47,United Arab Emirates,AE,73,41
+48,Qatar,QA,65,29
+49,Mexico,MX,60,40
+50,Ireland,IE,52,39

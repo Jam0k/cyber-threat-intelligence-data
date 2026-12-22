@@ -1,29 +1,28 @@
 rank,name,type,mentions_7d,change,url
-1,Oracle24shell,Vulnerability,27,new,https://threatcluster.io/entities/vulnerability/Oracle24shell
-2,Dirty Wrap,Vulnerability,19,new,https://threatcluster.io/entities/vulnerability/Dirty%20Wrap
-3,Badfriend,Vulnerability,8,new,https://threatcluster.io/entities/vulnerability/Badfriend
+1,Oracle24shell,Vulnerability,30,new,https://threatcluster.io/entities/vulnerability/Oracle24shell
+2,Dirty Wrap,Vulnerability,20,new,https://threatcluster.io/entities/vulnerability/Dirty%20Wrap
+3,Badfriend,Vulnerability,10,new,https://threatcluster.io/entities/vulnerability/Badfriend
 4,TA393,APT group,7,new,https://threatcluster.io/entities/apt-group/TA393
-5,BC Ferries,Company,7,new,https://threatcluster.io/entities/company/BC%20Ferries
-6,Bahamut,APT group,6,new,https://threatcluster.io/entities/apt-group/Bahamut
-7,DotNetAgent,Malware,6,new,https://threatcluster.io/entities/malware/DotNetAgent
-8,Suomirat,Malware,5,new,https://threatcluster.io/entities/malware/Suomirat
-9,Arkéa Capital,Company,4,new,https://threatcluster.io/entities/company/Ark%C3%A9a%20Capital
-10,B4Finance,Company,4,new,https://threatcluster.io/entities/company/B4Finance
-11,PickBucket,Vulnerability,3,new,https://threatcluster.io/entities/vulnerability/PickBucket
-12,UAC-0195,APT group,2,new,https://threatcluster.io/entities/apt-group/UAC-0195
-13,Telemancon,APT group,2,new,https://threatcluster.io/entities/apt-group/Telemancon
-14,Herald Werewolf,APT group,2,new,https://threatcluster.io/entities/apt-group/Herald%20Werewolf
-15,UAC-0244,APT group,2,new,https://threatcluster.io/entities/apt-group/UAC-0244
-16,Syslogk,Malware,2,new,https://threatcluster.io/entities/malware/Syslogk
-17,Android Void,Malware,2,new,https://threatcluster.io/entities/malware/Android%20Void
-18,Gangsta RAT,Malware,2,new,https://threatcluster.io/entities/malware/Gangsta%20RAT
-19,Joker,Malware,2,new,https://threatcluster.io/entities/malware/Joker
-20,Contentbomb,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/Contentbomb
-21,BadPower,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/BadPower
-22,InstallerFileTakeOver,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/InstallerFileTakeOver
-23,Control Room,Tool,2,new,https://threatcluster.io/entities/tool/Control%20Room
-24,Japan Transocean Air,Company,2,new,https://threatcluster.io/entities/company/Japan%20Transocean%20Air
-25,New South Wales Police,Company,2,new,https://threatcluster.io/entities/company/New%20South%20Wales%20Police
-26,Municipality Of Liddes,Company,2,new,https://threatcluster.io/entities/company/Municipality%20Of%20Liddes
-27,Velo Labs,Company,2,new,https://threatcluster.io/entities/company/Velo%20Labs
-28,DeFi Exploit,Attack type,2,new,https://threatcluster.io/entities/attack-type/DeFi%20Exploit
+5,Bahamut,APT group,6,new,https://threatcluster.io/entities/apt-group/Bahamut
+6,Suomirat,Malware,5,new,https://threatcluster.io/entities/malware/Suomirat
+7,SyncJack,Vulnerability,4,new,https://threatcluster.io/entities/vulnerability/SyncJack
+8,Control Room,Tool,4,new,https://threatcluster.io/entities/tool/Control%20Room
+9,CryRaster,Malware,3,new,https://threatcluster.io/entities/malware/CryRaster
+10,PickBucket,Vulnerability,3,new,https://threatcluster.io/entities/vulnerability/PickBucket
+11,Sysbox,Tool,3,new,https://threatcluster.io/entities/tool/Sysbox
+12,Dagmar Wensink Physio & Training,Company,3,new,https://threatcluster.io/entities/company/Dagmar%20Wensink%20Physio%20%26%20Training
+13,Casa Pacifica,Company,3,new,https://threatcluster.io/entities/company/Casa%20Pacifica
+14,UAC-0195,APT group,2,new,https://threatcluster.io/entities/apt-group/UAC-0195
+15,Telemancon,APT group,2,new,https://threatcluster.io/entities/apt-group/Telemancon
+16,Herald Werewolf,APT group,2,new,https://threatcluster.io/entities/apt-group/Herald%20Werewolf
+17,CryBound,Malware,2,new,https://threatcluster.io/entities/malware/CryBound
+18,Syslogk,Malware,2,new,https://threatcluster.io/entities/malware/Syslogk
+19,Android Void,Malware,2,new,https://threatcluster.io/entities/malware/Android%20Void
+20,Gangsta RAT,Malware,2,new,https://threatcluster.io/entities/malware/Gangsta%20RAT
+21,Joker,Malware,2,new,https://threatcluster.io/entities/malware/Joker
+22,Contentbomb,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/Contentbomb
+23,BadPower,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/BadPower
+24,InstallerFileTakeOver,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/InstallerFileTakeOver
+25,Bytenode,Tool,2,new,https://threatcluster.io/entities/tool/Bytenode
+26,Calderdale Council,Company,2,new,https://threatcluster.io/entities/company/Calderdale%20Council
+27,Premier Care Dental Management & Dental 365,Company,2,new,https://threatcluster.io/entities/company/Premier%20Care%20Dental%20Management%20%26%20Dental%20365
