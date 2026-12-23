@@ -1,51 +1,51 @@
 rank,name,type,mentions_7d,change,url
-1,Yotpo,Company,65,+999%,https://threatcluster.io/entities/company/Yotpo
-2,Aldi,Company,43,+999%,https://threatcluster.io/entities/company/Aldi
-3,Kmart,Company,36,+999%,https://threatcluster.io/entities/company/Kmart
-4,TraderTraitor,Malware,22,+999%,https://threatcluster.io/entities/malware/TraderTraitor
-5,Yemen,Country,22,+999%,https://threatcluster.io/entities/country/Yemen
-6,Sonicwall,Company,18,+999%,https://threatcluster.io/entities/company/Sonicwall
-7,Orlen,Company,18,+999%,https://threatcluster.io/entities/company/Orlen
-8,Worm,Attack type,63,+999%,https://threatcluster.io/entities/attack-type/Worm
-9,AT&T,Company,14,+999%,https://threatcluster.io/entities/company/AT%26T
-10,WeChat,Company,27,+999%,https://threatcluster.io/entities/company/WeChat
-11,Booking.com,Company,13,+999%,https://threatcluster.io/entities/company/Booking.com
-12,Crédit Mutuel Arkéa,Company,12,+999%,https://threatcluster.io/entities/company/Cr%C3%A9dit%20Mutuel%20Ark%C3%A9a
-13,Barnes & Noble,Company,12,+999%,https://threatcluster.io/entities/company/Barnes%20%26%20Noble
-14,1Password,Tool,23,+999%,https://threatcluster.io/entities/tool/1Password
-15,Candiru,APT group,11,+999%,https://threatcluster.io/entities/apt-group/Candiru
-16,Shinhan Bank,Company,11,+999%,https://threatcluster.io/entities/company/Shinhan%20Bank
-17,KB Kookmin Bank,Company,11,+999%,https://threatcluster.io/entities/company/KB%20Kookmin%20Bank
-18,Scotland,Country,11,+999%,https://threatcluster.io/entities/country/Scotland
-19,Barracuda,Company,10,+900%,https://threatcluster.io/entities/company/Barracuda
-20,Hostile Harbor,Tool,9,+800%,https://threatcluster.io/entities/tool/Hostile%20Harbor
-21,Ecuador,Country,9,+800%,https://threatcluster.io/entities/country/Ecuador
-22,Casa,Company,8,+700%,https://threatcluster.io/entities/company/Casa
-23,Wiper Attack,Attack type,8,+700%,https://threatcluster.io/entities/attack-type/Wiper%20Attack
-24,Global Affairs Canada,Company,7,+600%,https://threatcluster.io/entities/company/Global%20Affairs%20Canada
-25,Zimbabwe,Country,7,+600%,https://threatcluster.io/entities/country/Zimbabwe
-26,Construction,Industry,13,+550%,https://threatcluster.io/entities/industry/Construction
-27,Cambodia,Country,13,+550%,https://threatcluster.io/entities/country/Cambodia
-28,AI Hulud,Malware,6,+500%,https://threatcluster.io/entities/malware/AI%20Hulud
-29,HTTP Request Smuggling,Vulnerability,6,+500%,https://threatcluster.io/entities/vulnerability/HTTP%20Request%20Smuggling
-30,Strix,Tool,6,+500%,https://threatcluster.io/entities/tool/Strix
-31,Samsung Electronics,Company,6,+500%,https://threatcluster.io/entities/company/Samsung%20Electronics
-32,NASA,Company,22,+450%,https://threatcluster.io/entities/company/NASA
-33,Extortion,Attack type,11,+450%,https://threatcluster.io/entities/attack-type/Extortion
-34,AU10TIX,Company,15,+400%,https://threatcluster.io/entities/company/AU10TIX
-35,Money Laundering,Attack type,10,+400%,https://threatcluster.io/entities/attack-type/Money%20Laundering
-36,Evilginx,Tool,5,+400%,https://threatcluster.io/entities/tool/Evilginx
-37,RedLogin,Tool,5,+400%,https://threatcluster.io/entities/tool/RedLogin
-38,Politico,Company,5,+400%,https://threatcluster.io/entities/company/Politico
-39,Fedora,Company,5,+400%,https://threatcluster.io/entities/company/Fedora
-40,Austria,Country,5,+400%,https://threatcluster.io/entities/country/Austria
-41,Injection Attacks,Attack type,5,+400%,https://threatcluster.io/entities/attack-type/Injection%20Attacks
-42,VMware,Tool,24,+300%,https://threatcluster.io/entities/tool/VMware
-43,LiteLLM,Tool,12,+300%,https://threatcluster.io/entities/tool/LiteLLM
-44,Shai-hulud,Malware,7,+250%,https://threatcluster.io/entities/malware/Shai-hulud
-45,Automotive,Industry,7,+250%,https://threatcluster.io/entities/industry/Automotive
-46,Democratic Republic Of Congo,Country,7,+250%,https://threatcluster.io/entities/country/Democratic%20Republic%20Of%20Congo
-47,Cyprus,Country,7,+250%,https://threatcluster.io/entities/country/Cyprus
-48,XSS,Vulnerability,12,+200%,https://threatcluster.io/entities/vulnerability/XSS
-49,Travel,Industry,6,+200%,https://threatcluster.io/entities/industry/Travel
-50,Serbia,Country,6,+200%,https://threatcluster.io/entities/country/Serbia
+1,Aldi,Company,47,+999%,https://threatcluster.io/entities/company/Aldi
+2,Kmart,Company,39,+999%,https://threatcluster.io/entities/company/Kmart
+3,Yemen,Country,22,+999%,https://threatcluster.io/entities/country/Yemen
+4,Orlen,Company,18,+999%,https://threatcluster.io/entities/company/Orlen
+5,AT&T,Company,17,+999%,https://threatcluster.io/entities/company/AT%26T
+6,Crédit Mutuel Arkéa,Company,14,+999%,https://threatcluster.io/entities/company/Cr%C3%A9dit%20Mutuel%20Ark%C3%A9a
+7,Booking.com,Company,14,+999%,https://threatcluster.io/entities/company/Booking.com
+8,1Password,Tool,25,+999%,https://threatcluster.io/entities/tool/1Password
+9,Kathmandu,Company,12,+999%,https://threatcluster.io/entities/company/Kathmandu
+10,Safepay,Ransomware group,11,+999%,https://threatcluster.io/entities/ransomware-group/Safepay
+11,KB Kookmin Bank,Company,11,+999%,https://threatcluster.io/entities/company/KB%20Kookmin%20Bank
+12,Shinhan Bank,Company,11,+999%,https://threatcluster.io/entities/company/Shinhan%20Bank
+13,Scotland,Country,11,+999%,https://threatcluster.io/entities/country/Scotland
+14,The Range,Company,10,+900%,https://threatcluster.io/entities/company/The%20Range
+15,Barracuda,Company,10,+900%,https://threatcluster.io/entities/company/Barracuda
+16,WeChat,Company,26,+767%,https://threatcluster.io/entities/company/WeChat
+17,Allstate,Company,16,+700%,https://threatcluster.io/entities/company/Allstate
+18,CDS Superstores,Company,8,+700%,https://threatcluster.io/entities/company/CDS%20Superstores
+19,Casa,Company,8,+700%,https://threatcluster.io/entities/company/Casa
+20,Wiper Attack,Attack type,8,+700%,https://threatcluster.io/entities/attack-type/Wiper%20Attack
+21,Extortion,Attack type,14,+600%,https://threatcluster.io/entities/attack-type/Extortion
+22,Play,Ransomware group,6,+500%,https://threatcluster.io/entities/ransomware-group/Play
+23,Homebase,Company,6,+500%,https://threatcluster.io/entities/company/Homebase
+24,Rip Curl,Company,6,+500%,https://threatcluster.io/entities/company/Rip%20Curl
+25,AU10TIX,Company,17,+467%,https://threatcluster.io/entities/company/AU10TIX
+26,NASA,Company,22,+450%,https://threatcluster.io/entities/company/NASA
+27,HashWhisker,Malware,5,+400%,https://threatcluster.io/entities/malware/HashWhisker
+28,Evilginx,Tool,5,+400%,https://threatcluster.io/entities/tool/Evilginx
+29,Politico,Company,5,+400%,https://threatcluster.io/entities/company/Politico
+30,Hospitality,Industry,5,+400%,https://threatcluster.io/entities/industry/Hospitality
+31,Construction,Industry,13,+333%,https://threatcluster.io/entities/industry/Construction
+32,Lithuania,Country,13,+333%,https://threatcluster.io/entities/country/Lithuania
+33,Nuclei,Tool,12,+300%,https://threatcluster.io/entities/tool/Nuclei
+34,LiteLLM,Tool,12,+300%,https://threatcluster.io/entities/tool/LiteLLM
+35,Metasploit,Tool,8,+300%,https://threatcluster.io/entities/tool/Metasploit
+36,Automotive,Industry,7,+250%,https://threatcluster.io/entities/industry/Automotive
+37,Travel,Industry,7,+250%,https://threatcluster.io/entities/industry/Travel
+38,Serbia,Country,7,+250%,https://threatcluster.io/entities/country/Serbia
+39,Buffer overflow,Vulnerability,17,+240%,https://threatcluster.io/entities/vulnerability/Buffer%20overflow
+40,Latvia,Country,16,+220%,https://threatcluster.io/entities/country/Latvia
+41,PHP2Shell Vulnerabilities,Vulnerability,25,+213%,https://threatcluster.io/entities/vulnerability/PHP2Shell%20Vulnerabilities
+42,PentAGI,Tool,24,+200%,https://threatcluster.io/entities/tool/PentAGI
+43,Account Takeover,Attack type,12,+200%,https://threatcluster.io/entities/attack-type/Account%20Takeover
+44,Acronis,Tool,9,+200%,https://threatcluster.io/entities/tool/Acronis
+45,Money Laundering,Attack type,9,+200%,https://threatcluster.io/entities/attack-type/Money%20Laundering
+46,Strix,Tool,6,+200%,https://threatcluster.io/entities/tool/Strix
+47,Sql Injection,Attack type,64,+178%,https://threatcluster.io/entities/attack-type/Sql%20Injection
+48,CyberStrikeAI,Tool,25,+178%,https://threatcluster.io/entities/tool/CyberStrikeAI
+49,Memory Corruption,Vulnerability,10,+150%,https://threatcluster.io/entities/vulnerability/Memory%20Corruption
+50,OnlyOffice,Tool,10,+150%,https://threatcluster.io/entities/tool/OnlyOffice

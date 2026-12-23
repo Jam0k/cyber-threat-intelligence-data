@@ -5,24 +5,24 @@ rank,name,type,mentions_7d,change,url
 4,TA393,APT group,7,new,https://threatcluster.io/entities/apt-group/TA393
 5,Bahamut,APT group,6,new,https://threatcluster.io/entities/apt-group/Bahamut
 6,Suomirat,Malware,5,new,https://threatcluster.io/entities/malware/Suomirat
-7,SyncJack,Vulnerability,4,new,https://threatcluster.io/entities/vulnerability/SyncJack
-8,Control Room,Tool,4,new,https://threatcluster.io/entities/tool/Control%20Room
+7,KN0TT,Ransomware group,4,new,https://threatcluster.io/entities/ransomware-group/KN0TT
+8,SyncJack,Vulnerability,4,new,https://threatcluster.io/entities/vulnerability/SyncJack
 9,CryRaster,Malware,3,new,https://threatcluster.io/entities/malware/CryRaster
-10,PickBucket,Vulnerability,3,new,https://threatcluster.io/entities/vulnerability/PickBucket
-11,Sysbox,Tool,3,new,https://threatcluster.io/entities/tool/Sysbox
-12,Dagmar Wensink Physio & Training,Company,3,new,https://threatcluster.io/entities/company/Dagmar%20Wensink%20Physio%20%26%20Training
-13,Casa Pacifica,Company,3,new,https://threatcluster.io/entities/company/Casa%20Pacifica
-14,UAC-0195,APT group,2,new,https://threatcluster.io/entities/apt-group/UAC-0195
-15,Telemancon,APT group,2,new,https://threatcluster.io/entities/apt-group/Telemancon
-16,Herald Werewolf,APT group,2,new,https://threatcluster.io/entities/apt-group/Herald%20Werewolf
-17,CryBound,Malware,2,new,https://threatcluster.io/entities/malware/CryBound
-18,Syslogk,Malware,2,new,https://threatcluster.io/entities/malware/Syslogk
-19,Android Void,Malware,2,new,https://threatcluster.io/entities/malware/Android%20Void
-20,Gangsta RAT,Malware,2,new,https://threatcluster.io/entities/malware/Gangsta%20RAT
-21,Joker,Malware,2,new,https://threatcluster.io/entities/malware/Joker
-22,Contentbomb,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/Contentbomb
-23,BadPower,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/BadPower
-24,InstallerFileTakeOver,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/InstallerFileTakeOver
-25,Bytenode,Tool,2,new,https://threatcluster.io/entities/tool/Bytenode
-26,Calderdale Council,Company,2,new,https://threatcluster.io/entities/company/Calderdale%20Council
-27,Premier Care Dental Management & Dental 365,Company,2,new,https://threatcluster.io/entities/company/Premier%20Care%20Dental%20Management%20%26%20Dental%20365
+10,UAC-0195,APT group,2,new,https://threatcluster.io/entities/apt-group/UAC-0195
+11,Telemancon,APT group,2,new,https://threatcluster.io/entities/apt-group/Telemancon
+12,Herald Werewolf,APT group,2,new,https://threatcluster.io/entities/apt-group/Herald%20Werewolf
+13,Demon Cookies,Malware,2,new,https://threatcluster.io/entities/malware/Demon%20Cookies
+14,CryBound,Malware,2,new,https://threatcluster.io/entities/malware/CryBound
+15,Syslogk,Malware,2,new,https://threatcluster.io/entities/malware/Syslogk
+16,Android Void,Malware,2,new,https://threatcluster.io/entities/malware/Android%20Void
+17,Gangsta RAT,Malware,2,new,https://threatcluster.io/entities/malware/Gangsta%20RAT
+18,Joker,Malware,2,new,https://threatcluster.io/entities/malware/Joker
+19,Half-Click,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/Half-Click
+20,NemesisIIS,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/NemesisIIS
+21,Contentbomb,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/Contentbomb
+22,BadPower,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/BadPower
+23,Gridinsoft Anti-Malware,Tool,2,new,https://threatcluster.io/entities/tool/Gridinsoft%20Anti-Malware
+24,Edimax,Company,2,new,https://threatcluster.io/entities/company/Edimax
+25,Signpost,Company,2,new,https://threatcluster.io/entities/company/Signpost
+26,Airbyte,Company,2,new,https://threatcluster.io/entities/company/Airbyte
+27,1-800Accountant,Company,2,new,https://threatcluster.io/entities/company/1-800Accountant

@@ -1,0 +1,51 @@
+rank,country,code,articles_30d,stories_30d
+1,Russia,RU,1420,506
+2,China,CN,1174,468
+3,United States,US,1115,581
+4,Ukraine,UA,783,317
+5,Iran,IR,704,246
+6,Australia,AU,696,253
+7,United Kingdom,GB,647,293
+8,Canada,CA,462,177
+9,South Korea,KR,389,158
+10,France,FR,379,186
+11,Germany,DE,367,197
+12,India,IN,324,166
+13,Israel,IL,321,129
+14,Japan,JP,300,164
+15,Poland,PL,295,108
+16,Singapore,SG,255,124
+17,North Korea,KP,255,122
+18,Italy,IT,167,89
+19,Nigeria,NG,160,57
+20,New Zealand,NZ,144,62
+21,Switzerland,CH,142,61
+22,Netherlands,NL,138,72
+23,Greece,GR,129,33
+24,Taiwan,TW,125,86
+25,Pakistan,PK,115,55
+26,Romania,RO,110,32
+27,Spain,ES,106,59
+28,Ghana,GH,98,24
+29,Estonia,EE,98,52
+30,Vietnam,VN,97,58
+31,Saudi Arabia,SA,97,51
+32,Sri Lanka,LK,92,24
+33,Finland,FI,92,38
+34,Thailand,TH,90,49
+35,Sweden,SE,89,48
+36,Malaysia,MY,88,59
+37,Belgium,BE,87,52
+38,Hong Kong,HK,86,53
+39,Zambia,ZM,85,18
+40,South Africa,ZA,80,51
+41,Ethiopia,ET,80,13
+42,Indonesia,ID,78,47
+43,Turkey,TR,76,51
+44,Fiji,FJ,75,11
+45,Philippines,PH,75,48
+46,United Arab Emirates,AE,74,42
+47,Brazil,BR,70,48
+48,Qatar,QA,65,29
+49,Mexico,MX,60,40
+50,Ireland,IE,52,39
