@@ -1,10 +1,10 @@
 rank,name,type,mentions_7d,change,url
-1,Data Breach,Attack type,1198,,https://threatcluster.io/entities/attack-type/Data%20Breach
-2,Malware,Attack type,446,,https://threatcluster.io/entities/attack-type/Malware
-3,Phishing,Attack type,378,,https://threatcluster.io/entities/attack-type/Phishing
-4,Government,Industry,292,,https://threatcluster.io/entities/industry/Government
-5,Ransomware,Attack type,281,,https://threatcluster.io/entities/attack-type/Ransomware
-6,Financial,Industry,259,,https://threatcluster.io/entities/industry/Financial
-7,Supply Chain Attack,Attack type,200,,https://threatcluster.io/entities/attack-type/Supply%20Chain%20Attack
-8,Zero-day Exploit,Attack type,196,,https://threatcluster.io/entities/attack-type/Zero-day%20Exploit
-9,China,Country,192,,https://threatcluster.io/entities/country/China
+1,Data Breach,Attack type,1343,,https://threatcluster.io/entities/attack-type/Data%20Breach
+2,Malware,Attack type,457,,https://threatcluster.io/entities/attack-type/Malware
+3,Phishing,Attack type,397,,https://threatcluster.io/entities/attack-type/Phishing
+4,Government,Industry,329,,https://threatcluster.io/entities/industry/Government
+5,Financial,Industry,314,,https://threatcluster.io/entities/industry/Financial
+6,Ransomware,Attack type,306,,https://threatcluster.io/entities/attack-type/Ransomware
+7,Supply Chain Attack,Attack type,207,,https://threatcluster.io/entities/attack-type/Supply%20Chain%20Attack
+8,Zero-day Exploit,Attack type,193,,https://threatcluster.io/entities/attack-type/Zero-day%20Exploit
+9,China,Country,186,,https://threatcluster.io/entities/country/China

@@ -1,51 +1,51 @@
 rank,country,code,articles_30d,stories_30d
-1,Russia,RU,1420,506
-2,China,CN,1174,468
-3,United States,US,1115,581
-4,Ukraine,UA,783,317
-5,Iran,IR,704,246
-6,Australia,AU,696,253
-7,United Kingdom,GB,647,293
-8,Canada,CA,462,177
-9,South Korea,KR,389,158
-10,France,FR,379,186
-11,Germany,DE,367,197
-12,India,IN,324,166
-13,Israel,IL,321,129
-14,Japan,JP,300,164
-15,Poland,PL,295,108
-16,Singapore,SG,255,124
-17,North Korea,KP,255,122
+1,Russia,RU,1407,494
+2,China,CN,1162,467
+3,United States,US,1105,575
+4,Ukraine,UA,783,311
+5,Australia,AU,706,253
+6,Iran,IR,688,241
+7,United Kingdom,GB,648,293
+8,Canada,CA,462,176
+9,France,FR,388,186
+10,South Korea,KR,383,159
+11,Germany,DE,372,199
+12,India,IN,316,162
+13,Israel,IL,316,127
+14,Japan,JP,314,168
+15,Poland,PL,297,109
+16,Singapore,SG,272,121
+17,North Korea,KP,247,121
 18,Italy,IT,167,89
-19,Nigeria,NG,160,57
-20,New Zealand,NZ,144,62
-21,Switzerland,CH,142,61
-22,Netherlands,NL,138,72
-23,Greece,GR,129,33
-24,Taiwan,TW,125,86
-25,Pakistan,PK,115,55
+19,Nigeria,NG,166,61
+20,New Zealand,NZ,148,67
+21,Greece,GR,145,36
+22,Switzerland,CH,142,61
+23,Netherlands,NL,141,73
+24,Taiwan,TW,123,85
+25,Pakistan,PK,112,55
 26,Romania,RO,110,32
-27,Spain,ES,106,59
-28,Ghana,GH,98,24
-29,Estonia,EE,98,52
-30,Vietnam,VN,97,58
-31,Saudi Arabia,SA,97,51
-32,Sri Lanka,LK,92,24
-33,Finland,FI,92,38
-34,Thailand,TH,90,49
-35,Sweden,SE,89,48
-36,Malaysia,MY,88,59
-37,Belgium,BE,87,52
-38,Hong Kong,HK,86,53
-39,Zambia,ZM,85,18
-40,South Africa,ZA,80,51
-41,Ethiopia,ET,80,13
-42,Indonesia,ID,78,47
-43,Turkey,TR,76,51
-44,Fiji,FJ,75,11
-45,Philippines,PH,75,48
-46,United Arab Emirates,AE,74,42
-47,Brazil,BR,70,48
-48,Qatar,QA,65,29
+27,Spain,ES,105,61
+28,Ghana,GH,101,26
+29,Saudi Arabia,SA,97,52
+30,Estonia,EE,97,51
+31,Hong Kong,HK,95,56
+32,Vietnam,VN,94,56
+33,Sri Lanka,LK,94,25
+34,Finland,FI,94,40
+35,Sweden,SE,89,47
+36,Belgium,BE,88,52
+37,Thailand,TH,88,48
+38,Zambia,ZM,87,19
+39,Malaysia,MY,85,56
+40,Ethiopia,ET,82,14
+41,Turkey,TR,80,52
+42,South Africa,ZA,78,50
+43,Fiji,FJ,77,12
+44,Indonesia,ID,76,45
+45,Philippines,PH,74,47
+46,United Arab Emirates,AE,72,41
+47,Brazil,BR,71,49
+48,Qatar,QA,64,29
 49,Mexico,MX,60,40
-50,Ireland,IE,52,39
+50,Lithuania,LT,53,33

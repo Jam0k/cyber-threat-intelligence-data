@@ -1,28 +1,26 @@
 rank,name,type,mentions_7d,change,url
-1,Oracle24shell,Vulnerability,30,new,https://threatcluster.io/entities/vulnerability/Oracle24shell
-2,Dirty Wrap,Vulnerability,20,new,https://threatcluster.io/entities/vulnerability/Dirty%20Wrap
-3,Badfriend,Vulnerability,10,new,https://threatcluster.io/entities/vulnerability/Badfriend
-4,TA393,APT group,7,new,https://threatcluster.io/entities/apt-group/TA393
-5,Bahamut,APT group,6,new,https://threatcluster.io/entities/apt-group/Bahamut
-6,Suomirat,Malware,5,new,https://threatcluster.io/entities/malware/Suomirat
-7,KN0TT,Ransomware group,4,new,https://threatcluster.io/entities/ransomware-group/KN0TT
-8,SyncJack,Vulnerability,4,new,https://threatcluster.io/entities/vulnerability/SyncJack
-9,CryRaster,Malware,3,new,https://threatcluster.io/entities/malware/CryRaster
-10,UAC-0195,APT group,2,new,https://threatcluster.io/entities/apt-group/UAC-0195
-11,Telemancon,APT group,2,new,https://threatcluster.io/entities/apt-group/Telemancon
-12,Herald Werewolf,APT group,2,new,https://threatcluster.io/entities/apt-group/Herald%20Werewolf
-13,Demon Cookies,Malware,2,new,https://threatcluster.io/entities/malware/Demon%20Cookies
-14,CryBound,Malware,2,new,https://threatcluster.io/entities/malware/CryBound
-15,Syslogk,Malware,2,new,https://threatcluster.io/entities/malware/Syslogk
-16,Android Void,Malware,2,new,https://threatcluster.io/entities/malware/Android%20Void
-17,Gangsta RAT,Malware,2,new,https://threatcluster.io/entities/malware/Gangsta%20RAT
-18,Joker,Malware,2,new,https://threatcluster.io/entities/malware/Joker
-19,Half-Click,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/Half-Click
-20,NemesisIIS,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/NemesisIIS
-21,Contentbomb,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/Contentbomb
-22,BadPower,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/BadPower
-23,Gridinsoft Anti-Malware,Tool,2,new,https://threatcluster.io/entities/tool/Gridinsoft%20Anti-Malware
-24,Edimax,Company,2,new,https://threatcluster.io/entities/company/Edimax
-25,Signpost,Company,2,new,https://threatcluster.io/entities/company/Signpost
-26,Airbyte,Company,2,new,https://threatcluster.io/entities/company/Airbyte
-27,1-800Accountant,Company,2,new,https://threatcluster.io/entities/company/1-800Accountant
+1,Badfriend,Vulnerability,10,new,https://threatcluster.io/entities/vulnerability/Badfriend
+2,TA393,APT group,7,new,https://threatcluster.io/entities/apt-group/TA393
+3,Bahamut,APT group,6,new,https://threatcluster.io/entities/apt-group/Bahamut
+4,Demon Cookies,Malware,5,new,https://threatcluster.io/entities/malware/Demon%20Cookies
+5,KN0TT,Ransomware group,4,new,https://threatcluster.io/entities/ransomware-group/KN0TT
+6,SyncJack,Vulnerability,4,new,https://threatcluster.io/entities/vulnerability/SyncJack
+7,PentestCode,Tool,4,new,https://threatcluster.io/entities/tool/PentestCode
+8,Cinnabar Starling,APT group,2,new,https://threatcluster.io/entities/apt-group/Cinnabar%20Starling
+9,UAC-0195,APT group,2,new,https://threatcluster.io/entities/apt-group/UAC-0195
+10,WA Extractor,Malware,2,new,https://threatcluster.io/entities/malware/WA%20Extractor
+11,WA Sync,Malware,2,new,https://threatcluster.io/entities/malware/WA%20Sync
+12,CcrtcClient,Malware,2,new,https://threatcluster.io/entities/malware/CcrtcClient
+13,Half-Click,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/Half-Click
+14,NemesisIIS,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/NemesisIIS
+15,Contentbomb,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/Contentbomb
+16,BadPower,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/BadPower
+17,GGOL,Tool,2,new,https://threatcluster.io/entities/tool/GGOL
+18,Facepunch Studios,Company,2,new,https://threatcluster.io/entities/company/Facepunch%20Studios
+19,BPAC Clinical Solutions,Company,2,new,https://threatcluster.io/entities/company/BPAC%20Clinical%20Solutions
+20,Dell International,Company,2,new,https://threatcluster.io/entities/company/Dell%20International
+21,Paycenter,Company,2,new,https://threatcluster.io/entities/company/Paycenter
+22,Paribu,Company,2,new,https://threatcluster.io/entities/company/Paribu
+23,Eudonet,Company,2,new,https://threatcluster.io/entities/company/Eudonet
+24,India Meteorological Department,Company,2,new,https://threatcluster.io/entities/company/India%20Meteorological%20Department
+25,Adversary-in-the-Middle Phishing,Attack type,2,new,https://threatcluster.io/entities/attack-type/Adversary-in-the-Middle%20Phishing

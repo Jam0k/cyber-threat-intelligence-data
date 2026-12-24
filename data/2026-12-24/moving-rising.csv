@@ -1,0 +1,51 @@
+rank,name,type,mentions_7d,change,url
+1,Aldi,Company,47,+999%,https://threatcluster.io/entities/company/Aldi
+2,Kmart,Company,40,+999%,https://threatcluster.io/entities/company/Kmart
+3,Yemen,Country,22,+999%,https://threatcluster.io/entities/country/Yemen
+4,Orlen,Company,19,+999%,https://threatcluster.io/entities/company/Orlen
+5,Coinbase,Company,19,+999%,https://threatcluster.io/entities/company/Coinbase
+6,AU10TIX,Company,17,+999%,https://threatcluster.io/entities/company/AU10TIX
+7,AT&T,Company,17,+999%,https://threatcluster.io/entities/company/AT%26T
+8,Crédit Mutuel Arkéa,Company,14,+999%,https://threatcluster.io/entities/company/Cr%C3%A9dit%20Mutuel%20Ark%C3%A9a
+9,1Password,Tool,27,+999%,https://threatcluster.io/entities/tool/1Password
+10,Booking.com,Company,13,+999%,https://threatcluster.io/entities/company/Booking.com
+11,ServiceNow,Company,13,+999%,https://threatcluster.io/entities/company/ServiceNow
+12,redwire,Ransomware group,12,+999%,https://threatcluster.io/entities/ransomware-group/redwire
+13,Safepay,Ransomware group,12,+999%,https://threatcluster.io/entities/ransomware-group/Safepay
+14,UOB Kay Hian,Company,11,+999%,https://threatcluster.io/entities/company/UOB%20Kay%20Hian
+15,Barracuda,Company,11,+999%,https://threatcluster.io/entities/company/Barracuda
+16,Sony,Company,10,+900%,https://threatcluster.io/entities/company/Sony
+17,WeChat,Company,26,+767%,https://threatcluster.io/entities/company/WeChat
+18,Nuclei,Tool,14,+600%,https://threatcluster.io/entities/tool/Nuclei
+19,Travel,Industry,7,+600%,https://threatcluster.io/entities/industry/Travel
+20,Cryptocurrency Theft,Attack type,7,+600%,https://threatcluster.io/entities/attack-type/Cryptocurrency%20Theft
+21,Sql Injection,Attack type,84,+500%,https://threatcluster.io/entities/attack-type/Sql%20Injection
+22,Account Takeover,Attack type,18,+500%,https://threatcluster.io/entities/attack-type/Account%20Takeover
+23,TA393,APT group,6,+500%,https://threatcluster.io/entities/apt-group/TA393
+24,Play,Ransomware group,6,+500%,https://threatcluster.io/entities/ransomware-group/Play
+25,Google Cloud Platform,Company,6,+500%,https://threatcluster.io/entities/company/Google%20Cloud%20Platform
+26,Lithuania,Country,17,+467%,https://threatcluster.io/entities/country/Lithuania
+27,Gemini,Tool,15,+400%,https://threatcluster.io/entities/tool/Gemini
+28,SpaceX,Company,15,+400%,https://threatcluster.io/entities/company/SpaceX
+29,Extortion,Attack type,15,+400%,https://threatcluster.io/entities/attack-type/Extortion
+30,Acronis,Tool,10,+400%,https://threatcluster.io/entities/tool/Acronis
+31,Vercel,Company,10,+400%,https://threatcluster.io/entities/company/Vercel
+32,Bahamut,APT group,5,+400%,https://threatcluster.io/entities/apt-group/Bahamut
+33,Authorization Bypass,Vulnerability,5,+400%,https://threatcluster.io/entities/vulnerability/Authorization%20Bypass
+34,Politico,Company,5,+400%,https://threatcluster.io/entities/company/Politico
+35,US Justice Department,Company,5,+400%,https://threatcluster.io/entities/company/US%20Justice%20Department
+36,Grafana,Company,9,+350%,https://threatcluster.io/entities/company/Grafana
+37,Serbia,Country,9,+350%,https://threatcluster.io/entities/country/Serbia
+38,Sonicwall,Company,17,+325%,https://threatcluster.io/entities/company/Sonicwall
+39,XSS,Vulnerability,16,+300%,https://threatcluster.io/entities/vulnerability/XSS
+40,Media,Industry,12,+300%,https://threatcluster.io/entities/industry/Media
+41,Spain,Country,35,+289%,https://threatcluster.io/entities/country/Spain
+42,Latvia,Country,15,+275%,https://threatcluster.io/entities/country/Latvia
+43,CyberStrikeAI,Tool,32,+256%,https://threatcluster.io/entities/tool/CyberStrikeAI
+44,Money Laundering,Attack type,14,+250%,https://threatcluster.io/entities/attack-type/Money%20Laundering
+45,Metasploit,Tool,7,+250%,https://threatcluster.io/entities/tool/Metasploit
+46,Hong Kong,Country,37,+208%,https://threatcluster.io/entities/country/Hong%20Kong
+47,Race Condition,Vulnerability,6,+200%,https://threatcluster.io/entities/vulnerability/Race%20Condition
+48,Strix,Tool,6,+200%,https://threatcluster.io/entities/tool/Strix
+49,Wireshark,Tool,6,+200%,https://threatcluster.io/entities/tool/Wireshark
+50,Water,Industry,6,+200%,https://threatcluster.io/entities/industry/Water
