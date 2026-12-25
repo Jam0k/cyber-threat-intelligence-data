@@ -1,0 +1,38 @@
+rank,name,type,mentions_7d,change,url
+1,WA Extractor,Malware,9,new,https://threatcluster.io/entities/malware/WA%20Extractor
+2,WA Sync,Malware,9,new,https://threatcluster.io/entities/malware/WA%20Sync
+3,Vault Typhoon,APT group,6,new,https://threatcluster.io/entities/apt-group/Vault%20Typhoon
+4,KN0TT,Ransomware group,4,new,https://threatcluster.io/entities/ransomware-group/KN0TT
+5,SyncJack,Vulnerability,4,new,https://threatcluster.io/entities/vulnerability/SyncJack
+6,Cybersquatting,Attack type,4,new,https://threatcluster.io/entities/attack-type/Cybersquatting
+7,Content Injection,Attack type,4,new,https://threatcluster.io/entities/attack-type/Content%20Injection
+8,Shrike,Tool,3,new,https://threatcluster.io/entities/tool/Shrike
+9,Artex MX,Tool,3,new,https://threatcluster.io/entities/tool/Artex%20MX
+10,Cinnabar Starling,APT group,2,new,https://threatcluster.io/entities/apt-group/Cinnabar%20Starling
+11,UAC-0195,APT group,2,new,https://threatcluster.io/entities/apt-group/UAC-0195
+12,FrameFinger,Malware,2,new,https://threatcluster.io/entities/malware/FrameFinger
+13,MetaStealer,Malware,2,new,https://threatcluster.io/entities/malware/MetaStealer
+14,Alfa Team Webshell,Malware,2,new,https://threatcluster.io/entities/malware/Alfa%20Team%20Webshell
+15,LockHandler,Malware,2,new,https://threatcluster.io/entities/malware/LockHandler
+16,CcrtcClient,Malware,2,new,https://threatcluster.io/entities/malware/CcrtcClient
+17,ChatSDK,Malware,2,new,https://threatcluster.io/entities/malware/ChatSDK
+18,Half-Click,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/Half-Click
+19,NemesisIIS,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/NemesisIIS
+20,Contentbomb,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/Contentbomb
+21,BadPower,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/BadPower
+22,Pepkor Holdings,Company,2,new,https://threatcluster.io/entities/company/Pepkor%20Holdings
+23,BGL BNP Paribas,Company,2,new,https://threatcluster.io/entities/company/BGL%20BNP%20Paribas
+24,BNP Paribas Factor,Company,2,new,https://threatcluster.io/entities/company/BNP%20Paribas%20Factor
+25,ZeroTier,Company,2,new,https://threatcluster.io/entities/company/ZeroTier
+26,Protective Life,Company,2,new,https://threatcluster.io/entities/company/Protective%20Life
+27,UniNet,Company,2,new,https://threatcluster.io/entities/company/UniNet
+28,Reddy Neumann Brown PC,Company,2,new,https://threatcluster.io/entities/company/Reddy%20Neumann%20Brown%20PC
+29,Column Case Management,Company,2,new,https://threatcluster.io/entities/company/Column%20Case%20Management
+30,Pacific Coast Title Company,Company,2,new,https://threatcluster.io/entities/company/Pacific%20Coast%20Title%20Company
+31,Raines Feldman Littrell LLP,Company,2,new,https://threatcluster.io/entities/company/Raines%20Feldman%20Littrell%20LLP
+32,Community Resource Project,Company,2,new,https://threatcluster.io/entities/company/Community%20Resource%20Project
+33,Compex,Company,2,new,https://threatcluster.io/entities/company/Compex
+34,Event USA,Company,2,new,https://threatcluster.io/entities/company/Event%20USA
+35,Canadian Fruit & Produce,Company,2,new,https://threatcluster.io/entities/company/Canadian%20Fruit%20%26%20Produce
+36,Access Health Louisiana,Company,2,new,https://threatcluster.io/entities/company/Access%20Health%20Louisiana
+37,Eye Associates,Company,2,new,https://threatcluster.io/entities/company/Eye%20Associates
