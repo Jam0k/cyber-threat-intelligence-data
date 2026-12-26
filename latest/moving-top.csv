@@ -1,10 +1,10 @@
 rank,name,type,mentions_7d,change,url
-1,Data Breach,Attack type,1646,,https://threatcluster.io/entities/attack-type/Data%20Breach
-2,Malware,Attack type,482,,https://threatcluster.io/entities/attack-type/Malware
-3,Phishing,Attack type,427,,https://threatcluster.io/entities/attack-type/Phishing
-4,Financial,Industry,415,,https://threatcluster.io/entities/industry/Financial
-5,Ransomware,Attack type,367,,https://threatcluster.io/entities/attack-type/Ransomware
-6,Government,Industry,362,,https://threatcluster.io/entities/industry/Government
-7,Supply Chain Attack,Attack type,225,,https://threatcluster.io/entities/attack-type/Supply%20Chain%20Attack
-8,United States,Country,202,,https://threatcluster.io/entities/country/United%20States
-9,Australia,Country,193,,https://threatcluster.io/entities/country/Australia
+1,Data Breach,Attack type,1954,,https://threatcluster.io/entities/attack-type/Data%20Breach
+2,Financial,Industry,500,,https://threatcluster.io/entities/industry/Financial
+3,Ransomware,Attack type,459,,https://threatcluster.io/entities/attack-type/Ransomware
+4,Malware,Attack type,456,,https://threatcluster.io/entities/attack-type/Malware
+5,Phishing,Attack type,416,,https://threatcluster.io/entities/attack-type/Phishing
+6,Government,Industry,398,,https://threatcluster.io/entities/industry/Government
+7,Supply Chain Attack,Attack type,233,,https://threatcluster.io/entities/attack-type/Supply%20Chain%20Attack
+8,Australia,Country,194,,https://threatcluster.io/entities/country/Australia
+9,United States,Country,191,,https://threatcluster.io/entities/country/United%20States

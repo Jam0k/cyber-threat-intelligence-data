@@ -1,0 +1,51 @@
+rank,name,type,mentions_7d,change,url
+1,Kmart,Company,42,+999%,https://threatcluster.io/entities/company/Kmart
+2,redwire,Ransomware group,28,+999%,https://threatcluster.io/entities/ransomware-group/redwire
+3,Base,Company,25,+999%,https://threatcluster.io/entities/company/Base
+4,Clop,Ransomware group,23,+999%,https://threatcluster.io/entities/ransomware-group/Clop
+5,Renfe,Company,21,+999%,https://threatcluster.io/entities/company/Renfe
+6,Cryptocurrency Theft,Attack type,21,+999%,https://threatcluster.io/entities/attack-type/Cryptocurrency%20Theft
+7,SpaceX,Company,20,+999%,https://threatcluster.io/entities/company/SpaceX
+8,Coinbase,Company,68,+999%,https://threatcluster.io/entities/company/Coinbase
+9,HMRC,Company,16,+999%,https://threatcluster.io/entities/company/HMRC
+10,Ivanti,Company,57,+999%,https://threatcluster.io/entities/company/Ivanti
+11,Acronis,Tool,12,+999%,https://threatcluster.io/entities/tool/Acronis
+12,FBI,Company,11,+999%,https://threatcluster.io/entities/company/FBI
+13,Norway,Country,21,+950%,https://threatcluster.io/entities/country/Norway
+14,Vercel,Company,9,+800%,https://threatcluster.io/entities/company/Vercel
+15,Debian,Company,70,+775%,https://threatcluster.io/entities/company/Debian
+16,Coles,Company,8,+700%,https://threatcluster.io/entities/company/Coles
+17,Sextortion,Attack type,8,+700%,https://threatcluster.io/entities/attack-type/Sextortion
+18,Portugal,Country,15,+650%,https://threatcluster.io/entities/country/Portugal
+19,whitearmor,Ransomware group,14,+600%,https://threatcluster.io/entities/ransomware-group/whitearmor
+20,Polygon,Company,14,+600%,https://threatcluster.io/entities/company/Polygon
+21,Quickfetch,Malware,7,+600%,https://threatcluster.io/entities/malware/Quickfetch
+22,Logistics,Industry,7,+600%,https://threatcluster.io/entities/industry/Logistics
+23,Luxembourg,Country,7,+600%,https://threatcluster.io/entities/country/Luxembourg
+24,Ethereum,Company,72,+500%,https://threatcluster.io/entities/company/Ethereum
+25,Safepay,Ransomware group,12,+500%,https://threatcluster.io/entities/ransomware-group/Safepay
+26,Tornado Cash,Tool,12,+500%,https://threatcluster.io/entities/tool/Tornado%20Cash
+27,Authorization Bypass,Vulnerability,6,+500%,https://threatcluster.io/entities/vulnerability/Authorization%20Bypass
+28,Flock Safety,Company,6,+500%,https://threatcluster.io/entities/company/Flock%20Safety
+29,Canonical,Company,6,+500%,https://threatcluster.io/entities/company/Canonical
+30,Financial Fraud,Attack type,6,+500%,https://threatcluster.io/entities/attack-type/Financial%20Fraud
+31,CyberStrikeAI,Tool,53,+489%,https://threatcluster.io/entities/tool/CyberStrikeAI
+32,IKEA,Company,11,+450%,https://threatcluster.io/entities/company/IKEA
+33,Cross-Site Scripting (xss),Attack type,16,+433%,https://threatcluster.io/entities/attack-type/Cross-Site%20Scripting%20(xss)
+34,Quest Diagnostics,Company,10,+400%,https://threatcluster.io/entities/company/Quest%20Diagnostics
+35,Changi Airport Group,Company,10,+400%,https://threatcluster.io/entities/company/Changi%20Airport%20Group
+36,UNC3886,APT group,5,+400%,https://threatcluster.io/entities/apt-group/UNC3886
+37,PavinLoader,Malware,5,+400%,https://threatcluster.io/entities/malware/PavinLoader
+38,Hexstrike AI,Tool,5,+400%,https://threatcluster.io/entities/tool/Hexstrike%20AI
+39,BusyBox,Tool,5,+400%,https://threatcluster.io/entities/tool/BusyBox
+40,Webhook.site,Tool,5,+400%,https://threatcluster.io/entities/tool/Webhook.site
+41,Sonatype,Company,5,+400%,https://threatcluster.io/entities/company/Sonatype
+42,MasterCard,Company,5,+400%,https://threatcluster.io/entities/company/MasterCard
+43,Professional Services,Industry,5,+400%,https://threatcluster.io/entities/industry/Professional%20Services
+44,Hacking,Attack type,5,+400%,https://threatcluster.io/entities/attack-type/Hacking
+45,Everest,Ransomware group,19,+375%,https://threatcluster.io/entities/ransomware-group/Everest
+46,Openssl,Tool,19,+375%,https://threatcluster.io/entities/tool/Openssl
+47,Extortion,Attack type,19,+375%,https://threatcluster.io/entities/attack-type/Extortion
+48,Venezuela,Country,14,+367%,https://threatcluster.io/entities/country/Venezuela
+49,Georgia,Country,14,+367%,https://threatcluster.io/entities/country/Georgia
+50,Exploit,Attack type,23,+360%,https://threatcluster.io/entities/attack-type/Exploit
