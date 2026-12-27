@@ -1,0 +1,27 @@
+rank,name,type,mentions_7d,change,url
+1,WA Sync,Malware,10,new,https://threatcluster.io/entities/malware/WA%20Sync
+2,WA Extractor,Malware,9,new,https://threatcluster.io/entities/malware/WA%20Extractor
+3,Vault Typhoon,APT group,6,new,https://threatcluster.io/entities/apt-group/Vault%20Typhoon
+4,KN0TT,Ransomware group,6,new,https://threatcluster.io/entities/ransomware-group/KN0TT
+5,NOVI2,Malware,5,new,https://threatcluster.io/entities/malware/NOVI2
+6,SyncJack,Vulnerability,4,new,https://threatcluster.io/entities/vulnerability/SyncJack
+7,qLiteOut,Tool,3,new,https://threatcluster.io/entities/tool/qLiteOut
+8,Moonlight,Tool,3,new,https://threatcluster.io/entities/tool/Moonlight
+9,Steam Link,Tool,3,new,https://threatcluster.io/entities/tool/Steam%20Link
+10,Blue Cross Blue Shield Of North Dakota,Company,3,new,https://threatcluster.io/entities/company/Blue%20Cross%20Blue%20Shield%20Of%20North%20Dakota
+11,Cinnabar Starling,APT group,2,new,https://threatcluster.io/entities/apt-group/Cinnabar%20Starling
+12,Ammit,Ransomware group,2,new,https://threatcluster.io/entities/ransomware-group/Ammit
+13,FrameFinger,Malware,2,new,https://threatcluster.io/entities/malware/FrameFinger
+14,MetaStealer,Malware,2,new,https://threatcluster.io/entities/malware/MetaStealer
+15,Alfa Team Webshell,Malware,2,new,https://threatcluster.io/entities/malware/Alfa%20Team%20Webshell
+16,LockHandler,Malware,2,new,https://threatcluster.io/entities/malware/LockHandler
+17,CcrtcClient,Malware,2,new,https://threatcluster.io/entities/malware/CcrtcClient
+18,Half-Click,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/Half-Click
+19,NemesisIIS,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/NemesisIIS
+20,PentestCode AI,Tool,2,new,https://threatcluster.io/entities/tool/PentestCode%20AI
+21,Blue KC,Company,2,new,https://threatcluster.io/entities/company/Blue%20KC
+22,Eating Recovery Center,Company,2,new,https://threatcluster.io/entities/company/Eating%20Recovery%20Center
+23,Japan Agency For Medical Research And Development,Company,2,new,https://threatcluster.io/entities/company/Japan%20Agency%20For%20Medical%20Research%20And%20Development
+24,Amir20,Company,2,new,https://threatcluster.io/entities/company/Amir20
+25,EZTV,Company,2,new,https://threatcluster.io/entities/company/EZTV
+26,CCK City Network,Company,2,new,https://threatcluster.io/entities/company/CCK%20City%20Network
