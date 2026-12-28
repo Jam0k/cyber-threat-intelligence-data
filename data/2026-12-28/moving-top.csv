@@ -1,0 +1,10 @@
+rank,name,type,mentions_7d,change,url
+1,Data Breach,Attack type,2573,,https://threatcluster.io/entities/attack-type/Data%20Breach
+2,Ransomware,Attack type,621,,https://threatcluster.io/entities/attack-type/Ransomware
+3,Financial,Industry,614,,https://threatcluster.io/entities/industry/Financial
+4,Malware,Attack type,489,,https://threatcluster.io/entities/attack-type/Malware
+5,Phishing,Attack type,469,,https://threatcluster.io/entities/attack-type/Phishing
+6,Government,Industry,370,,https://threatcluster.io/entities/industry/Government
+7,Supply Chain Attack,Attack type,273,,https://threatcluster.io/entities/attack-type/Supply%20Chain%20Attack
+8,T1486 - Data Encrypted for Impact,MITRE ATT&CK,235,,https://threatcluster.io/entities/mitre-attack/T1486%20-%20Data%20Encrypted%20for%20Impact
+9,Windows,Platform,208,,https://threatcluster.io/entities/platform/Windows

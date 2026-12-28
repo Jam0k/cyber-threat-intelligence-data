@@ -1,51 +1,51 @@
 rank,name,type,mentions_7d,change,url
-1,Bank Of India,Company,47,+999%,https://threatcluster.io/entities/company/Bank%20Of%20India
-2,redwire,Ransomware group,32,+999%,https://threatcluster.io/entities/ransomware-group/redwire
-3,Base,Company,29,+999%,https://threatcluster.io/entities/company/Base
-4,Arbitrum,Company,29,+999%,https://threatcluster.io/entities/company/Arbitrum
-5,Openssl,Tool,23,+999%,https://threatcluster.io/entities/tool/Openssl
-6,Sony,Company,17,+999%,https://threatcluster.io/entities/company/Sony
-7,Ivanti,Company,60,+999%,https://threatcluster.io/entities/company/Ivanti
-8,Serbia,Country,13,+999%,https://threatcluster.io/entities/country/Serbia
-9,Clop,Ransomware group,22,+999%,https://threatcluster.io/entities/ransomware-group/Clop
-10,Norway,Country,22,+999%,https://threatcluster.io/entities/country/Norway
-11,ScyllaDB,Company,11,+999%,https://threatcluster.io/entities/company/ScyllaDB
-12,FBI,Company,11,+999%,https://threatcluster.io/entities/company/FBI
-13,Coinbase,Company,86,+975%,https://threatcluster.io/entities/company/Coinbase
-14,Cryptocurrency Theft,Attack type,21,+950%,https://threatcluster.io/entities/attack-type/Cryptocurrency%20Theft
-15,SpaceX,Company,19,+850%,https://threatcluster.io/entities/company/SpaceX
-16,Quickfetch,Malware,9,+800%,https://threatcluster.io/entities/malware/Quickfetch
-17,CyberStrikeAI,Tool,64,+700%,https://threatcluster.io/entities/tool/CyberStrikeAI
-18,Git,Tool,8,+700%,https://threatcluster.io/entities/tool/Git
-19,Logistics,Industry,8,+700%,https://threatcluster.io/entities/industry/Logistics
-20,Smart Contract Exploit,Attack type,8,+700%,https://threatcluster.io/entities/attack-type/Smart%20Contract%20Exploit
-21,Sextortion,Attack type,8,+700%,https://threatcluster.io/entities/attack-type/Sextortion
-22,Financial Fraud,Attack type,8,+700%,https://threatcluster.io/entities/attack-type/Financial%20Fraud
-23,Polygon,Company,15,+650%,https://threatcluster.io/entities/company/Polygon
-24,HMRC,Company,15,+650%,https://threatcluster.io/entities/company/HMRC
-25,Portugal,Country,15,+650%,https://threatcluster.io/entities/country/Portugal
-26,Debian,Company,73,+630%,https://threatcluster.io/entities/company/Debian
-27,Safepay,Ransomware group,14,+600%,https://threatcluster.io/entities/ransomware-group/Safepay
-28,whitearmor,Ransomware group,14,+600%,https://threatcluster.io/entities/ransomware-group/whitearmor
-29,Nmap,Tool,7,+600%,https://threatcluster.io/entities/tool/Nmap
-30,Cross Site Request Forgery,Attack type,13,+550%,https://threatcluster.io/entities/attack-type/Cross%20Site%20Request%20Forgery
-31,Belgium,Country,49,+513%,https://threatcluster.io/entities/country/Belgium
-32,Claude Code,Tool,18,+500%,https://threatcluster.io/entities/tool/Claude%20Code
-33,Cross-Site Scripting (xss),Attack type,18,+500%,https://threatcluster.io/entities/attack-type/Cross-Site%20Scripting%20(xss)
-34,Authorization Bypass,Vulnerability,6,+500%,https://threatcluster.io/entities/vulnerability/Authorization%20Bypass
-35,Masscan,Tool,6,+500%,https://threatcluster.io/entities/tool/Masscan
-36,Webhook.site,Tool,6,+500%,https://threatcluster.io/entities/tool/Webhook.site
-37,Impacket,Tool,6,+500%,https://threatcluster.io/entities/tool/Impacket
-38,Wireshark,Tool,6,+500%,https://threatcluster.io/entities/tool/Wireshark
-39,Bithumb,Company,6,+500%,https://threatcluster.io/entities/company/Bithumb
-40,HM Revenue & Customs,Company,6,+500%,https://threatcluster.io/entities/company/HM%20Revenue%20%26%20Customs
-41,Canonical,Company,6,+500%,https://threatcluster.io/entities/company/Canonical
-42,IKEA,Company,11,+450%,https://threatcluster.io/entities/company/IKEA
-43,Extortion,Attack type,21,+425%,https://threatcluster.io/entities/attack-type/Extortion
-44,Hong Kong,Country,51,+410%,https://threatcluster.io/entities/country/Hong%20Kong
-45,Lockbit,Ransomware group,10,+400%,https://threatcluster.io/entities/ransomware-group/Lockbit
-46,UOB Kay Hian,Company,10,+400%,https://threatcluster.io/entities/company/UOB%20Kay%20Hian
-47,UNC3886,APT group,5,+400%,https://threatcluster.io/entities/apt-group/UNC3886
-48,PavinLoader,Malware,5,+400%,https://threatcluster.io/entities/malware/PavinLoader
-49,BusyBox,Tool,5,+400%,https://threatcluster.io/entities/tool/BusyBox
-50,Forgejo,Company,5,+400%,https://threatcluster.io/entities/company/Forgejo
+1,Vodafone,Company,141,+999%,https://threatcluster.io/entities/company/Vodafone
+2,Bank Of India,Company,70,+999%,https://threatcluster.io/entities/company/Bank%20Of%20India
+3,redwire,Ransomware group,41,+999%,https://threatcluster.io/entities/ransomware-group/redwire
+4,Base,Company,29,+999%,https://threatcluster.io/entities/company/Base
+5,SpaceX,Company,20,+999%,https://threatcluster.io/entities/company/SpaceX
+6,Ivanti,Company,60,+999%,https://threatcluster.io/entities/company/Ivanti
+7,Arbitrum,Company,28,+999%,https://threatcluster.io/entities/company/Arbitrum
+8,Hong Kong,Country,54,+999%,https://threatcluster.io/entities/country/Hong%20Kong
+9,Safepay,Ransomware group,26,+999%,https://threatcluster.io/entities/ransomware-group/Safepay
+10,Clop,Ransomware group,24,+999%,https://threatcluster.io/entities/ransomware-group/Clop
+11,Cryptocurrency Theft,Attack type,23,+999%,https://threatcluster.io/entities/attack-type/Cryptocurrency%20Theft
+12,Coinbase,Company,89,+999%,https://threatcluster.io/entities/company/Coinbase
+13,ScyllaDB,Company,11,+999%,https://threatcluster.io/entities/company/ScyllaDB
+14,Tether,Company,11,+999%,https://threatcluster.io/entities/company/Tether
+15,FBI,Company,11,+999%,https://threatcluster.io/entities/company/FBI
+16,whitearmor,Ransomware group,18,+800%,https://threatcluster.io/entities/ransomware-group/whitearmor
+17,Quickfetch,Malware,9,+800%,https://threatcluster.io/entities/malware/Quickfetch
+18,Korea Electric Power Corporation,Company,9,+800%,https://threatcluster.io/entities/company/Korea%20Electric%20Power%20Corporation
+19,Portugal,Country,17,+750%,https://threatcluster.io/entities/country/Portugal
+20,Polygon,Company,16,+700%,https://threatcluster.io/entities/company/Polygon
+21,HMRC,Company,16,+700%,https://threatcluster.io/entities/company/HMRC
+22,Vapor Panda,APT group,8,+700%,https://threatcluster.io/entities/apt-group/Vapor%20Panda
+23,Git,Tool,8,+700%,https://threatcluster.io/entities/tool/Git
+24,Smart Contract Exploit,Attack type,8,+700%,https://threatcluster.io/entities/attack-type/Smart%20Contract%20Exploit
+25,Sextortion,Attack type,8,+700%,https://threatcluster.io/entities/attack-type/Sextortion
+26,Openssl,Tool,21,+600%,https://threatcluster.io/entities/tool/Openssl
+27,Norway,Country,21,+600%,https://threatcluster.io/entities/country/Norway
+28,Spoofing,Attack type,14,+600%,https://threatcluster.io/entities/attack-type/Spoofing
+29,Gunra,Ransomware group,7,+600%,https://threatcluster.io/entities/ransomware-group/Gunra
+30,Authorization Bypass,Vulnerability,7,+600%,https://threatcluster.io/entities/vulnerability/Authorization%20Bypass
+31,Nmap,Tool,7,+600%,https://threatcluster.io/entities/tool/Nmap
+32,GL.iNet,Company,7,+600%,https://threatcluster.io/entities/company/GL.iNet
+33,Debian,Company,72,+555%,https://threatcluster.io/entities/company/Debian
+34,Lockbit,Ransomware group,13,+550%,https://threatcluster.io/entities/ransomware-group/Lockbit
+35,Cross Site Request Forgery,Attack type,13,+550%,https://threatcluster.io/entities/attack-type/Cross%20Site%20Request%20Forgery
+36,Cross-Site Scripting (xss),Attack type,19,+533%,https://threatcluster.io/entities/attack-type/Cross-Site%20Scripting%20(xss)
+37,CyberStrikeAI,Tool,67,+509%,https://threatcluster.io/entities/tool/CyberStrikeAI
+38,Unauthorized Access,Attack type,36,+500%,https://threatcluster.io/entities/attack-type/Unauthorized%20Access
+39,Masscan,Tool,6,+500%,https://threatcluster.io/entities/tool/Masscan
+40,Impacket,Tool,6,+500%,https://threatcluster.io/entities/tool/Impacket
+41,Bithumb,Company,6,+500%,https://threatcluster.io/entities/company/Bithumb
+42,TAC,Company,6,+500%,https://threatcluster.io/entities/company/TAC
+43,Yazio GmbH,Company,6,+500%,https://threatcluster.io/entities/company/Yazio%20GmbH
+44,Dicker Data,Company,6,+500%,https://threatcluster.io/entities/company/Dicker%20Data
+45,Argentina,Country,6,+500%,https://threatcluster.io/entities/country/Argentina
+46,Cross-site Request Forgery (csrf),Attack type,6,+500%,https://threatcluster.io/entities/attack-type/Cross-site%20Request%20Forgery%20(csrf)
+47,UOB Kay Hian,Company,11,+450%,https://threatcluster.io/entities/company/UOB%20Kay%20Hian
+48,Extortion,Attack type,21,+425%,https://threatcluster.io/entities/attack-type/Extortion
+49,Malaysia,Country,40,+400%,https://threatcluster.io/entities/country/Malaysia
+50,Georgia,Country,15,+400%,https://threatcluster.io/entities/country/Georgia
