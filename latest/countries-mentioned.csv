@@ -1,51 +1,51 @@
 rank,country,code,articles_30d,stories_30d
-1,Russia,RU,1337,443
-2,China,CN,1090,440
-3,United States,US,1014,529
-4,Ukraine,UA,707,272
-5,Australia,AU,703,244
-6,United Kingdom,GB,652,265
-7,Iran,IR,589,207
-8,South Korea,KR,507,166
-9,Canada,CA,486,168
-10,India,IN,449,184
-11,Japan,JP,391,169
-12,France,FR,388,182
-13,Singapore,SG,378,122
-14,Germany,DE,318,173
-15,Poland,PL,278,97
-16,Israel,IL,269,108
-17,North Korea,KP,242,119
-18,Netherlands,NL,188,68
-19,Italy,IT,168,78
-20,New Zealand,NZ,167,68
-21,Nigeria,NG,161,56
+1,Russia,RU,1329,435
+2,China,CN,1221,440
+3,United States,US,1004,537
+4,Australia,AU,718,249
+5,Ukraine,UA,709,273
+6,United Kingdom,GB,650,261
+7,Iran,IR,568,203
+8,South Korea,KR,565,173
+9,India,IN,562,203
+10,Canada,CA,488,168
+11,Japan,JP,421,179
+12,Singapore,SG,411,126
+13,France,FR,393,182
+14,Germany,DE,324,179
+15,Poland,PL,287,101
+16,Israel,IL,260,108
+17,North Korea,KP,240,115
+18,Netherlands,NL,192,71
+19,New Zealand,NZ,175,70
+20,Italy,IT,169,80
+21,Nigeria,NG,162,55
 22,Greece,GR,142,31
-23,Taiwan,TW,124,83
-24,Switzerland,CH,121,55
-25,Pakistan,PK,111,54
-26,Spain,ES,105,61
-27,Ghana,GH,104,27
-28,Romania,RO,103,28
-29,Hong Kong,HK,102,55
-30,Belgium,BE,102,55
-31,Malaysia,MY,102,57
-32,Finland,FI,99,40
-33,Sri Lanka,LK,94,25
+23,Switzerland,CH,136,59
+24,Taiwan,TW,128,86
+25,Belgium,BE,123,58
+26,Malaysia,MY,113,60
+27,Pakistan,PK,112,54
+28,Hong Kong,HK,110,57
+29,Ghana,GH,106,28
+30,Finland,FI,103,43
+31,Romania,RO,103,28
+32,Spain,ES,102,60
+33,Sri Lanka,LK,93,24
 34,Thailand,TH,90,50
-35,South Africa,ZA,87,54
-36,Zambia,ZM,85,16
-37,Vietnam,VN,83,54
-38,Sweden,SE,82,43
-39,Philippines,PH,82,47
-40,Ethiopia,ET,80,13
-41,Saudi Arabia,SA,79,43
-42,United Arab Emirates,AE,77,41
-43,Fiji,FJ,76,11
-44,Estonia,EE,73,46
-45,Turkey,TR,69,46
-46,Indonesia,ID,66,42
+35,South Africa,ZA,88,53
+36,Sweden,SE,87,46
+37,Vietnam,VN,87,55
+38,Zambia,ZM,85,16
+39,Ethiopia,ET,80,13
+40,Philippines,PH,79,45
+41,Saudi Arabia,SA,78,43
+42,Fiji,FJ,76,11
+43,United Arab Emirates,AE,76,41
+44,Estonia,EE,74,47
+45,Turkey,TR,69,47
+46,Indonesia,ID,64,41
 47,Qatar,QA,64,30
-48,Brazil,BR,60,40
-49,Ireland,IE,50,40
-50,Cambodia,KH,50,26
+48,Brazil,BR,63,43
+49,Ireland,IE,53,41
+50,Kenya,KE,50,30

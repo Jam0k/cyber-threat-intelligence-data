@@ -1,0 +1,40 @@
+rank,name,type,mentions_7d,change,url
+1,Halo2Shell,Vulnerability,28,new,https://threatcluster.io/entities/vulnerability/Halo2Shell
+2,team13,Ransomware group,10,new,https://threatcluster.io/entities/ransomware-group/team13
+3,CaravanCrawler,APT group,6,new,https://threatcluster.io/entities/apt-group/CaravanCrawler
+4,Vault Typhoon,APT group,6,new,https://threatcluster.io/entities/apt-group/Vault%20Typhoon
+5,vantacore,Ransomware group,6,new,https://threatcluster.io/entities/ransomware-group/vantacore
+6,KN0TT,Ransomware group,6,new,https://threatcluster.io/entities/ransomware-group/KN0TT
+7,Endowus,Company,6,new,https://threatcluster.io/entities/company/Endowus
+8,wasp,Ransomware group,5,new,https://threatcluster.io/entities/ransomware-group/wasp
+9,Umber-finch,Malware,5,new,https://threatcluster.io/entities/malware/Umber-finch
+10,Digger,Malware,4,new,https://threatcluster.io/entities/malware/Digger
+11,Wess,Malware,4,new,https://threatcluster.io/entities/malware/Wess
+12,Insights,Malware,4,new,https://threatcluster.io/entities/malware/Insights
+13,QtrStealer,Malware,3,new,https://threatcluster.io/entities/malware/QtrStealer
+14,Sparbliterate,Tool,3,new,https://threatcluster.io/entities/tool/Sparbliterate
+15,Ansible-galaxy,Tool,3,new,https://threatcluster.io/entities/tool/Ansible-galaxy
+16,Ansible-doc,Tool,3,new,https://threatcluster.io/entities/tool/Ansible-doc
+17,Village Of Ridgewood,Company,3,new,https://threatcluster.io/entities/company/Village%20Of%20Ridgewood
+18,Osiris2026,Ransomware group,2,new,https://threatcluster.io/entities/ransomware-group/Osiris2026
+19,OMPLocker,Ransomware group,2,new,https://threatcluster.io/entities/ransomware-group/OMPLocker
+20,rx00rx,Ransomware group,2,new,https://threatcluster.io/entities/ransomware-group/rx00rx
+21,Ammit,Ransomware group,2,new,https://threatcluster.io/entities/ransomware-group/Ammit
+22,NullRoute,Malware,2,new,https://threatcluster.io/entities/malware/NullRoute
+23,SteamRAT,Malware,2,new,https://threatcluster.io/entities/malware/SteamRAT
+24,Headles,Malware,2,new,https://threatcluster.io/entities/malware/Headles
+25,GHSA-qpc4-4j9q-wc9g,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/GHSA-qpc4-4j9q-wc9g
+26,Half-Click,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/Half-Click
+27,NemesisIIS,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/NemesisIIS
+28,Roblox Executor,Tool,2,new,https://threatcluster.io/entities/tool/Roblox%20Executor
+29,Enhance,Tool,2,new,https://threatcluster.io/entities/tool/Enhance
+30,GoldHEN,Tool,2,new,https://threatcluster.io/entities/tool/GoldHEN
+31,Kstuff-ng,Tool,2,new,https://threatcluster.io/entities/tool/Kstuff-ng
+32,Ps-patch-system,Tool,2,new,https://threatcluster.io/entities/tool/Ps-patch-system
+33,nexHEN,Tool,2,new,https://threatcluster.io/entities/tool/nexHEN
+34,IHH Healthcare,Company,2,new,https://threatcluster.io/entities/company/IHH%20Healthcare
+35,Drytrix,Company,2,new,https://threatcluster.io/entities/company/Drytrix
+36,Florida Fish And Wildlife Conservation Commission,Company,2,new,https://threatcluster.io/entities/company/Florida%20Fish%20And%20Wildlife%20Conservation%20Commission
+37,Webzen,Company,2,new,https://threatcluster.io/entities/company/Webzen
+38,Zebu And Wealth Managements Private Limited,Company,2,new,https://threatcluster.io/entities/company/Zebu%20And%20Wealth%20Managements%20Private%20Limited
+39,Cybersecurity Event,Attack type,2,new,https://threatcluster.io/entities/attack-type/Cybersecurity%20Event
