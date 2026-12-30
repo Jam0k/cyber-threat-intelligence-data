@@ -1,0 +1,33 @@
+rank,name,type,mentions_7d,change,url
+1,Halo2Shell,Vulnerability,28,new,https://threatcluster.io/entities/vulnerability/Halo2Shell
+2,BunkerBuster,Vulnerability,18,new,https://threatcluster.io/entities/vulnerability/BunkerBuster
+3,team13,Ransomware group,10,new,https://threatcluster.io/entities/ransomware-group/team13
+4,ConfusedTCP,Vulnerability,9,new,https://threatcluster.io/entities/vulnerability/ConfusedTCP
+5,wasp,Ransomware group,7,new,https://threatcluster.io/entities/ransomware-group/wasp
+6,Dorsey Trailer,Company,7,new,https://threatcluster.io/entities/company/Dorsey%20Trailer
+7,CaravanCrawler,APT group,6,new,https://threatcluster.io/entities/apt-group/CaravanCrawler
+8,Vault Typhoon,APT group,6,new,https://threatcluster.io/entities/apt-group/Vault%20Typhoon
+9,vantacore,Ransomware group,6,new,https://threatcluster.io/entities/ransomware-group/vantacore
+10,Html-minifier,Tool,5,new,https://threatcluster.io/entities/tool/Html-minifier
+11,QtrStealer,Malware,3,new,https://threatcluster.io/entities/malware/QtrStealer
+12,Y2K38,Vulnerability,3,new,https://threatcluster.io/entities/vulnerability/Y2K38
+13,Teclib,Company,3,new,https://threatcluster.io/entities/company/Teclib
+14,Montview Boulevard Presbyterian Church,Company,3,new,https://threatcluster.io/entities/company/Montview%20Boulevard%20Presbyterian%20Church
+15,Osiris2026,Ransomware group,2,new,https://threatcluster.io/entities/ransomware-group/Osiris2026
+16,OMPLocker,Ransomware group,2,new,https://threatcluster.io/entities/ransomware-group/OMPLocker
+17,rx00rx,Ransomware group,2,new,https://threatcluster.io/entities/ransomware-group/rx00rx
+18,Ammit,Ransomware group,2,new,https://threatcluster.io/entities/ransomware-group/Ammit
+19,P7,Malware,2,new,https://threatcluster.io/entities/malware/P7
+20,Tarantula Stealer,Malware,2,new,https://threatcluster.io/entities/malware/Tarantula%20Stealer
+21,NullRoute,Malware,2,new,https://threatcluster.io/entities/malware/NullRoute
+22,SteamRAT,Malware,2,new,https://threatcluster.io/entities/malware/SteamRAT
+23,RootRelic,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/RootRelic
+24,GHSA-qpc4-4j9q-wc9g,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/GHSA-qpc4-4j9q-wc9g
+25,Trapman,Tool,2,new,https://threatcluster.io/entities/tool/Trapman
+26,Lightning CSS,Tool,2,new,https://threatcluster.io/entities/tool/Lightning%20CSS
+27,Stale,Tool,2,new,https://threatcluster.io/entities/tool/Stale
+28,Ratnes,Tool,2,new,https://threatcluster.io/entities/tool/Ratnes
+29,Bastille,Tool,2,new,https://threatcluster.io/entities/tool/Bastille
+30,Ansible Check,Tool,2,new,https://threatcluster.io/entities/tool/Ansible%20Check
+31,Howard McCray,Company,2,new,https://threatcluster.io/entities/company/Howard%20McCray
+32,Honeypot,Attack type,2,new,https://threatcluster.io/entities/attack-type/Honeypot
