@@ -1,0 +1,51 @@
+rank,name,type,mentions_7d,change,url
+1,NHG Health,Company,75,+999%,https://threatcluster.io/entities/company/NHG%20Health
+2,Bank Of India,Company,147,+999%,https://threatcluster.io/entities/company/Bank%20Of%20India
+3,Kotak Mahindra Bank,Company,62,+999%,https://threatcluster.io/entities/company/Kotak%20Mahindra%20Bank
+4,Bittensor,Company,60,+999%,https://threatcluster.io/entities/company/Bittensor
+5,Maybank,Company,50,+999%,https://threatcluster.io/entities/company/Maybank
+6,Indian Bank,Company,50,+999%,https://threatcluster.io/entities/company/Indian%20Bank
+7,State Bank Of India,Company,43,+999%,https://threatcluster.io/entities/company/State%20Bank%20Of%20India
+8,Synapxe,Company,39,+999%,https://threatcluster.io/entities/company/Synapxe
+9,Base,Company,36,+999%,https://threatcluster.io/entities/company/Base
+10,Pakistan,Country,116,+999%,https://threatcluster.io/entities/country/Pakistan
+11,Samsung Electronics,Company,46,+999%,https://threatcluster.io/entities/company/Samsung%20Electronics
+12,Bithumb,Company,20,+999%,https://threatcluster.io/entities/company/Bithumb
+13,Upbit,Company,18,+999%,https://threatcluster.io/entities/company/Upbit
+14,Snapchat,Company,17,+999%,https://threatcluster.io/entities/company/Snapchat
+15,Citrix,Company,55,+999%,https://threatcluster.io/entities/company/Citrix
+16,Clop,Ransomware group,25,+999%,https://threatcluster.io/entities/ransomware-group/Clop
+17,Norway,Country,23,+999%,https://threatcluster.io/entities/country/Norway
+18,Punjab & Sind Bank,Company,60,+900%,https://threatcluster.io/entities/company/Punjab%20%26%20Sind%20Bank
+19,Smart Contract Exploit,Attack type,10,+900%,https://threatcluster.io/entities/attack-type/Smart%20Contract%20Exploit
+20,Virgin Atlantic,Company,38,+850%,https://threatcluster.io/entities/company/Virgin%20Atlantic
+21,Google,Company,494,+832%,https://threatcluster.io/entities/company/Google
+22,VirusTotal,Tool,18,+800%,https://threatcluster.io/entities/tool/VirusTotal
+23,WA Sync,Malware,9,+800%,https://threatcluster.io/entities/malware/WA%20Sync
+24,Cuba,Country,9,+800%,https://threatcluster.io/entities/country/Cuba
+25,Bybit,Company,17,+750%,https://threatcluster.io/entities/company/Bybit
+26,WA Extractor,Malware,8,+700%,https://threatcluster.io/entities/malware/WA%20Extractor
+27,VulnCheck,Company,8,+700%,https://threatcluster.io/entities/company/VulnCheck
+28,Bitget,Company,8,+700%,https://threatcluster.io/entities/company/Bitget
+29,Lazarus Group,APT group,23,+667%,https://threatcluster.io/entities/apt-group/Lazarus%20Group
+30,Openssl,Tool,23,+667%,https://threatcluster.io/entities/tool/Openssl
+31,India,Country,433,+660%,https://threatcluster.io/entities/country/India
+32,Nginx,Tool,70,+600%,https://threatcluster.io/entities/tool/Nginx
+33,Claude,Tool,21,+600%,https://threatcluster.io/entities/tool/Claude
+34,Sliver,Malware,7,+600%,https://threatcluster.io/entities/malware/Sliver
+35,Sextortion,Attack type,7,+600%,https://threatcluster.io/entities/attack-type/Sextortion
+36,Cyber Incident,Attack type,7,+600%,https://threatcluster.io/entities/attack-type/Cyber%20Incident
+37,INC,Ransomware group,19,+533%,https://threatcluster.io/entities/ransomware-group/INC
+38,Fraud,Attack type,205,+521%,https://threatcluster.io/entities/attack-type/Fraud
+39,Lockbit,Ransomware group,12,+500%,https://threatcluster.io/entities/ransomware-group/Lockbit
+40,Spoofing,Attack type,12,+500%,https://threatcluster.io/entities/attack-type/Spoofing
+41,Gunra,Ransomware group,6,+500%,https://threatcluster.io/entities/ransomware-group/Gunra
+42,Climax INC,Ransomware group,6,+500%,https://threatcluster.io/entities/ransomware-group/Climax%20INC
+43,Bahrain,Country,6,+500%,https://threatcluster.io/entities/country/Bahrain
+44,Madagascar,Country,6,+500%,https://threatcluster.io/entities/country/Madagascar
+45,Cyberstalking,Attack type,6,+500%,https://threatcluster.io/entities/attack-type/Cyberstalking
+46,Deserialization,Attack type,6,+500%,https://threatcluster.io/entities/attack-type/Deserialization
+47,Cross-site Request Forgery (csrf),Attack type,6,+500%,https://threatcluster.io/entities/attack-type/Cross-site%20Request%20Forgery%20(csrf)
+48,Italy,Country,85,+467%,https://threatcluster.io/entities/country/Italy
+49,whitearmor,Ransomware group,17,+467%,https://threatcluster.io/entities/ransomware-group/whitearmor
+50,Insurance,Industry,11,+450%,https://threatcluster.io/entities/industry/Insurance

@@ -1,0 +1,10 @@
+rank,name,type,mentions_7d,change,url
+1,Data Breach,Attack type,4199,,https://threatcluster.io/entities/attack-type/Data%20Breach
+2,Financial,Industry,1226,,https://threatcluster.io/entities/industry/Financial
+3,Phishing,Attack type,607,,https://threatcluster.io/entities/attack-type/Phishing
+4,Ransomware,Attack type,604,,https://threatcluster.io/entities/attack-type/Ransomware
+5,Malware,Attack type,597,,https://threatcluster.io/entities/attack-type/Malware
+6,Google,Company,497,,https://threatcluster.io/entities/company/Google
+7,Government,Industry,477,,https://threatcluster.io/entities/industry/Government
+8,India,Country,435,,https://threatcluster.io/entities/country/India
+9,Supply Chain Attack,Attack type,411,,https://threatcluster.io/entities/attack-type/Supply%20Chain%20Attack

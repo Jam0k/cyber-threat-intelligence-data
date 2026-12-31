@@ -1,0 +1,39 @@
+rank,name,type,mentions_7d,change,url
+1,Halo2Shell,Vulnerability,30,new,https://threatcluster.io/entities/vulnerability/Halo2Shell
+2,wasp,Ransomware group,25,new,https://threatcluster.io/entities/ransomware-group/wasp
+3,RPG Stealer,Malware,19,new,https://threatcluster.io/entities/malware/RPG%20Stealer
+4,ConfusedTCP,Vulnerability,18,new,https://threatcluster.io/entities/vulnerability/ConfusedTCP
+5,BunkerBuster,Vulnerability,18,new,https://threatcluster.io/entities/vulnerability/BunkerBuster
+6,P7,Malware,15,new,https://threatcluster.io/entities/malware/P7
+7,team13,Ransomware group,10,new,https://threatcluster.io/entities/ransomware-group/team13
+8,CaravanCrawler,APT group,6,new,https://threatcluster.io/entities/apt-group/CaravanCrawler
+9,Vault Typhoon,APT group,6,new,https://threatcluster.io/entities/apt-group/Vault%20Typhoon
+10,vantacore,Ransomware group,6,new,https://threatcluster.io/entities/ransomware-group/vantacore
+11,Y2K38,Vulnerability,5,new,https://threatcluster.io/entities/vulnerability/Y2K38
+12,Cegedim,Company,4,new,https://threatcluster.io/entities/company/Cegedim
+13,iPaidThat,Company,4,new,https://threatcluster.io/entities/company/iPaidThat
+14,Conscrypt,Tool,3,new,https://threatcluster.io/entities/tool/Conscrypt
+15,Cronet,Tool,3,new,https://threatcluster.io/entities/tool/Cronet
+16,Hanseatic Bank,Company,3,new,https://threatcluster.io/entities/company/Hanseatic%20Bank
+17,Synlab France,Company,3,new,https://threatcluster.io/entities/company/Synlab%20France
+18,37signals,Company,3,new,https://threatcluster.io/entities/company/37signals
+19,Département De La Seine-Saint-Denis,Company,3,new,https://threatcluster.io/entities/company/D%C3%A9partement%20De%20La%20Seine-Saint-Denis
+20,Cyber Fraud,Attack type,3,new,https://threatcluster.io/entities/attack-type/Cyber%20Fraud
+21,Osiris2026,Ransomware group,2,new,https://threatcluster.io/entities/ransomware-group/Osiris2026
+22,OMPLocker,Ransomware group,2,new,https://threatcluster.io/entities/ransomware-group/OMPLocker
+23,rx00rx,Ransomware group,2,new,https://threatcluster.io/entities/ransomware-group/rx00rx
+24,Ammit,Ransomware group,2,new,https://threatcluster.io/entities/ransomware-group/Ammit
+25,UnamWebPanel,Malware,2,new,https://threatcluster.io/entities/malware/UnamWebPanel
+26,WinRing0,Malware,2,new,https://threatcluster.io/entities/malware/WinRing0
+27,CorvusMiner,Malware,2,new,https://threatcluster.io/entities/malware/CorvusMiner
+28,Tarantula Stealer,Malware,2,new,https://threatcluster.io/entities/malware/Tarantula%20Stealer
+29,Named Pipes Over RPC,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/Named%20Pipes%20Over%20RPC
+30,RootRelic,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/RootRelic
+31,GHSA-qpc4-4j9q-wc9g,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/GHSA-qpc4-4j9q-wc9g
+32,XProtect,Tool,2,new,https://threatcluster.io/entities/tool/XProtect
+33,WildRig,Tool,2,new,https://threatcluster.io/entities/tool/WildRig
+34,Alchemy,Company,2,new,https://threatcluster.io/entities/company/Alchemy
+35,Aéroport De Nice,Company,2,new,https://threatcluster.io/entities/company/A%C3%A9roport%20De%20Nice
+36,Vulnerability Research,Attack type,2,new,https://threatcluster.io/entities/attack-type/Vulnerability%20Research
+37,Cryptocurrency Fraud,Attack type,2,new,https://threatcluster.io/entities/attack-type/Cryptocurrency%20Fraud
+38,Honeypot,Attack type,2,new,https://threatcluster.io/entities/attack-type/Honeypot
