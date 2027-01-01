@@ -1,51 +1,51 @@
 rank,country,code,articles_30d,stories_30d
-1,Russia,RU,1272,408
-2,China,CN,1244,425
-3,United States,US,1019,529
-4,Australia,AU,727,247
-5,South Korea,KR,682,179
-6,India,IN,677,224
-7,Ukraine,UA,663,256
-8,United Kingdom,GB,642,251
-9,Singapore,SG,522,132
-10,Iran,IR,511,185
-11,Canada,CA,476,160
-12,France,FR,473,183
-13,Japan,JP,437,187
-14,Germany,DE,328,169
-15,North Korea,KP,303,109
-16,Poland,PL,283,95
-17,Netherlands,NL,229,76
-18,Israel,IL,217,96
-19,Pakistan,PK,200,64
-20,Italy,IT,194,75
-21,New Zealand,NZ,177,71
-22,Nigeria,NG,169,55
-23,Greece,GR,141,29
-24,Spain,ES,138,62
-25,Switzerland,CH,134,53
-26,Belgium,BE,134,62
-27,Malaysia,MY,132,62
-28,Taiwan,TW,129,81
-29,Hong Kong,HK,119,60
-30,Ghana,GH,111,28
-31,Finland,FI,105,44
-32,Romania,RO,103,28
-33,Sri Lanka,LK,99,24
-34,Vietnam,VN,99,53
-35,Thailand,TH,93,48
-36,South Africa,ZA,90,52
-37,Sweden,SE,86,45
-38,Zambia,ZM,85,16
-39,Philippines,PH,82,41
-40,Ethiopia,ET,78,11
-41,Fiji,FJ,76,11
-42,Saudi Arabia,SA,74,40
-43,United Arab Emirates,AE,73,37
-44,Estonia,EE,70,44
-45,Kenya,KE,62,31
-46,Brazil,BR,60,37
-47,Qatar,QA,59,27
-48,Turkey,TR,58,41
-49,Indonesia,ID,58,37
-50,Mexico,MX,55,33
+1,China,CN,1258,410
+2,Russia,RU,1240,391
+3,United States,US,1038,531
+4,Australia,AU,745,255
+5,India,IN,737,236
+6,South Korea,KR,679,178
+7,Ukraine,UA,639,249
+8,United Kingdom,GB,617,241
+9,Singapore,SG,549,141
+10,France,FR,531,184
+11,Iran,IR,489,177
+12,Japan,JP,421,183
+13,Canada,CA,388,159
+14,Germany,DE,336,169
+15,North Korea,KP,327,108
+16,Poland,PL,278,92
+17,Netherlands,NL,235,76
+18,Italy,IT,221,76
+19,Israel,IL,210,96
+20,Pakistan,PK,201,65
+21,New Zealand,NZ,184,73
+22,Nigeria,NG,175,57
+23,Spain,ES,140,60
+24,Greece,GR,137,29
+25,Belgium,BE,135,62
+26,Malaysia,MY,129,64
+27,Taiwan,TW,128,80
+28,Switzerland,CH,127,52
+29,Hong Kong,HK,120,58
+30,Sri Lanka,LK,112,27
+31,Ghana,GH,106,24
+32,Finland,FI,106,44
+33,Cambodia,KH,101,28
+34,Vietnam,VN,96,55
+35,Romania,RO,93,29
+36,Thailand,TH,92,50
+37,South Africa,ZA,90,52
+38,Sweden,SE,88,46
+39,Zambia,ZM,85,16
+40,Philippines,PH,81,39
+41,Ethiopia,ET,78,11
+42,Fiji,FJ,76,11
+43,Saudi Arabia,SA,72,40
+44,Estonia,EE,67,42
+45,Turkey,TR,64,43
+46,Kenya,KE,63,32
+47,Brazil,BR,62,38
+48,United Arab Emirates,AE,62,35
+49,Qatar,QA,59,27
+50,Indonesia,ID,59,38
