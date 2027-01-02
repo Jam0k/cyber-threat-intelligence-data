@@ -1,51 +1,51 @@
 rank,name,type,mentions_7d,change,url
-1,Zoho Corporation,Company,83,+999%,https://threatcluster.io/entities/company/Zoho%20Corporation
-2,Bittensor,Company,71,+999%,https://threatcluster.io/entities/company/Bittensor
-3,State Bank Of India,Company,54,+999%,https://threatcluster.io/entities/company/State%20Bank%20Of%20India
-4,Maybank,Company,53,+999%,https://threatcluster.io/entities/company/Maybank
-5,Cuba,Country,40,+999%,https://threatcluster.io/entities/country/Cuba
-6,DataDog,Company,25,+999%,https://threatcluster.io/entities/company/DataDog
-7,Bank Of Baroda,Company,25,+999%,https://threatcluster.io/entities/company/Bank%20Of%20Baroda
-8,Adminer,Tool,23,+999%,https://threatcluster.io/entities/tool/Adminer
-9,Samsung Electronics,Company,45,+999%,https://threatcluster.io/entities/company/Samsung%20Electronics
-10,Snapchat,Company,21,+999%,https://threatcluster.io/entities/company/Snapchat
-11,Bybit,Company,17,+999%,https://threatcluster.io/entities/company/Bybit
-12,LockBit5,Ransomware group,15,+999%,https://threatcluster.io/entities/ransomware-group/LockBit5
-13,Flash Loan Attack,Attack type,15,+999%,https://threatcluster.io/entities/attack-type/Flash%20Loan%20Attack
-14,Citrix,Company,56,+999%,https://threatcluster.io/entities/company/Citrix
-15,Lazarus Group,APT group,26,+999%,https://threatcluster.io/entities/apt-group/Lazarus%20Group
-16,Digital Agency,Company,13,+999%,https://threatcluster.io/entities/company/Digital%20Agency
-17,Ecuador,Country,12,+999%,https://threatcluster.io/entities/country/Ecuador
-18,DGFiP,Company,11,+999%,https://threatcluster.io/entities/company/DGFiP
-19,Foodstuffs,Company,11,+999%,https://threatcluster.io/entities/company/Foodstuffs
-20,Pakistan,Country,119,+982%,https://threatcluster.io/entities/country/Pakistan
-21,Google,Company,582,+958%,https://threatcluster.io/entities/company/Google
-22,Kotak Mahindra Bank,Company,63,+950%,https://threatcluster.io/entities/company/Kotak%20Mahindra%20Bank
-23,VirusTotal,Tool,20,+900%,https://threatcluster.io/entities/tool/VirusTotal
-24,Antai,Company,10,+900%,https://threatcluster.io/entities/company/Antai
-25,Trellix,Company,10,+900%,https://threatcluster.io/entities/company/Trellix
+1,Zoho Corporation,Company,85,+999%,https://threatcluster.io/entities/company/Zoho%20Corporation
+2,Bittensor,Company,72,+999%,https://threatcluster.io/entities/company/Bittensor
+3,State Bank Of India,Company,57,+999%,https://threatcluster.io/entities/company/State%20Bank%20Of%20India
+4,Defacement,Attack type,43,+999%,https://threatcluster.io/entities/attack-type/Defacement
+5,Cuba,Country,41,+999%,https://threatcluster.io/entities/country/Cuba
+6,Apache Axis,Tool,36,+999%,https://threatcluster.io/entities/tool/Apache%20Axis
+7,Icici Bank,Company,32,+999%,https://threatcluster.io/entities/company/Icici%20Bank
+8,DataDog,Company,31,+999%,https://threatcluster.io/entities/company/DataDog
+9,Maybank,Company,53,+999%,https://threatcluster.io/entities/company/Maybank
+10,Samsung Electronics,Company,45,+999%,https://threatcluster.io/entities/company/Samsung%20Electronics
+11,Jio Payments Bank,Company,22,+999%,https://threatcluster.io/entities/company/Jio%20Payments%20Bank
+12,Citrix,Company,67,+999%,https://threatcluster.io/entities/company/Citrix
+13,LockBit5,Ransomware group,16,+999%,https://threatcluster.io/entities/ransomware-group/LockBit5
+14,Codex,Tool,16,+999%,https://threatcluster.io/entities/tool/Codex
+15,Bybit,Company,16,+999%,https://threatcluster.io/entities/company/Bybit
+16,Japan Post Bank,Company,13,+999%,https://threatcluster.io/entities/company/Japan%20Post%20Bank
+17,Egypt,Country,13,+999%,https://threatcluster.io/entities/country/Egypt
+18,Virgin Atlantic,Company,38,+999%,https://threatcluster.io/entities/company/Virgin%20Atlantic
+19,DGFiP,Company,12,+999%,https://threatcluster.io/entities/company/DGFiP
+20,Google,Company,594,+999%,https://threatcluster.io/entities/company/Google
+21,Karur Vysya Bank,Company,33,+999%,https://threatcluster.io/entities/company/Karur%20Vysya%20Bank
+22,VirusTotal,Tool,22,+999%,https://threatcluster.io/entities/tool/VirusTotal
+23,Flock,Company,11,+999%,https://threatcluster.io/entities/company/Flock
+24,Snapchat,Company,20,+900%,https://threatcluster.io/entities/company/Snapchat
+25,Iraq,Country,10,+900%,https://threatcluster.io/entities/country/Iraq
 26,Vulnerability Exploitation,Attack type,10,+900%,https://threatcluster.io/entities/attack-type/Vulnerability%20Exploitation
-27,Virgin Atlantic,Company,38,+850%,https://threatcluster.io/entities/company/Virgin%20Atlantic
-28,Optimizely,Company,18,+800%,https://threatcluster.io/entities/company/Optimizely
-29,Codex,Tool,9,+800%,https://threatcluster.io/entities/tool/Codex
-30,Upbit,Company,17,+750%,https://threatcluster.io/entities/company/Upbit
-31,Claude,Tool,25,+733%,https://threatcluster.io/entities/tool/Claude
-32,Italy,Country,122,+713%,https://threatcluster.io/entities/country/Italy
-33,Nginx,Tool,73,+711%,https://threatcluster.io/entities/tool/Nginx
-34,N0n,Ransomware group,8,+700%,https://threatcluster.io/entities/ransomware-group/N0n
-35,AnyDesk,Tool,8,+700%,https://threatcluster.io/entities/tool/AnyDesk
-36,Deepfake Impersonation,Attack type,8,+700%,https://threatcluster.io/entities/attack-type/Deepfake%20Impersonation
-37,Disinformation Campaign,Attack type,8,+700%,https://threatcluster.io/entities/attack-type/Disinformation%20Campaign
-38,Sliver,Malware,7,+600%,https://threatcluster.io/entities/malware/Sliver
-39,VPN,Tool,7,+600%,https://threatcluster.io/entities/tool/VPN
-40,Jailbreak,Attack type,7,+600%,https://threatcluster.io/entities/attack-type/Jailbreak
-41,Trojan,Attack type,97,+593%,https://threatcluster.io/entities/attack-type/Trojan
-42,Gemini,Tool,61,+578%,https://threatcluster.io/entities/tool/Gemini
-43,Egypt,Country,13,+550%,https://threatcluster.io/entities/country/Egypt
-44,Openssl,Tool,24,+500%,https://threatcluster.io/entities/tool/Openssl
-45,Lockbit,Ransomware group,12,+500%,https://threatcluster.io/entities/ransomware-group/Lockbit
-46,Climax INC,Ransomware group,6,+500%,https://threatcluster.io/entities/ransomware-group/Climax%20INC
-47,Gunra,Ransomware group,6,+500%,https://threatcluster.io/entities/ransomware-group/Gunra
-48,Aviation,Industry,6,+500%,https://threatcluster.io/entities/industry/Aviation
-49,Bahrain,Country,6,+500%,https://threatcluster.io/entities/country/Bahrain
-50,Online Fraud,Attack type,6,+500%,https://threatcluster.io/entities/attack-type/Online%20Fraud
+27,Pakistan,Country,126,+869%,https://threatcluster.io/entities/country/Pakistan
+28,Gemini,Tool,63,+800%,https://threatcluster.io/entities/tool/Gemini
+29,Cryptojacking,Attack type,27,+800%,https://threatcluster.io/entities/attack-type/Cryptojacking
+30,AnyDesk,Tool,9,+800%,https://threatcluster.io/entities/tool/AnyDesk
+31,Saudi Arabia,Country,9,+800%,https://threatcluster.io/entities/country/Saudi%20Arabia
+32,Upbit,Company,17,+750%,https://threatcluster.io/entities/company/Upbit
+33,Kotak Mahindra Bank,Company,65,+713%,https://threatcluster.io/entities/company/Kotak%20Mahindra%20Bank
+34,Austria,Country,16,+700%,https://threatcluster.io/entities/country/Austria
+35,Bitget,Company,8,+700%,https://threatcluster.io/entities/company/Bitget
+36,Entertainment,Industry,8,+700%,https://threatcluster.io/entities/industry/Entertainment
+37,Deepfake Impersonation,Attack type,8,+700%,https://threatcluster.io/entities/attack-type/Deepfake%20Impersonation
+38,Lockbit,Ransomware group,15,+650%,https://threatcluster.io/entities/ransomware-group/Lockbit
+39,Sliver,Malware,7,+600%,https://threatcluster.io/entities/malware/Sliver
+40,VPN,Tool,7,+600%,https://threatcluster.io/entities/tool/VPN
+41,Gunra,Ransomware group,6,+500%,https://threatcluster.io/entities/ransomware-group/Gunra
+42,Online Fraud,Attack type,6,+500%,https://threatcluster.io/entities/attack-type/Online%20Fraud
+43,Deepfake Fraud,Attack type,6,+500%,https://threatcluster.io/entities/attack-type/Deepfake%20Fraud
+44,Claude,Tool,23,+475%,https://threatcluster.io/entities/tool/Claude
+45,Sri Lanka,Country,23,+475%,https://threatcluster.io/entities/country/Sri%20Lanka
+46,Bulgaria,Country,11,+450%,https://threatcluster.io/entities/country/Bulgaria
+47,Mexico,Country,32,+433%,https://threatcluster.io/entities/country/Mexico
+48,Curl.exe,Tool,5,+400%,https://threatcluster.io/entities/tool/Curl.exe
+49,Electron Framework,Tool,5,+400%,https://threatcluster.io/entities/tool/Electron%20Framework
+50,Microsoft Foundry,Tool,5,+400%,https://threatcluster.io/entities/tool/Microsoft%20Foundry

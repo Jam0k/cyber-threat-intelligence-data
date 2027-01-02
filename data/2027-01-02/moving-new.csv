@@ -1,0 +1,38 @@
+rank,name,type,mentions_7d,change,url
+1,wasp,Ransomware group,36,new,https://threatcluster.io/entities/ransomware-group/wasp
+2,ConfusedTCP,Vulnerability,18,new,https://threatcluster.io/entities/vulnerability/ConfusedTCP
+3,BunkerBuster,Vulnerability,18,new,https://threatcluster.io/entities/vulnerability/BunkerBuster
+4,red john,Ransomware group,16,new,https://threatcluster.io/entities/ransomware-group/red%20john
+5,team13,Ransomware group,10,new,https://threatcluster.io/entities/ransomware-group/team13
+6,D0wnp0ur Exploit,Vulnerability,8,new,https://threatcluster.io/entities/vulnerability/D0wnp0ur%20Exploit
+7,CaravanCrawler,APT group,6,new,https://threatcluster.io/entities/apt-group/CaravanCrawler
+8,vantacore,Ransomware group,6,new,https://threatcluster.io/entities/ransomware-group/vantacore
+9,Y2K38,Vulnerability,5,new,https://threatcluster.io/entities/vulnerability/Y2K38
+10,Linux/VC2,Malware,4,new,https://threatcluster.io/entities/malware/Linux%2FVC2
+11,Goudwisselkantoor,Company,4,new,https://threatcluster.io/entities/company/Goudwisselkantoor
+12,DeleFriend,Vulnerability,3,new,https://threatcluster.io/entities/vulnerability/DeleFriend
+13,Zapier Credential Cleanup Tool,Tool,3,new,https://threatcluster.io/entities/tool/Zapier%20Credential%20Cleanup%20Tool
+14,Summ,Company,3,new,https://threatcluster.io/entities/company/Summ
+15,Kuehne+Nagel,Company,3,new,https://threatcluster.io/entities/company/Kuehne%2BNagel
+16,Cryptocurrency Scam,Attack type,3,new,https://threatcluster.io/entities/attack-type/Cryptocurrency%20Scam
+17,Cyber Fraud,Attack type,3,new,https://threatcluster.io/entities/attack-type/Cyber%20Fraud
+18,blackledger,Ransomware group,2,new,https://threatcluster.io/entities/ransomware-group/blackledger
+19,kodot,Ransomware group,2,new,https://threatcluster.io/entities/ransomware-group/kodot
+20,Osiris2026,Ransomware group,2,new,https://threatcluster.io/entities/ransomware-group/Osiris2026
+21,OMPLocker,Ransomware group,2,new,https://threatcluster.io/entities/ransomware-group/OMPLocker
+22,rx00rx,Ransomware group,2,new,https://threatcluster.io/entities/ransomware-group/rx00rx
+23,Vamp,Malware,2,new,https://threatcluster.io/entities/malware/Vamp
+24,Enmity,Malware,2,new,https://threatcluster.io/entities/malware/Enmity
+25,D0wnp0ur Exploit Kit,Malware,2,new,https://threatcluster.io/entities/malware/D0wnp0ur%20Exploit%20Kit
+26,Winrat,Malware,2,new,https://threatcluster.io/entities/malware/Winrat
+27,Named Pipes Over RPC,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/Named%20Pipes%20Over%20RPC
+28,RootRelic,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/RootRelic
+29,GHSA-qpc4-4j9q-wc9g,Vulnerability,2,new,https://threatcluster.io/entities/vulnerability/GHSA-qpc4-4j9q-wc9g
+30,Code By Zapier,Tool,2,new,https://threatcluster.io/entities/tool/Code%20By%20Zapier
+31,Actoz Soft,Company,2,new,https://threatcluster.io/entities/company/Actoz%20Soft
+32,Gandi,Company,2,new,https://threatcluster.io/entities/company/Gandi
+33,ThingsBoard,Company,2,new,https://threatcluster.io/entities/company/ThingsBoard
+34,TCI,Company,2,new,https://threatcluster.io/entities/company/TCI
+35,MCI,Company,2,new,https://threatcluster.io/entities/company/MCI
+36,Royal University Of Phnom Penh,Company,2,new,https://threatcluster.io/entities/company/Royal%20University%20Of%20Phnom%20Penh
+37,Vulnerability Research,Attack type,2,new,https://threatcluster.io/entities/attack-type/Vulnerability%20Research

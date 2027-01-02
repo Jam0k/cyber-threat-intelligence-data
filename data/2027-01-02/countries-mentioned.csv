@@ -1,0 +1,51 @@
+rank,country,code,articles_30d,stories_30d
+1,China,CN,1212,399
+2,Russia,RU,1190,371
+3,United States,US,1025,524
+4,Australia,AU,776,257
+5,India,IN,751,246
+6,South Korea,KR,695,182
+7,Ukraine,UA,612,235
+8,United Kingdom,GB,578,228
+9,Singapore,SG,559,145
+10,France,FR,549,180
+11,Iran,IR,488,171
+12,Japan,JP,412,181
+13,Canada,CA,364,154
+14,Germany,DE,342,167
+15,North Korea,KP,315,102
+16,Poland,PL,258,88
+17,Italy,IT,234,75
+18,Netherlands,NL,233,74
+19,New Zealand,NZ,216,74
+20,Pakistan,PK,208,68
+21,Israel,IL,202,91
+22,Nigeria,NG,173,55
+23,Belgium,BE,143,63
+24,Spain,ES,141,60
+25,Greece,GR,133,26
+26,Malaysia,MY,126,63
+27,Taiwan,TW,125,78
+28,Switzerland,CH,124,51
+29,Hong Kong,HK,122,58
+30,Sri Lanka,LK,111,26
+31,Finland,FI,111,46
+32,Ghana,GH,107,25
+33,Cambodia,KH,107,29
+34,Vietnam,VN,95,55
+35,Sweden,SE,92,46
+36,Romania,RO,91,30
+37,Thailand,TH,90,49
+38,South Africa,ZA,89,51
+39,Zambia,ZM,85,16
+40,Philippines,PH,80,39
+41,Ethiopia,ET,78,11
+42,Fiji,FJ,75,10
+43,Saudi Arabia,SA,70,38
+44,Estonia,EE,67,41
+45,Turkey,TR,64,43
+46,Brazil,BR,62,38
+47,Kenya,KE,62,31
+48,Ireland,IE,60,42
+49,Qatar,QA,59,27
+50,Indonesia,ID,57,38
